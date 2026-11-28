@@ -12,7 +12,7 @@
 
 ### 2. [日本摩斯漢堡不到一個月揭露5起資安事件，皆涉及第三方服務](https://www.ithome.com.tw/news/180862)
 
-近來第三方服務商遭駭事件頻傳，除了單一服務商遭駭波及多家企業的情況，也有企業在短時間內接連受到不同第三方服務商資安事件影響。日本知名連鎖速食業者摩斯漢堡（Mos Burger）便是相當值得關注的案例，經營該品牌的日本摩斯食品服務公司（Mos Food Services），自10月23日至11月20日，在不到一個月的時間內接連發布5起涉及第三方服務或委���維運系統的資安事件公告。
+近來第三方服務商遭駭事件頻傳，除了單一服務商遭駭波及多家企業的情況，也有企業在短時間內接連受到不同第三方服務商資安事件影響。日本知名連鎖速食業者摩斯漢堡（Mos Burger）便是相當值得關注的案例，經營該品牌的日本摩斯食品服務公司（Mos Food Services），自10月23日至11月20日，在不到一個月的時間內接連發布5起涉及第三方服務或委外維運系統的���安事件公告。
 
 - 📰 **iThome 科技**
 
@@ -24,13 +24,13 @@
 
 ### 4. [西班牙要求大型資料中心符合能源與水效率標準，強化AI算力基礎建設的永續監管](https://www.ithome.com.tw/news/180859)
 
-西班牙政府近期通���《Real Decreto 1032/2026》，以規範資料中心的能源永續、環境要求、韌性與數位主權條件，並由西班牙生態轉型與人口挑戰部（MITECO）公布相關內容。新的法規要求大型資料中心必須符合新的能源與環境標準，才能取得電網接入資格，適用對象包括電力容量超過10MW的資料中心。
+西班牙政府近期通過《Real Decreto 1032/2026》，以規範資料中心的能源永續、環境要求、韌性與數位主權條件，並由西班牙生態轉型與人口挑戰部（MITECO）公布相關內容。新的法規要求大型資料中心必須符合新的能源與環境標準，才能取得電網接入資格，適用對象包括電力容量超過10MW的資料中心。
 
 - 📰 **iThome 科技**
 
 ### 5. [【資安週報】1123～1127，網銀盜轉手法曝光，第三方資訊服務供應商資安事件延燒至物流與電子發票服務](https://www.ithome.com.tw/news/180857)
 
-國內網銀交易安全近期備受關注，除了11月初永豐銀行異常轉帳事件，刑事局近日也公布其他網銀盜轉案件的調查進展，指出警方已受理逾百起案件，其中部分案件涉及民眾從非官方管道下載偽冒短劇App，歹徒藉此散布Android木馬，濫用無障礙權限盜轉存款；刑事局另揭露詐騙集團利用一般Android手機充當話務中繼站的新手法，並呼籲民眾勿輕信兼職或設備代管話術而淪為共犯。AI網攻方面，中國駭客利用AI攻擊框架Cairn鎖定東亞多所大學的情況��受關注，其中AI代理僅花約11分鐘便自主發現並利用醫療影像AI軟體的零時差漏洞。
+國內網銀交易安全近期備受關注，除了11月初永豐銀行異常轉帳事件，刑事局近日也公布其他網銀盜轉案件的調查進展，指出警方已受理逾百起案件，其中部分案件涉及民眾從非官方管道下載偽冒短劇App，歹徒藉此散布Android木馬，濫用無障礙權限盜轉存款；刑事局另揭露詐騙集團利用一般Android手機充當話務中繼站的新手法，並呼籲民眾勿輕信兼職或設備代管話術而淪為共犯。AI網攻方面，中國駭客利用AI攻擊框架Cairn鎖定東亞多所大學的情況備受關注，其��AI代理僅花約11分鐘便自主發現並利用醫療影像AI軟體的零時差漏洞。
 
 - 📰 **iThome 科技**
 
@@ -42,7 +42,7 @@
 
 ### 7. [北韓駭客從事供應鏈攻擊PolinRider，污染逾375個GitHub儲存庫以散布惡意軟體](https://www.ithome.com.tw/news/180858)
 
-資安公司SafeDep於11月24日揭露，北韓駭客從事名為PolinRider的惡意軟體攻擊活動近期出現變化，開始將攻擊範圍擴��至Python專案，駭客透過竄改GitHub儲存庫，植入惡意Python載入程式，並利用以太坊區塊鏈交易資料傳遞JavaScript惡意程式碼，藉此躲避傳統仰賴網域或IP位址進行追蹤的偵測方式。
+資安公司SafeDep於11月24日揭露，北韓駭客從事名為PolinRider的惡意軟體攻擊活動近期出現變化，開始將攻擊範圍擴大至Python專案��駭客透過竄改GitHub儲存庫，植入惡意Python載入程式，並利用以太坊區塊鏈交易資料傳遞JavaScript惡意程式碼，藉此躲避傳統仰賴網域或IP位址進行追蹤的偵測方式。
 
 - 📰 **iThome 科技**
 
@@ -54,7 +54,7 @@
 
 ### 9. [SYS010竊資攻擊濫用瀏覽器管理功能，可攔讀並刪除Gmail與Outlook郵件](https://www.ithome.com.tw/news/180855)
 
-資安業者Bitdefender揭露新一波鎖定Meta企業帳號的SYS010攻擊活動，駭客透過Meta廣告誘導使用者下載免費動態桌布軟體，並濫用瀏覽器的企業管理功能，在Chrome、Edge及Firefox強制安裝竊資擴充套件，其中Chrome版本還能讀取及永久刪除Gmail與Outlook網頁版郵件。
+資安業者Bitdefender揭露新一波鎖定Meta企業帳號的SYS010攻擊活動��駭客透過Meta廣告誘導使用者下載免費動態桌布軟體，並濫用瀏覽器的企業管理功能，在Chrome、Edge及Firefox強制安裝竊資擴充套件，其中Chrome版本還能讀取及永久刪除Gmail與Outlook網頁版郵件。
 
 - 📰 **iThome 科技**
 
@@ -95,7 +95,7 @@ OpenAI解釋，稍早的錯誤導致大多數用戶使用GPT-6.2 Astra和Sol時�
 
 ### 15. [WPIDE修補未經驗證遠端程式碼執行漏洞，未更新可能導致管理員遭誘使執行惡意PHP](https://www.ithome.com.tw/news/180848)
 
-WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-2026-124251。WPIDE整合檔案管理、程式碼編輯器及程式碼片段功能，讓管理者可直接在後臺修改網站檔案及加入自訂功能，目前已有逾4萬個啟用安裝，前述漏洞可能導致攻擊者利用跨網站請求偽造（CSRF）繞過防護，進而在伺服器執行任意程式碼，CVSS評分為8.8分。
+WordPress網站管理外掛WPIDE近日發布���新，修補高風險漏洞CVE-2026-124251。WPIDE整合檔案管理、程式碼編輯器及程式碼片段功能，讓管理者可直接在後臺修改網站檔案及加入自訂功能，目前已有逾4萬個啟用安裝，前述漏洞可能導致攻擊者利用跨網站請求偽造（CSRF）繞過防護，進而在伺服器執行任意程式碼，CVSS評分為8.8分。
 
 - 📰 **iThome 科技**
 
@@ -119,7 +119,7 @@ WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-20
 
 ### 19. [近4,200個AI自主攻擊框架暴露於公開網路，臺灣也發現10個](https://www.ithome.com.tw/news/180843)
 
-開源AI自主攻擊框架逐漸成為新型網路威脅來源，攻��者可利用這類工具串接大型語言模型（大型語言模型）代理，自動執行網路偵察、漏洞探測及憑證蒐集等工作，大幅加快入侵速度，並降低發動攻擊所需的人力與技術門檻。
+開源AI自主攻擊框架逐漸成為新型網路威脅來源，攻擊者可利用這��工具串接大型語言模型（大型語言模型）代理，自動執行網路偵察、漏洞探測及憑證蒐集等工作，大幅加快入侵速度，並降低發動攻擊所需的人力與技術門檻。
 
 - 📰 **iThome 科技**
 
@@ -162,7 +162,7 @@ WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-20
 
 ### 26. [BeyondTrust預測2027年企業資安新挑戰，AI代理權限遭濫用，對外開放系統重大漏洞應變時間縮短至數小時](https://www.ithome.com.tw/news/180760)
 
-企業部署的AI代理能夠自主存取敏感資料、操作其他系統，並代表使用者執行任務，但攻擊者也可能濫用這些權限發動攻擊。特權存取管理（PAM）業者BeyondTrust公布2027年資安趨勢預測，指出企業資安管理的重點將不再只是掌握誰擁有存取權限，也須釐清人員、機器及AI��理取得權限後能夠執行哪些操作、授權範圍有多大，以及發生資安事件時應由誰負責。
+企業部署的AI代理能夠自主存取敏感資料、操作其他系統，並代表使用者執行任務，但攻擊者也可能濫用這些權限發動攻擊。特權存取管理（PAM）業者BeyondTrust公布2027年資安趨勢預測，指出企業資安管理的重點將不再只是掌握誰擁有存取權限，也須釐清人員、機器及AI代理取得權限��能夠執行哪些操作、授權範圍有多大，以及發生資安事件時應由誰負責。
 
 - 📰 **iThome 科技**
 
@@ -172,7 +172,7 @@ WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-20
 
 - 📰 **iThome 科技**
 
-### 28. [臺南市探索無人載具應用於城市巡檢與��防救災，評估熱影像及氣體感測技術](https://www.ithome.com.tw/news/180832)
+### 28. [臺南市探索無人載具應用於城市巡檢與消防救災，評��熱影像及氣體感測技術](https://www.ithome.com.tw/news/180832)
 
 面對城市公共安全及災害應變需求，運用智慧科技協助現場人員掌握環境風險，已成為智慧城市發展的應用方向。臺南市政府近期與業者簽署合作備忘錄，將透過智慧無人載具技術交流及場域驗證，來評估將機器人應用於日常巡檢、消防救災、災害預防及場域數位化等市政工作。
 此次合作關注的應用之一，是利用搭載感測設備的巡檢機器人，協助人員掌握現場環境。依據市府公布的規劃，相關設備可搭載紅外線、熱影像及氣體感測器，偵測車輛異常高溫及危險氣體，並透過中控臺回傳現場資訊，讓管理人員及時掌握異常狀況，作為後續應變及處置的參考。
@@ -181,7 +181,7 @@ WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-20
 
 ### 29. [導入AI省逾4.7萬工時，聖地牙哥市雲端部署從數月縮至數分鐘](https://www.ithome.com.tw/news/180831)
 
-美國加州聖地牙哥市政府近日公布的內部數位轉型成效顯示，透過將生成式人工智慧（AI）工具普及至基��公務體系，並重整底層雲端網路架構，已實質縮減了行政作業與基礎設施部署的時間成本，為大型市政機關的營運效率帶來明顯改變。
+美國加州聖地牙哥市政府近日公布的內部數位轉型成效顯示，透過將生成式人工智慧（AI）工具普及至基層公務體系，��重整底層雲端網路架構，已實質縮減了行政作業與基礎設施部署的時間成本，為大型市政機關的營運效率帶來明顯改變。
 
 - 📰 **iThome 科技**
 
@@ -195,11 +195,21 @@ WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-20
 
 ### 更多 AI 新聞 (70則)
 
+- The 30 Very 最佳 Amazon Black Friday Deals (2026): Up to 60% Off (**Wired**)
+- The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com (**Wired**)
+- HexClad Pans Black Friday Sale: Save Up to $70 (2026) (**Wired**)
+- Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026) (**Wired**)
+- Air Purifier Black Friday Sale: Levoit, Blueair (2026) (**Wired**)
+- The 最佳 Black Friday MacBook Deals Take Up to $300 Off (**Wired**)
+- The 最佳 Black Friday Action Camera Deals (2026) (**Wired**)
+- 最佳 JBL Black Friday Deals (2026): Save on JBL Flip 7 and More (**Wired**)
+- 最佳 Black Friday Meal Kit Deals: CookUnity, Green Chef, &amp; More (**Wired**)
+- 2026’s 最佳 Black Friday Deals: We’ve Been Tracking Since 4 AM (**Wired**)
+- The 最佳 Hatch Black Friday Deals (2026) (**Wired**)
 - 17 最佳 Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off (**Wired**)
 - 最佳 Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys (**Wired**)
 - 最佳 Dyson Vacuum Black Friday Deals (2026): Up to $400 Off (**Wired**)
 - The 最佳 Black Friday Sonos Deals (2026): Up to 34% Off (**Wired**)
-- The 29 Very 最佳 Amazon Black Friday Deals (2026): Up to 60% Off (**Wired**)
 - 7 Pro Tips to Get More Out of the Google Health App (**Wired**)
 - 最佳 Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories (**Wired**)
 - Swift Saw the Secrets of Space Before Falling to Earth (**Wired**)
@@ -209,7 +219,6 @@ WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-20
 - Dark Matter Might Have Its Own Periodic Table of Invisible Particles (**Wired**)
 - I Found the 最佳 Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max (**Wired**)
 - 最佳 Kindle and E-Reader Black Friday Deals (2026): Up to $180 Off (**Wired**)
-- 2026’s 最佳 Black Friday Deals: We’ve Been Tracking Since 4 AM (**Wired**)
 - 最佳 Black Friday Espresso Machine Deals: Up to 38% Off (2026) (**Wired**)
 - 20 最佳 Black Friday Headphone Deals (2026): Up to 57% Off (**Wired**)
 - The 18 最佳 Black Friday TV Deals (2026): Up to 60% Off (**Wired**)
@@ -236,15 +245,6 @@ WordPress網站管理外掛WPIDE近日發布更新，修補高風險漏洞CVE-20
 - Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More (**Wired**)
 - Walking Pad Deals to Shop This Black Friday (2026) (**Wired**)
 - Our Favorite Merino Wool is 30% Off During the Unbound Merino Black Friday Sale (2026) (**Wired**)
-- 16 最佳 Black Friday Headphone Deals (2026): Up to 57% Off (**Wired**)
-- Welcome to the Repair Café, Where Neighbors Fight Throwaway Culture (**Wired**)
-- The 6 最佳 Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off (**Wired**)
-- 最佳 Black Friday Google Pixel Deals (2026): Up to $400 Off (**Wired**)
-- The 最佳 Black Friday iPad Deals On the Latest 2026 Models: Get $100 Off (**Wired**)
-- 最佳 Kitchen Gifts for Home Cooks (2026) (**Wired**)
-- Scientists Use ‘Grand Theft Auto’ to 模型 the Effects of Climate Change (**Wired**)
-- The British Government is Turning Everyone Into a Prepper (**Wired**)
-- A 新 Breed of Chip Runs AI Models Using Waves of Light (**Wired**)
 - REA: The Open-Source AI Tool That Can Reverse 工程師 Almost Anything (2026 Guide) (**TechCrunch**)
 - How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO) (**TechCrunch**)
 - 熱門 10 AI Tools That Will Transform Your Content Creation in 2025 (**TechCrunch**)
