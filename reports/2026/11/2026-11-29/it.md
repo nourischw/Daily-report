@@ -4,202 +4,200 @@
 
 ---
 
-### 1. [Google Antigravity ACP using "custom-代理" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+### 1. [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)
 
-- ⭐ 276 分｜💬 126 留言｜👤 bloopernova
+- ⭐ 189 分｜💬 96 留言｜👤 nettlin
 
-### 2. [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp)
+### 2. [為什麼 I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 
-- ⭐ 47 分｜💬 30 留言｜👤 whatisthiseven
+- ⭐ 585 分｜💬 285 留言｜👤 amaccuish
 
-### 3. [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
+### 3. [Banned from Google?](https://bannedfromgoogle.com/)
 
-- ⭐ 56 分｜💬 10 留言｜👤 zdw
+- ⭐ 36 分｜💬 9 留言｜👤 ondas
 
-### 4. [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
+### 4. [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 
-- ⭐ 50 分｜💬 7 留言｜👤 frostbyte7
+- ⭐ 252 分｜💬 65 留言｜👤 madflojo
 
-### 5. [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
+### 5. [TrojanMaxxing: One-shotting VLM backdoors with weight-space 程式設計](https://arxiv.org/abs/2611.27425)
 
-- ⭐ 103 分｜💬 55 留言｜👤 tarr11
+- ⭐ 178 分｜💬 65 留言｜👤 hvp1621
 
-### 6. [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+### 6. [Nearly 2B credentials exposed in a publicly accessible 資料庫](https://www.expressvpn.com/research/2billion-credentials-exposed)
 
-- ⭐ 151 分｜💬 47 留言｜👤 peter_d_sherman
+- ⭐ 166 分｜💬 78 留言｜👤 basilgohar
 
-### 7. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+### 7. [Google Antigravity ACP using "custom-代理" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
 
-- ⭐ 388 分｜💬 101 留言｜👤 ChrisArchitect
+- ⭐ 578 分｜💬 291 留言｜👤 bloopernova
 
-### 8. [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
+### 8. [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)
 
-- ⭐ 91 分｜💬 43 留言｜👤 romania1
+- ⭐ 19 分｜💬 9 留言｜👤 gmays
 
-### 9. [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
+### 9. [Microplastics in household dust](https://idw-online.de/en/news881452)
 
-- ⭐ 58 分｜💬 21 留言｜👤 akkartik
+- ⭐ 117 分｜💬 133 留言｜👤 randycupertino
 
-### 10. [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
+### 10. [Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/)
 
-- ⭐ 22 分｜💬 3 留言｜👤 bpierre
+- ⭐ 101 分｜💬 36 留言｜👤 Curiositry
 
-### 11. [So You Want to 構建 a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
+### 11. [A Completely Useless Instruction?](https://www.os2museum.com/wp/a-completely-useless-instruction/)
 
-- ⭐ 23 分｜💬 5 留言｜👤 mpweiher
+- ⭐ 26 分｜💬 0 留言｜👤 ingve
 
-### 12. [The M-Vave FM-1 FM Synthesizer and the Success of 開源](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source)
+### 12. [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
 
-- ⭐ 104 分｜💬 63 留言｜👤 speckx
+- ⭐ 188 分｜💬 75 留言｜👤 frostbyte7
 
-### 13. [Elephant in the 伺服器 Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
+### 13. [Four federal cases trace $974M in NVIDIA chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)
 
-- ⭐ 190 分｜💬 88 留言｜👤 xadz
+- ⭐ 176 分｜💬 78 留言｜👤 ryanedennis
 
-### 14. ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
+### 14. [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)
 
-- ⭐ 318 分｜💬 244 留言｜👤 Alien1Being
+- ⭐ 69 分｜💬 19 留言｜👤 pseudolus
 
-### 15. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+### 15. ["This message has been on the screen for almost two hours now."](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 
-- ⭐ 368 分｜💬 178 留言｜👤 p2detar
+- ⭐ 203 分｜💬 127 留言｜👤 firloop
 
-### 16. [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
+### 16. [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 
-- ⭐ 176 分｜💬 19 留言｜👤 g0xA52A2A
+- ⭐ 257 分｜💬 41 留言｜👤 v3gas
 
-### 17. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+### 17. [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 
-Hey all!For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I gre
+- ⭐ 167 分｜💬 22 留言｜👤 bpierre
 
-- ⭐ 505 分｜💬 154 留言｜👤 eiiot
+### 18. [NVIDIA Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)
 
-### 18. [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
+- ⭐ 281 分｜💬 73 留言｜👤 DeepLogin
 
-- ⭐ 8 分｜💬 0 留言｜👤 v3gas
+### 19. [Your family should have a shared two-factor authentication 代碼](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
 
-### 19. [Domes](https://www.shelterpub.com/domes)
+- ⭐ 327 分｜💬 113 留言｜👤 robin_reala
 
-- ⭐ 23 分｜💬 8 留言｜👤 tosh
+### 20. [Marmot, an Alternative Go Compiler](https://marmot.gaurav.zip/)
 
-### 20. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+- ⭐ 83 分｜💬 22 留言｜👤 andreynering
 
-- ⭐ 505 分｜💬 274 留言｜👤 tombakerbuilds
+### 21. [Menutr: My favorite 網絡 condition diagnostic tool, now in your menu bar](https://davepedu.com/blog/2026/11/25/menutr/)
 
-### 21. [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+- ⭐ 6 分｜💬 0 留言｜👤 dpedu
 
-- ⭐ 72 分｜💬 27 留言｜👤 xenophonf
+### 22. [Study explains 為什麼 radiation-triggered failures occur in electronics](https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/)
 
-### 22. [Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)](https://github.com/BobClawblaw/torqwave)
+- ⭐ 47 分｜💬 5 留言｜👤 giuliomagnifico
 
-- ⭐ 6 分｜💬 2 留言｜👤 hjm
+### 23. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
 
-### 23. [Your family should have a shared two-factor authentication 代碼](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
+- ⭐ 490 分｜💬 150 留言｜👤 ChrisArchitect
 
-- ⭐ 5 分｜💬 2 留言｜👤 robin_reala
+### 24. [So you want to 構建 a mainstream formally verifiable language](https://danilafe.com/blog/verifiable_language/)
 
-### 24. [Silently degrading the 模型's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+- ⭐ 90 分｜💬 59 留言｜👤 mpweiher
 
-- ⭐ 934 分｜💬 366 留言｜👤 tosh
+### 25. [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
 
-### 25. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+- ⭐ 226 分｜💬 59 留言｜👤 peter_d_sherman
 
-- ⭐ 1405 分｜💬 523 留言｜👤 DeepLogin
+### 26. [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
 
-### 26. [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+- ⭐ 189 分｜💬 85 留言｜👤 romania1
 
-- ⭐ 252 分｜💬 101 留言｜👤 jvanderbot
+### 27. [Vernor Vinge: The curse of the mummy's tomb (1992)](https://akkartik.name/post/straumli)
 
-### 27. [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
+- ⭐ 132 分｜💬 89 留言｜👤 akkartik
 
-- ⭐ 88 分｜💬 14 留言｜👤 Olshansky
+### 28. [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
 
-### 28. [Guitar Hero, but for Hand Bells](https://dingdonghero.com)
+- ⭐ 64 分｜💬 25 留言｜👤 wanderingjew
 
-- ⭐ 63 分｜💬 12 留言｜👤 devbytes
+### 29. [A portable SCTP userland stack](https://github.com/sctplab/usrsctp)
 
-### 29. [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+- ⭐ 34 分｜💬 25 留言｜👤 mococa
 
-- ⭐ 47 分｜💬 18 留言｜👤 petabyt
+### 30. [How the US Economy Works – an interactive map](https://economy.fogpier.com/)
 
-### 30. [The Rise of Low Precision Floating Point](https://arxiv.org/abs/2611.00301)
-
-- ⭐ 62 分｜💬 17 留言｜👤 matt_d
+- ⭐ 108 分｜💬 37 留言｜👤 Indian_in_US
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- How the Graphs Get Made
-- The Engineering of Smartphone Cameras
-- The importance of understanding what the fuck is going on
-- Netflix viewers to pay BBC license fee even if they don't watch BBC
+- Elephant in the 伺服器 Room: >50% of WordPress Sites Run PHP That's EOL by Jan
+- The M-Vave FM-1 FM Synthesizer and the Success of 開源
+- Have You Tried Using Your 代理?
+- Heavy-lift drones deliver 55 tonnes of solar panels to live site
+- A curated selection of Arc-inspired browsers
+- Optimizing Rustc's next trait solver
+- Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)
+- I Like Working on Hard Problems
+- Disk Utility needs loving care and attention
+- People who refuse to let their gadgets die
+- Audible removes download option for purchased audiobooks
+- Spectral imaging through time – Elad Orbach
+- Leaked Gemini API Key Could Lead to Entire Google Account Suspension
+- Show HN: I made a tiny live replica of SFO
+- Claude may be putting a negative weight on solutions that are too correct
+- Domes
+- Hacker Laws
+- Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
+- Proof of the Extended Riemann Hypothesis from Axiom Math
+- Show HN: Flat fee 推論 limited by speed, not tokens
+- An open-source version of z-biotics
+- PocketBase has moved off GitHub
+- I Fucking Hate Snaps
+- Guitar Hero, but for Hand Bells
+- The Tao of Coding with 代理 Harnesses
+- Revisiting Importance Sampling
+- Show HN: RK3588 QEMU emulator running unmodified Armbian images
+- AI judges men more harshly: Gender bias in 人工智慧
+- UK DWP(Welfare and Pensions) services offline after cyber attack
 - Lua as a Query Language
-- Decoding the Sound of Golf Club Tags
-- What Changes When You Upgrade from PostgreSQL 18 to 19
-- Doug Lea's Malloc
 - Tilapia are multi-jawed monsters
 - Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles
-- Show HN: Archive95, an independent archive of the early 網頁
+- What Changes When You Upgrade from PostgreSQL 18 to 19
 - Does Task Framing Change How Claude 代碼 Works? A Preliminary Study
+- Scientists print human liver tissue in breakthrough that could save lives
+- GPT Sol 6.2 feels Nerfed
+- The Rise of Low Precision Floating Point
+- Show HN: Archive95, an independent archive of the early 網頁
+- Perplexity and Cloudflare decision models carry China bias
+- The Engineering of Smartphone Cameras
+- Russia's War Transforms Ukraine into a World-Leading Military Producer
+- The importance of understanding 什麼是 going on
+- Doug Lea's Malloc
 - Cryptography Incident Review Group
-- Conductive Dyes Could Turn Hair into EEG Electrodes
 - AI wiki clones are hurting your favourite wiki
-- M 5.0 earthquake - 5 km SW of Manhattan Beach, CA
+- The Wayback Machine has incorporated deep recursive crawls since late 2020
 - Werner Vogels' Tech predictions for 2027 and beyond
-- Physics Breakthrough Simulator
+- Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins
+- Conductive Dyes Could Turn Hair into EEG Electrodes
 - 為什麼 stop at Emacs? Native apps you or an AI reprogram in Clojure while they run
-- Not your typical DNS hosting
-- Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
-- Show HN: Videotex-UI – a React UI kit inspired by the French Minitel
+- Physics Breakthrough Simulator
+- Amazon Staff to Strike and Rally on Busiest Weekend of the Year
+- M 5.0 earthquake - 5 km SW of Manhattan Beach, CA
+- Silently degrading the 模型's capabilities is sabotage
+- Paolo Soleri built a utopian eco-city in the Arizona desert
 - Language Modeling Is Compression [pdf]
 - Show HN: Luciole Mono – terminal font designed for legibility
-- Paolo Soleri built a utopian eco-city in the Arizona desert
-- Evidence Claude silently degrades output, instructed to hide it from the user
-- Show HN: Venndetta, daily Venn diagram puzzles about real-world data
-- Show HN: Pippin – Message your agents from any device
+- Computer Disease (2020)
 - Moratorium
-- GGUF 大型語言模型 Models with Hidden Malware on Hugging Face Reached 2400 Victims
-- Learning Smalltalk with AI after reading a 1981 paper
+- Decoding the Sound of Golf Club Tags
+- Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
+- Patrick Collison you are wrong about street furniture!
+- Gmail "Send as" ends January 2027
+- How the Graphs Get Made
+- Show HN: Venndetta, daily Venn diagram puzzles about real-world data
 - Unkernel: Real Linux kernel, compiled to WebAssembly
-- An 更新 from Lapham's Quarterly
-- Rødhals Man: a life at the end of the Mesolithic world
+- GGUF 大型語言模型 Models with Hidden Malware on Hugging Face Reached 2400 Victims
 - Google's DeepCrossAttention achieves comparable 模型 quality up to 3x faster
-- How Old Electromechanical Pinball Machines Work
-- Diablo II
-- 1984 Hosting services are currently being brought back online
-- The return of the Xenon flash bug – Radxa Dragon Q8B edition
-- Credit card skimming scripts using WebRTC found on popular shopping sites
-- GPT 6.2 Astra Solves a Historical Mystery
-- The Balatro Timeline
-- Farewell
-- IBM MVS 3.8j Community Edition (52-year old OS)
-- Loom seamlessly combines weaving, knitting and braiding
-- Sydney Fire Ant Infestation
-- People who refuse to let their gadgets die
-- Exit Music for a Film
-- 構建 your own amp modeler: $78 DIY pedal kit from TONE3000
-- Nightmare mode: simulating disk failures
-- Rayshader 1.0: Exit the Matrix
-- 9/UX: a Macintosh-inspired desktop for 9front
-- 什麼是 the Metabolism-First Theory for the Origin of Life?
-- Google will soon share Android developers' addresses publicly
-- The race is not inevitable
-- ML compiler eng, your 工作 is NP-hard
-- Schneier: Recent outages have economic causes
-- Claude sabotaging ML research tasks?
-- The Comprehensive Guide to Encrypted 推論 with Tees
-- Show HN: Wwwet – 網頁 based webauthn and SSH and et client
-- Skala by Bjango
-- Civet: TypeScript superset that favors more types and less typing
-- Essential Reading in the Age of Math 2.0
-- Patients sue surgeons over 'smart' knees implanted without consent
-- Show HN: Analysis of Hacker News predictions since 2008
-- AI made self-hosting fun again
-- "What's Claude's fursona?" and other questions
-- False computer-checked proofs
-- Show HN: DragDropMath – Learn math by feel
-- Google DeepMind uses Gemini 4 agents to speed up quantum algorithm by up to 290x
+- Show HN: Pippin – Message your agents from any device
+- Learning Smalltalk with AI after reading a 1981 paper
 
 
 ---
