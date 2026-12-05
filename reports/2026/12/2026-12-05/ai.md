@@ -4,7 +4,7 @@
 
 ---
 
-### 1. [數產署釐清AI語音資料集爭議，3種語料取自Common Voice，未用於模型訓練，修正後將重新上架](https://www.ithome.com.tw/news/181049)
+### 1. [數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出](https://www.ithome.com.tw/news/181049)
 
 針對臺灣語音辨識專案Taiwan Tongues ASR CE的開源語音資料集爭議，數發部數位產業署於12月4日晚間10時發布最新說明，證實專案公開的國語、台語及英語資料集取自國際開放語料庫Mozilla Common Voice 22.0，但這些資料集為提供開發者測試用的示範語料，並未用於專案的語音辨識模型訓練。
 
@@ -16,7 +16,7 @@
 
 - 📰 **iThome 科技**
 
-### 3. [英��爾：AI加速器走向封裝級運算系統，未來將朝40倍以上光罩尺寸封裝技術發展](https://www.ithome.com.tw/news/181044)
+### 3. [英特爾：AI加速器走向封裝級運算系統，未來將朝40倍以上光罩尺寸封裝技術發展](https://www.ithome.com.tw/news/181044)
 
 隨著AI模型對運算效能、記憶體容量及頻寬的需求持續增加，AI加速器的效能提升已不再只是仰賴單一運算晶片，而是如何在單一封裝內整合更多運算、記憶體及I/O晶片，並提高晶片間的資料傳輸效率。英特爾（Intel）今日（12/4）舉行先進封裝技術說明會，宣布9倍光罩尺寸（Reticle Size）的EMIB-T封裝已開始初期生產，預計2027年擴大生產，未來更將挑戰超過40倍光罩尺寸的超大型封裝。
 
@@ -24,7 +24,7 @@
 
 ### 4. [上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入](https://www.ithome.com.tw/news/181043)
 
-因應企業AI應用衍生的資安風險，並進一步強化上市櫃公司資安治理，臺灣證券交易所於11月11日公布新版《上市上櫃公司資通安全管控指引》，該指引自2021年12月首次發布、2024年9月首次修訂後，如今再度修訂，此次共新增3條、修正10條，整部指引由41條增至44條。
+因應企業AI應用衍生的資安風險，並進一步強化上市櫃公司資安治理，臺灣證券交易所於11月11日公布新版《上市上櫃公司資通安全管控指引》，該指引自2021年12月首次發布、2024年9月首次修訂後��如今再度修訂，此次共新增3條、修正10條，整部指引由41條增至44條。
 
 - 📰 **iThome 科技**
 
@@ -36,7 +36,7 @@
 
 ### 6. [歐洲資料中心調查：AI資料中心搶電，接入歐洲電網平均要等6.1年](https://www.ithome.com.tw/news/181033)
 
-AI運算需求快速增加，資料中心業者面臨的挑戰已不只是取得足夠電力，還包括能否在需要的時間內接上電網。英國電力設備及能源解決方案業者AVK發布的《European Data Centre Power Review 2026-2027》調查報告顯示，歐洲大型資料中心（IT容量100MW以上）申請電網接入，平均等待時間已��6.1年；更值得注意的是，58%的受訪者預期，未來5年資料中心選址及能源決策將更重視取得電力的速度，而非降低碳排放。
+AI運算需求快速增加，資料中心業者面臨的挑戰已不只是取得足夠電力，還包括能否在需要的時間內接上電網。英國電力設備及能源解決方案業者AVK發布的《European Data Centre Power Review 2026-2027》調查報告顯示，歐洲大型資料中心（IT容量100MW以上）申請電網接���，平均等待時間已達6.1年；更值得注意的是，58%的受訪者預期，未來5年資料中心選址及能源決策將更重視取得電力的速度，而非降低碳排放。
 
 - 📰 **iThome 科技**
 
@@ -103,7 +103,7 @@ GitHub宣布公開測試儲存庫的SHA-256支援功能，開發者可透過網�
 
 - 📰 **iThome 科技**
 
-### 17. [英國擬禁止公共部��及關鍵基礎設施支付勒索贖金](https://www.ithome.com.tw/news/181018)
+### 17. [英國擬禁止公共部門及關鍵基礎設施支付勒索贖金](https://www.ithome.com.tw/news/181018)
 
 英國政府周四（12/3）宣布，將禁止公共部門及國家關鍵基礎設施營運商支付勒索贖金，並強制要求中大型企業通報勒索軟體攻擊事件，相關措施將納入下周公布的《國家網路安全行動計畫》（National Cyber Action Plan）。
 
@@ -117,7 +117,7 @@ GitHub宣布公開測試儲存庫的SHA-256支援功能，開發者可透過網�
 
 ### 19. [中國駭客發動大規模間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施](https://www.ithome.com.tw/news/181014)
 
-11月17日卡巴斯基揭露網路間諜活動Operation ShadowCloud，攻擊者鎖定包含臺灣��內的亞洲與非洲政府機關長期滲透，使用新型後門GitDoor、GraphDoor並濫用GitHub儲存庫，本週資安公司Apiiro公布最新發現，研判這波攻擊是中國駭客所為，範圍橫跨23個國家，為期至少兩年。臺灣是攻擊者主要的目標之一，曾對三大政黨、軍事供應商，以及關鍵基礎設施相關公司發動攻擊，並在九合一大選前夕仍持續活動。
+11月17日卡巴斯基揭露網路間諜活動Operation ShadowCloud，���擊者鎖定包含臺灣在內的亞洲與非洲政府機關長期滲透，使用新型後門GitDoor、GraphDoor並濫用GitHub儲存庫，本週資安公司Apiiro公布最新發現，研判這波攻擊是中國駭客所為，範圍橫跨23個國家，為期至少兩年。臺灣是攻擊者主要的目標之一，曾對三大政黨、軍事供應商，以及關鍵基礎設施相關公司發動攻擊，並在九合一大選前夕仍持續活動。
 
 - 📰 **iThome 科技**
 
@@ -127,7 +127,7 @@ Google周四（12/3）推出新一代醫療AI開放模型MedGemma 2，它奠基�
 
 - 📰 **iThome 科技**
 
-### 21. [IBM修補AIX與VIOS 20個��洞，包含兩個遠端執行程式碼或指令的重大漏洞](https://www.ithome.com.tw/news/181012)
+### 21. [IBM修補AIX與VIOS 20個漏洞，包含兩個遠端執行程式碼或指令的重大漏洞](https://www.ithome.com.tw/news/181012)
 
 IBM於11月30日發布公告，修補AIX作業系統及PowerVM Virtual I/O 伺服器（VIOS）共20個漏洞，影響AIX 7.2、7.3版及VIOS 4.1版，其中最嚴重的兩個漏洞CVE-2026-119106與CVE-2026-121835，CVSS 3.1評分均達9.8，兩者都可透過遠端發動攻擊，無須先行取得系統權限，也不需要使用者互動。
 
@@ -151,7 +151,7 @@ IBM於11月30日發布公告，修補AIX作業系統及PowerVM Virtual I/O 伺�
 
 - 📰 **iThome 科技**
 
-### 25. [8家科技巨頭聯合呼籲加速後量子密��學轉型](https://www.ithome.com.tw/news/181008)
+### 25. [8家科技巨頭聯���呼籲加速後量子密碼學轉型](https://www.ithome.com.tw/news/181008)
 
 Amazon、Anthropic、Apple、Cloudflare、Google、微軟、OpenAI及Oracle等8家科技業者周三（12/2）發布聯合聲明，表態支持美國政府加速後量子密碼學（Post-Quantum Cryptography，PQC）轉型的政策，呼籲各組織儘速採用美國國家標準暨技術研究院（NIST）制定的PQC演算法，並承諾協助全球企業及政府推動相關轉型。
 
@@ -171,7 +171,7 @@ Amazon、Anthropic、Apple、Cloudflare、Google、微軟、OpenAI及Oracle等8�
 
 ### 28. [GitHub Actions安全新制生效，公開儲存庫高權限PR工作流程須明確授權](https://www.ithome.com.tw/news/181006)
 
-GitHub自12月2日起正式實施GitHub Actions工作流程安全新制，在未設定適用事件政策的公開儲存庫中，預設封鎖由目標儲存庫拉取請求事件（pull_request_target）觸發的工作流程，管理者仍可透過政策明確允許執行。新制的目的是防止外部提交的惡��程式碼在高權限環境中執行，降低機密資訊外洩及軟體供應鏈遭入侵的風險。
+GitHub自12月2日起正式實施GitHub Actions工作流程安全新制，在未設定適用事件政策的公開儲存庫中，預設封鎖由目標儲存庫拉取請求事件（pull_request_target）觸發的工作流程，管理者仍可透過政策明確允許執行。新制的目的���防止外部提交的惡意程式碼在高權限環境中執行，降低機密資訊外洩及軟體供應鏈遭入侵的風險。
 
 - 📰 **iThome 科技**
 
@@ -183,7 +183,7 @@ Meta所屬資安團隊Red Team X揭露已修補的iPhone及iPad漏洞CVE-2026-65
 
 ### 30. [AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策](https://www.ithome.com.tw/news/181002)
 
-AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS Greenlight預覽版，可將企業作業程序及資安規範轉換為可執行的政策，���過數學邏輯檢查政策是否存在衝突或漏洞，並由獨立於AI代理人的政策引擎阻擋違規操作，減少企業逐一審核代理人操作的需求。
+AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS Greenlight預覽版，可將企業作業程序及資安規範轉換為可執行的政策，透過數學邏輯檢查政策是否存在衝突或漏洞，並由獨立於AI代理人的政策引擎阻擋違規操作，減少企業逐一審核代理人操作的需求。
 
 - 📰 **iThome 科技**
 
@@ -206,8 +206,8 @@ AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS G
 - CMF Speaker S and Speaker M Review: Pint-Sized Fun (**Wired**)
 - AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI (**Wired**)
 - The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s 如何 Watch It (**Wired**)
-- Disney Plus Discount Codes: 52% Off December 2026 (**Wired**)
 - Surfshark Promo Codes: 87% Off | December 2026 (**Wired**)
+- Disney Plus Discount Codes: 52% Off December 2026 (**Wired**)
 - Lenovo Coupon Codes: 15% Off in December 2026 (**Wired**)
 - Hoka Coupon Codes: 30% Off in December 2026 (**Wired**)
 - 30% Off Canon Promo Codes | December 2026 (**Wired**)
@@ -230,16 +230,16 @@ AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS G
 - The 8 最佳 TV Shows to Stream Right Now (December 2026) (**Wired**)
 - How the Trump Administration Turned USAID Over to a Far-Right Crank (**Wired**)
 - The Jensen Huang Scandal Has Only Gotten Worse (**Wired**)
-- SteelSeries Coupon Codes: 15% Off in December 2026 (**Wired**)
+- 20% Off Sephora Promo 代碼 | December 2026 (**Wired**)
 - Meta Quest Promo Codes and Coupons for December 2026 (**Wired**)
 - Bose Promo 代碼: 40% Off for December 2026 (**Wired**)
 - B&amp;H Photo Promo Codes and Deals This December 2026 (**Wired**)
-- 20% Off Sephora Promo 代碼 | December 2026 (**Wired**)
+- SteelSeries Coupon Codes: 15% Off in December 2026 (**Wired**)
 - Hostinger Promo 代碼: 85% Off for December 2026 (**Wired**)
 - Vitamix Promo Codes and Deals: $25 Off + Free Shipping (**Wired**)
+- 熱門 Tuft &amp; Needle Promo Codes for December 2026 (**Wired**)
 - 20% Off Samsung Promo 代碼 | December 2026 (**Wired**)
 - Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026 (**Wired**)
-- 熱門 Tuft &amp; Needle Promo Codes for December 2026 (**Wired**)
 - 新 Human Rights Complaint Targets OpenAI’s Emissions (**Wired**)
 - REA: The Open-Source AI Tool That Can Reverse 工程師 Almost Anything (2026 Guide) (**TechCrunch**)
 - How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO) (**TechCrunch**)
