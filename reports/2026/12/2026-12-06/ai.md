@@ -54,7 +54,7 @@ AI運算需求快速增加，資料中心業者面臨的挑戰已不只是取得
 
 ### 9. [AI模型愈來愈能辨識安全測試，OpenAI利用代理人發掘評估盲點](https://www.ithome.com.tw/news/181025)
 
-OpenAI公開目前評估AI模型是否遵守人類指令及安全規範的方法，指出隨著模型能力提升，模型愈來愈容易察覺自己正在接受測試，可能因此改變行為，使安全評估結果��必能反映實際部署情況。因此OpenAI除了透過靜態評估檢查已知風險，也在模型訓練及部署期間監控異常行為，並利用AI代理人進行對抗性稽核，發掘尚未掌握的安全問題。
+OpenAI公開目前評估AI模型是否遵守人類指令及安全規範的方法，指出隨著模型能力提升，模型愈來愈容易察覺自己正在接受測試，可能因此改變行為，使安全評估結果未必能反映實際部署情況。因此OpenAI除了透過靜態評估檢查已知風險，也在模型訓練及部署期間監控異常行為，並利用AI代理人進行對抗性稽核，發掘尚未掌握的安全問題。
 
 - 📰 **iThome 科技**
 
@@ -66,7 +66,7 @@ Java應用程式開發框架Spring的開發團隊宣布，與JetBrains合作推�
 
 ### 11. [金管會調整IFRS永續揭露接軌規定，放寬小型企業揭露及確信要求](https://www.ithome.com.tw/news/181024)
 
-金管會周四(12/3)預告修正上市櫃公司年報及公開說明書相關準則，調整企業接軌IFRS永續揭露準則（IFRS Sustainability Disclosure Standards）的適用門檻、揭露內容、確信要求及申���時程，減輕小型上市櫃公司的導入負擔。其中，第三階段強制接軌對象將由原先未達50億元的上市櫃公司，調整為實收資本額達20億元以上、未達50億元，或資本額未達20億元但屬環境部指定應盤查登錄及查驗的排放源企業，自2028會計年度起適用。
+金管會周四(12/3)預告修正上市櫃公司年報及公開說明書相關準則，調整企業接軌IFRS永續揭露準則（IFRS Sustainability Disclosure Standards）的適用門檻、揭露內容、確信要求及申報時程，減輕小型上市櫃公司的導入負擔。其中，第三階段強制接軌對象將由原先未達50億元的上市櫃公司，調整為實收資本額達20億元以上、未達50億元，或資本額未達20億元但屬環境部指定應盤查登錄及查驗的排放源企業，自2028會計年度起適用。
 
 - 📰 **iThome 科技**
 
@@ -81,7 +81,7 @@ Java應用程式開發框架Spring的開發團隊宣布，與JetBrains合作推�
 
 ### 13. [Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響](https://www.ithome.com.tw/news/181021)
 
-Linux開��團隊近日揭露及修補存在近21年的重大漏洞CVE-2026-139281，攻擊者可透過傳送特製IPv6封包，繞過Linux防火牆規則，存取原本受到限制的網路服務，CVSS嚴重程度達9.1分。
+Linux開發團隊近日揭露及修補存在近21年的重大漏洞CVE-2026-139281，攻擊者可透過傳送特製IPv6封包，繞過Linux防火牆規則，存取原本受到限制的網路服務，CVSS嚴重程度達9.1分。
 
 - 📰 **iThome 科技**
 
@@ -105,7 +105,7 @@ GitHub宣布公開測試儲存庫的SHA-256支援功能，開發者可透過網�
 
 ### 17. [英國擬禁止公共部門及關鍵基礎設施支付勒索贖金](https://www.ithome.com.tw/news/181018)
 
-英國政府周四（12/3）宣布，將禁止公共部門及國家關鍵基礎設施營運商支付勒索贖金，並強制要求��大型企業通報勒索軟體攻擊事件，相關措施將納入下周公布的《國家網路安全行動計畫》（National Cyber Action Plan）。
+英國政府周四（12/3）宣布，將禁止公共部門及國家關鍵基礎設施營運商支付勒索贖金，並強制要求中大型企業通報勒索軟體攻擊事件，相關措施將納入下周公布的《國家網路安全行動計畫》（National Cyber Action Plan）。
 
 - 📰 **iThome 科技**
 
@@ -141,7 +141,7 @@ IBM於11月30日發布公告，修補AIX作業系統及PowerVM Virtual I/O 伺�
 
 ### 23. [Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用](https://www.ithome.com.tw/news/181010)
 
-12月3日美國網路安全與基礎設施安全局（CISA）更新已知遭利用的漏洞名單���KEV），原因是已掌握新漏洞CVE-2026-87887遭積極利用的證據而將其加入，此漏洞影響Acronis Backup plugin for cPanel &amp;amp; WHM與Acronis Backup extension for Plesk，為授權不正確造成的弱點，
+12月3日美國網路安全與基礎設施安全局（CISA）更新已知遭利用的漏洞名單（KEV），原因是已掌握新漏洞CVE-2026-87887遭積極利用的證據而將其加入，此漏洞影響Acronis Backup plugin for cPanel &amp;amp; WHM與Acronis Backup extension for Plesk，為授權不正確造成的弱點，
 
 - 📰 **iThome 科技**
 
@@ -153,7 +153,7 @@ IBM於11月30日發布公告，修補AIX作業系統及PowerVM Virtual I/O 伺�
 
 ### 25. [8家科技巨頭聯合呼籲加速後量子密碼學轉型](https://www.ithome.com.tw/news/181008)
 
-Amazon、Anthropic、Apple、Cloudflare、Google、微軟、OpenAI及Oracle等8家科技業者周三（12/2）發布聯合聲明，表態支持美國政府加速���量子密碼學（Post-Quantum Cryptography，PQC）轉型的政策，呼籲各組織儘速採用美國國家標準暨技術研究院（NIST）制定的PQC演算法，並承諾協助全球企業及政府推動相關轉型。
+Amazon、Anthropic、Apple、Cloudflare、Google、微軟、OpenAI及Oracle等8家科技業者周三（12/2）發布聯合聲明，表態支持美國政府加速後量子密碼學（Post-Quantum Cryptography，PQC）轉型的政策，呼籲各組織儘速採用美國國家標準暨技術研究院（NIST）制定的PQC演算法，並承諾協助全球企業及政府推動相關轉型。
 
 - 📰 **iThome 科技**
 
@@ -183,7 +183,7 @@ Meta所屬資安團隊Red Team X揭露已修補的iPhone及iPad漏洞CVE-2026-65
 
 ### 30. [AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策](https://www.ithome.com.tw/news/181002)
 
-AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS Greenlight預覽版，可將企業作業程序及資安規範轉換為可執行的政策，透過數學邏輯檢查政策是否存在衝突或漏洞，並由獨立於AI代理人的政策引擎阻擋違規操作，減少企業逐一審核代理人操作的需求。
+AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS Greenlight預覽版，可將企業作業程序及資安規範轉換為可執行的政策，��過數學邏輯檢查政策是否存在衝突或漏洞，並由獨立於AI代理人的政策引擎阻擋違規操作，減少企業逐一審核代理人操作的需求。
 
 - 📰 **iThome 科技**
 
@@ -191,6 +191,11 @@ AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS G
 
 ### 更多 AI 新聞 (70則)
 
+- Tidal Is Building a Safe Haven From AI Music Slop (**Wired**)
+- 8 最佳 Space Heaters (2026): Tested, Measured, and Mistreated (**Wired**)
+- Akai MPC Sample Review: I Made a Beat in 5 Minutes (**Wired**)
+- A 新 Map Reveals That Empty Space Is far More Complex Than It Once Seemed (**Wired**)
+- A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond (**Wired**)
 - Vagueposting Is Fueling AI-Related Encryption Panic (**Wired**)
 - Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is (**Wired**)
 - Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know 為什麼 It Failed (**Wired**)
@@ -206,8 +211,8 @@ AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS G
 - CMF Speaker S and Speaker M Review: Pint-Sized Fun (**Wired**)
 - AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI (**Wired**)
 - The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s 如何 Watch It (**Wired**)
-- Surfshark Promo Codes: 87% Off | December 2026 (**Wired**)
 - Disney Plus Discount Codes: 52% Off December 2026 (**Wired**)
+- Surfshark Promo Codes: 87% Off | December 2026 (**Wired**)
 - Lenovo Coupon Codes: 15% Off in December 2026 (**Wired**)
 - Hoka Coupon Codes: 30% Off in December 2026 (**Wired**)
 - 30% Off Canon Promo Codes | December 2026 (**Wired**)
@@ -230,17 +235,12 @@ AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS G
 - The 8 最佳 TV Shows to Stream Right Now (December 2026) (**Wired**)
 - How the Trump Administration Turned USAID Over to a Far-Right Crank (**Wired**)
 - The Jensen Huang Scandal Has Only Gotten Worse (**Wired**)
-- 20% Off Sephora Promo 代碼 | December 2026 (**Wired**)
+- SteelSeries Coupon Codes: 15% Off in December 2026 (**Wired**)
 - Meta Quest Promo Codes and Coupons for December 2026 (**Wired**)
 - Bose Promo 代碼: 40% Off for December 2026 (**Wired**)
 - B&amp;H Photo Promo Codes and Deals This December 2026 (**Wired**)
-- SteelSeries Coupon Codes: 15% Off in December 2026 (**Wired**)
+- 20% Off Sephora Promo 代碼 | December 2026 (**Wired**)
 - Hostinger Promo 代碼: 85% Off for December 2026 (**Wired**)
-- Vitamix Promo Codes and Deals: $25 Off + Free Shipping (**Wired**)
-- 20% Off Samsung Promo 代碼 | December 2026 (**Wired**)
-- Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026 (**Wired**)
-- 熱門 Tuft &amp; Needle Promo Codes for December 2026 (**Wired**)
-- 新 Human Rights Complaint Targets OpenAI’s Emissions (**Wired**)
 - REA: The Open-Source AI Tool That Can Reverse 工程師 Almost Anything (2026 Guide) (**TechCrunch**)
 - How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO) (**TechCrunch**)
 - 熱門 10 AI Tools That Will Transform Your Content Creation in 2025 (**TechCrunch**)
