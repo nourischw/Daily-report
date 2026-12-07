@@ -4,202 +4,206 @@
 
 ---
 
-### 1. [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/)
+### 1. [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/)
 
-- ⭐ 163 分｜💬 31 留言｜👤 FiderHi
+- ⭐ 482 分｜💬 99 留言｜👤 harmoni-pet
 
-### 2. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
+### 2. [Little Snitch 7 is available](https://www.obdev.at/products/littlesnitch/index.html)
 
-- ⭐ 232 分｜💬 107 留言｜👤 fireflysentinel
+- ⭐ 88 分｜💬 59 留言｜👤 gilmead
 
-### 3. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
+### 3. [Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies](https://arxiv.org/abs/2612.07426)
 
-- ⭐ 78 分｜💬 35 留言｜👤 eatitraw
+- ⭐ 64 分｜💬 21 留言｜👤 bathory
 
-### 4. [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
+### 4. [RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
 
-- ⭐ 57 分｜💬 37 留言｜👤 reasonableklout
+- ⭐ 419 分｜💬 116 留言｜👤 gaybees
 
-### 5. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+### 5. [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
 
-- ⭐ 834 分｜💬 304 留言｜👤 iamjs
+- ⭐ 44 分｜💬 7 留言｜👤 woodruffw
 
-### 6. [FreeCAD 26.3 發布, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
+### 6. [Lawmakers Probe Data 安全 at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
 
-- ⭐ 41 分｜💬 4 留言｜👤 AlenaSato
+- ⭐ 65 分｜💬 28 留言｜👤 Bender
 
-### 7. [硬體 design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
+### 7. [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
 
-- ⭐ 48 分｜💬 8 留言｜👤 teleforce
+- ⭐ 371 分｜💬 125 留言｜👤 quintussss
 
-### 8. [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)
+### 8. [Converge (YC S23) is 招聘 a product 工程師 (NYC)](https://www.runconverge.com/careers/product-engineer)
 
-- ⭐ 243 分｜💬 234 留言｜👤 m-hodges
+- ⭐ 1 分｜💬 0 留言｜👤 thomashlvt
 
-### 9. [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+### 9. [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
 
-- ⭐ 471 分｜💬 77 留言｜👤 thetrustworthy
+- ⭐ 27 分｜💬 5 留言｜👤 NaOH
 
-### 10. [開源 firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)
+### 10. [If you use Tokio, you should override the default allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/)
 
-- ⭐ 146 分｜💬 39 留言｜👤 mateusz6768
+- ⭐ 72 分｜💬 32 留言｜👤 rusbus
 
-### 11. [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
+### 11. [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2)
 
-https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html
+https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;Tesla-spacex-elon-musk-merger-ma-...
 
-- ⭐ 392 分｜💬 266 留言｜👤 mcbobgorge
+- ⭐ 169 分｜💬 275 留言｜👤 ViktorRay
 
-### 12. [大型語言模型 UI smells and 如何 avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+### 12. [Ask HN: Were you notified by DoorDash about its 274M-account data breach?](https://news.ycombinator.com/item?id=50795410)
 
-- ⭐ 870 分｜💬 294 留言｜👤 supermatt
+This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.According to HIBP, the compromised data includes names,
 
-### 13. [Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
+- ⭐ 355 分｜💬 107 留言｜👤 jamesdwilson
 
-- ⭐ 69 分｜💬 16 留言｜👤 alex_young
+### 13. [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
 
-### 14. [The Arraylist That Never Moves](https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html)
+- ⭐ 21 分｜💬 4 留言｜👤 nathanfig
 
-- ⭐ 21 分｜💬 4 留言｜👤 shkhuz
+### 14. [NamiOS: Declarative, Opinionated and Polished Linux](https://namios.dev/namios)
 
-### 15. [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)
+- ⭐ 36 分｜💬 25 留言｜👤 jktyjvhubb
 
-- ⭐ 103 分｜💬 9 留言｜👤 stingrae
+### 15. [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://wasmdroid.dev/)
 
-### 16. [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
+- ⭐ 238 分｜💬 48 留言｜👤 lucamark
 
-- ⭐ 289 分｜💬 190 留言｜👤 martin_hansen
+### 16. [Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died](https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating)
 
-### 17. [The Proof in the 代碼](https://www.quantabooks.org/books/the-proof-in-the-code/)
+- ⭐ 40 分｜💬 2 留言｜👤 PaulHoule
 
-- ⭐ 12 分｜💬 0 留言｜👤 kristianpaul
+### 17. [Bento: Take 軟體 Apart](https://takeitapart.app/)
 
-### 18. [構建 a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion)
+- ⭐ 84 分｜💬 46 留言｜👤 auraham
 
-- ⭐ 109 分｜💬 29 留言｜👤 robrain
+### 18. [Electronic 硬體 design rules](https://predictabledesigns.com/hardware-design-rules-never-break/)
 
-### 19. [Visited Links Are Purple](https://dbushell.com/2026/11/16/visited-links/)
+- ⭐ 495 分｜💬 145 留言｜👤 teleforce
 
-- ⭐ 14 分｜💬 1 留言｜👤 surprisetalk
+### 19. [ASCII Validation from 2.5 to 114 GB/s with SIMD](https://modulovalue.com/blog/vectorizing-ascii-decoding/)
 
-### 20. [Lutnick Meddled in NVIDIA Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)
+- ⭐ 12 分｜💬 0 留言｜👤 theanonymousone
 
-- ⭐ 563 分｜💬 327 留言｜👤 cdrnsf
+### 20. [When your kids cut snowflakes this December, teach them prime factorization](https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/)
 
-### 21. [How fast can you break an elliptic curve?](https://ecdlp.live/)
+- ⭐ 129 分｜💬 63 留言｜👤 moultano
 
-- ⭐ 246 分｜💬 71 留言｜👤 grittygrease
+### 21. [The smooth 4D Poincaré conjecture is false](https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/)
 
-### 22. [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)
+- ⭐ 118 分｜💬 86 留言｜👤 goatley
 
-- ⭐ 266 分｜💬 68 留言｜👤 bennydog224
+### 22. [Good Product Development Teams Have Messy Boundaries](https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries/)
 
-### 23. [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/)
+- ⭐ 4 分｜💬 0 留言｜👤 surprisetalk
 
-- ⭐ 55 分｜💬 13 留言｜👤 gnabgib
+### 23. [Optimizing beyond the compiler with kernel‑checked equivalence proofs](https://tacitresearch.com/blog/proved-faster-machine-code/)
 
-### 24. [The bitter lesson for 代理 memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+- ⭐ 45 分｜💬 7 留言｜👤 nathan-barry
 
-- ⭐ 590 分｜💬 180 留言｜👤 tosh
+### 24. [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
 
-### 25. [Style in body is now valid HTML](https://olliewilliams.xyz/blog/style-in-body-now-valid/)
+- ⭐ 201 分｜💬 64 留言｜👤 fbrusch
 
-- ⭐ 57 分｜💬 23 留言｜👤 speckx
+### 25. [Formally verifying Erlang/Elixir programs with embedded Lean proofs](https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean)
 
-### 26. [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536)
+- ⭐ 159 分｜💬 29 留言｜👤 encyclopedism
 
-- ⭐ 192 分｜💬 59 留言｜👤 MrBuddyCasino
+### 26. [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
 
-### 27. [Quantization Everywhere with Rotated Fourier Surrogate](https://arxiv.org/abs/2612.00568)
+I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon a
 
-- ⭐ 70 分｜💬 5 留言｜👤 E-Reverance
+- ⭐ 16 分｜💬 8 留言｜👤 dylanhouli
 
-### 28. [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
+### 27. [Jensen Huang Says Quiet Part Out Loud: In Silicon Valley, Laws Are Optional](https://www.techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional/)
 
-- ⭐ 554 分｜💬 437 留言｜👤 potluri
+- ⭐ 15 分｜💬 0 留言｜👤 hn_acker
 
-### 29. [Learnings from running an 大型語言模型 honeypot 網絡](https://vectoral.com/blog/llm-honeypot-network)
+### 28. [Z86_PC – Full PC Platform and FPGA SoC for Z86](https://github.com/nand2mario/z86_pc)
 
-- ⭐ 90 分｜💬 17 留言｜👤 konnora
+- ⭐ 50 分｜💬 5 留言｜👤 bananaboy
 
-### 30. [Using Kindle Paperwhite first gen (5th gen) in 2026](https://issei.space/blog/kindle-paperwhite-5th-gen-2026/)
+### 29. [Volumetric 3D based on two-frequency upconversion of Er3-doped Tellurite (2024)](https://opg.optica.org/ao/abstract.cfm?uri=ao-63-31-8054)
 
-- ⭐ 112 分｜💬 78 留言｜👤 issei
+- ⭐ 20 分｜💬 3 留言｜👤 peter_d_sherman
+
+### 30. [This Month in Ladybird – November 2026](https://ladybird.org/newsletter/2026-11-30/)
+
+- ⭐ 12 分｜💬 0 留言｜👤 quux
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- Artie (YC S23) Is 招聘 資深/Staff Engineers and Enterprise AES
+- The Flattening of Culture Enters the A.I. Era
+- NSA weighing restrictions on AI-powered cryptography work
+- Show HN: Low-Poly Version of Helsinki
+- Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s
+- Visited Links Are Purple
+- FreeCAD 26.3 發布, moving to three releases a year
+- I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
+- Intel confirms hyper-threading flaw across multiple CPU generations
+- 構建 a 100% Local Family Medical Companion on Mac with Google MedGemma 2
+- 開源 firmware for MediaTek MT7601U USB WiFi cards
+- Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+- Amazon Ergo vs. Claude: A 代碼 Review Benchmark
+- Making open-source models reliable research assistants for mathematicians
+- Hence-mini 4B and 9B: Small Apache 2.0 autocomplete models for local use
+- The bitter lesson for 代理 memory
+- So all 軟體 is free as in money now?
+- Sift: The Lisp formatter I kept trying to write (+lint and LSP)
+- Over €15M in U.S. computer chips stolen in Amsterdam's Schiphol Airport
+- Sovereign Agents: The Pathway to Irreversible Loss of Control
+- Anonymous Lean proof of resolution of singularities
+- Sparse attention offload to SSD from MiniMax
+- Funny Bugs: DMA Myths
+- A Design for a Mechanical Computer
+- Show HN: Replace ads with words you want to learn
+- Chess Openings
+- Eavesdropping on the NSA – What Are They Telling the AI Labs?
+- 大型語言模型 UI smells and 如何 avoid them
+- Show HN: German Enigma Machine Walkthrough
+- How fast can you break an elliptic curve?
+- Claude now burns your own tokens preparing bug reports for Anthropic
+- NVIDIA, OpenAI, Microsoft Form Consortium to Boost AI 代理 Interoperability
+- Lutnick Meddled in NVIDIA Probes So Much That His Deputies Went to FBI
+- Cracking the cryptogram in a Zürich law firm's window
+- I Found an RCE on www.Google.com
+- A California lawmaker wants to stop AI from being used to write the state's laws
+- I randomly started caring about coconut water
+- The Arraylist That Never Moves
+- What would it mean if RSA and ECC were "broken"
+- A Wave of Data Leaks in Japan Comes from a Single Marketing Tool
+- Using Kindle Paperwhite first gen (5th gen) in 2026
+- Quantifying the Mathocalypse
+- Stolen HashiCorp release keys put Terraform and Vault users at risk
+- Ask HN: Is there a real need for agentic transactions?
+- There's no reason for 軟體 to be slow anymore
+- Show HN: Reduce 代理 cost without affecting perfermance using typesafe's Jev
+- The Proof in the 代碼
 - "ARR" Stands for "Fraud"
-- Robotic dog designed to scare off bears
-- John Scalzi – Five Years a Church Owner
-- Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU
-- Chrome's P-256 CA distrust is about the intermediate's key, not your site key
-- Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB
-- Enough with the Implausible 'Alice Huang Might Not Be a Spy' Spin
-- What a Framer site looks like as an Astro project
-- What It Takes to Make Critical Mineral Recovery Bankable and Insurable
-- Mid-conversation 系統 instructions in the Gemini API
-- French chateau owner takes Google to court over fake reviews
-- Making It Easier to 構建 and Ship Games on Xbox
-- Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens
-- 開源 Firmware for Realtek RTL8811CU/RTL8821CU USB WiFi Cards
-- Show HN: Plastic disk force chain simulator
-- How Hot Are Mitochondria?
-- Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption
-- OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+- California to chatbot-weary customers: Starting in 2027, you can demand a human
 - Joint statement from Anthropic and OpenAI on recent advances in cryptography
+- Learnings from running an 大型語言模型 honeypot 網絡
+- Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts
+- John Scalzi – Five Years a Church Owner
+- 為什麼 NYC is trying to ban street-legal e-bikes
+- Robotic dog designed to scare off bears
+- Making It Easier to 構建 and Ship Games on Xbox
+- Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB
+- Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens
+- Show HN: Free Bank Money – how I earned $8300 opening US bank accounts
+- OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+- Mt. Gox still hasn't finished paying creditors, 12 years on
+- Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU
+- Quantization Everywhere with Rotated Fourier Surrogate
 - Snakes can cartwheel, hilarious 新 slow-motion footage shows
-- Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens
+- FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks
 - Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer 程式設計
-- Show HN: MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap
-- Project Gutenberg stuck offline after vandal turns book pages into link farm
-- The 100x Trap
-- Wireshark 5.0 connects packets to the processes behind them
-- Show HN: We built a supersonic rocket from scratch
-- An Antikythera Field Trip
-- MAI Transcribe 2.5: The 新 frontier of speech recognition
-- Your Attention Costs $100k
-- DOJ now investigating Alice Huang for potential foreign 代理 violations
+- Terraforming Mars Is Now an Engineering Problem
 - Intellectual Debt After Generative AI
-- Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything
-- Killed Any Mutants Lately?
-- Gaia unveils two-billion-star map of our galaxy and beyond
-- OpenAI trails internal targets in year-end push to increase revenue
-- Lisp machines refuse to stay consigned to the parentheses of history
-- Cryptography rumors are getting more specific
-- Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism
-- Plato's Key-a rotation and a global scale let an 大型語言模型 use other's representations
-- Intel confirms Hyper-Threading flaw in several CPUs
-- The need for at least a third 行動 OS option
-- Ed448 – Goldilocks and Elliptic Curve Cryptography
-- Two-Photon Mesoscope
-- Minisign 2 Is Here
-- Six Years of Mathematics
-- OpenBridge, a modern standard for industrial UIs
-- Science fiction for people who hate science fiction
-- Google Play Integrity locks out alternative operating systems
-- OpenSSH: "switch default key type generated to ECDSA NISTP384"
-- Show HN: Plays – a video player for macOS and Linux that gets HDR right
-- Show HN: Opsh – A terminal AI 助手 for Linux servers over SSH
-- AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment
-- Owls in Towels
-- The Last Human Release of SQLite
-- OpenEMR Electronic Health Record Platform Under Siege
-- QSL? (Do You Confirm Receipt of My Transmission?) (2022)
-- Collecting waste via onderground pipes in the Sluisbuurt (Dutch)
-- My bike was stolen. I tracked it down and got it back
-- Cem's Bottle Caps – a childhood collection, browsable by drink, color and year
-- Mistral Vibe: The coding 代理 for chonky codebases
-- Celestial Navigation
-- LG Energy Halts Global Production After Cyberattack
-- Earth 64: Any place on Earth as a Super Mario 64 level
-- Variable-Length Integers in Go
-- Timekeeping at Akhet Khufu, as Shown by the Diary of Merer
-- The Busy Beaver Frontier (2020) [pdf]
-- They should be dead: how snow insects survive freezing temps
-- Claude Coke: Would Al agents buy cocaine from the dark 網頁?
+- HashiCorp's keys to the kingdom allegedly nicked in GitHub raid
+- How Hot Are Mitochondria?
+- Your Attention Costs $100k
 
 
 ---
