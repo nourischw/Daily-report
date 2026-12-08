@@ -4,216 +4,212 @@
 
 ---
 
-### 1. [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+### 1. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 
-- ⭐ 162 分｜💬 82 留言｜👤 wglb
+- ⭐ 174 分｜💬 75 留言｜👤 ollin
 
-### 2. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+### 2. [安全 更新 Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
 
-https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;
+- ⭐ 645 分｜💬 250 留言｜👤 Arqu
 
-- ⭐ 514 分｜💬 118 留言｜👤 acossta
+### 3. [Updates to R2 Pricing in 2027](https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/)
 
-### 3. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- ⭐ 121 分｜💬 61 留言｜👤 esnard
+
+### 4. [Australia Post hacked, data of 5M customers accessed](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html)
+
+- ⭐ 103 分｜💬 42 留言｜👤 armcat
+
+### 5. [Donald Knuth, Near the End](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+
+- ⭐ 284 分｜💬 203 留言｜👤 encyclopedism
+
+### 6. [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+
+2016: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=131341832018: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1774568810 years ago today, I posted on here because I didn&#x27;t know what
+
+- ⭐ 1155 分｜💬 186 留言｜👤 throwAwayXYZ69
+
+### 7. [Ask HN: I'm Burned Out](https://news.ycombinator.com/item?id=50808749)
+
+I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allo
+
+- ⭐ 148 分｜💬 73 留言｜👤 allanmacgregor
+
+### 8. [Plasma physics progress towards fusion energy](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
+
+- ⭐ 27 分｜💬 15 留言｜👤 sam
+
+### 9. ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en)
+
+- ⭐ 240 分｜💬 166 留言｜👤 DeepLogin
+
+### 10. [The EU is sneaking Chat Control mass surveillance through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)
+
+- ⭐ 71 分｜💬 25 留言｜👤 iamnothere
+
+### 11. [Show HN: Gaussian Splat of a Blue Morpho Didius](https://superspl.at/scene/5a0f9818)
+
+Setup: https:&#x2F;&#x2F;x.com&#x2F;DanyBittel&#x2F;status&#x2F;2097631968401777102Morpho Achilles: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f51d32beMorpho Rhetenor: Helena: https:&#x2F;&#x2F;sup
+
+- ⭐ 115 分｜💬 19 留言｜👤 danybittel
+
+### 12. [系統 Settings and its last mile problem](https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/)
+
+- ⭐ 35 分｜💬 7 留言｜👤 surprisetalk
+
+### 13. [Solving the 1B Concurrent Connections (C1B) Problem on My Laptop](https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/)
+
+- ⭐ 18 分｜💬 3 留言｜👤 birdculture
+
+### 14. [Repurposing dark fiber for high-resolution surveillance of urban wildlife](https://www.nature.com/articles/s43247-025-02904-y)
+
+- ⭐ 48 分｜💬 7 留言｜👤 rendx
+
+### 15. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
 
 Six years ago, the HN comment https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had
 
-- ⭐ 828 分｜💬 89 留言｜👤 susam
+- ⭐ 1228 分｜💬 148 留言｜👤 susam
 
-### 4. [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
+### 16. [Frank Miller, Comic Book Titan, Dies at 69](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
 
-- ⭐ 110 分｜💬 8 留言｜👤 mtlynch
+- ⭐ 25 分｜💬 2 留言｜👤 toomanyrichies
 
-### 5. [神經網絡 Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
+### 17. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
 
-- ⭐ 70 分｜💬 6 留言｜👤 lnyan
+https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;
 
-### 6. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973)
+- ⭐ 733 分｜💬 167 留言｜👤 acossta
 
-I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon a
+### 18. [QuestDB (YC S20) Is 招聘 a Core 資料庫 工程師](https://questdb.com/careers/core-database-engineer/)
 
-- ⭐ 514 分｜💬 462 留言｜👤 dylanhouli
+- ⭐ 1 分｜💬 0 留言｜👤 nhourcard
 
-### 7. [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+### 19. [Record number of downloads and donations for LibreOffice](https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/)
 
-- ⭐ 220 分｜💬 62 留言｜👤 talboren
+- ⭐ 237 分｜💬 65 留言｜👤 speckx
 
-### 8. [Real Tracks Are Becoming Too Expensive for Racing Games](https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games)
+### 20. [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888)
 
-- ⭐ 31 分｜💬 22 留言｜👤 haunter
+- ⭐ 611 分｜💬 579 留言｜👤 magoghm
 
-### 9. [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+### 21. [Anthropic makes first payment in record £1.1B settlement](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html)
 
-- ⭐ 505 分｜💬 284 留言｜👤 nathanfig
+- ⭐ 86 分｜💬 65 留言｜👤 girish_r
 
-### 10. [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+### 22. [Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel](https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/)
 
-- ⭐ 318 分｜💬 100 留言｜👤 handfuloflight
+- ⭐ 59 分｜💬 10 留言｜👤 dbspin
 
-### 11. [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504)
+### 23. [Trust no single read: repairing 40-year-old Apple II floppies by majority vote](https://norsewanderer.com/blog/BlogDSK7.html)
 
-Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t r
+- ⭐ 54 分｜💬 27 留言｜👤 mheilemann
 
-- ⭐ 263 分｜💬 243 留言｜👤 nonethewiser
+### 24. [Jeveration: A frozen vision-language 模型 –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
 
-### 12. [The life and times of "Colorless green ideas sleep furiously"](https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/)
+- ⭐ 138 分｜💬 21 留言｜👤 Naracion
 
-- ⭐ 18 分｜💬 14 留言｜👤 comeagain
+### 25. [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
 
-### 13. [First footage of an anglerfish sucking prey into its toothed maw](https://www.cbc.ca/lite/story/9.7447059)
+- ⭐ 10 分｜💬 0 留言｜👤 rafaelc
 
-- ⭐ 75 分｜💬 17 留言｜👤 colinprince
+### 26. [Kite Gas/Fuel Ship](https://www.oceanergy.com/kite-gas-fuel-ship/)
 
-### 14. [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
+- ⭐ 11 分｜💬 4 留言｜👤 usrusr
 
-- ⭐ 331 分｜💬 193 留言｜👤 NaOH
+### 27. [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
 
-### 15. [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+- ⭐ 338 分｜💬 206 留言｜👤 wglb
 
-Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared
+### 28. [Clx 0.6.0: Lua native compiler passes Lua 5.5.1 測試 suite](https://news.ycombinator.com/item?id=50782864)
 
-- ⭐ 78 分｜💬 21 留言｜👤 jlev1
+Hi all,Clx 0.6.0 is out. It&#x27;s an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.The main highlight in 0.6.0 is that clx now pa
 
-### 16. [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
+- ⭐ 76 分｜💬 22 留言｜👤 _samt_
 
-- ⭐ 254 分｜💬 60 留言｜👤 blnkhz
+### 29. [State of AI 2026 by OpenRouter](https://openrouter.ai/state-of-ai/2026)
 
-### 17. [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
+- ⭐ 7 分｜💬 0 留言｜👤 vinhnx
 
-- ⭐ 543 分｜💬 147 留言｜👤 gaybees
+### 30. [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
 
-### 18. [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)
-
-- ⭐ 37 分｜💬 6 留言｜👤 pavelevst
-
-### 19. [Building a theorem prover in pure TypeScript Types and proving Riemann with it](https://github.com/FrickHazard/typescript-riemann-hypothesis)
-
-All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into TypeScript types that a TS kernel can check. It is 
-
-- ⭐ 60 分｜💬 22 留言｜👤 FrickHazard
-
-### 20. [Let's Make a Theremin](https://blog.coredump.cx/p/lets-make-a-theremin)
-
-- ⭐ 28 分｜💬 8 留言｜👤 surprisetalk
-
-### 21. [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude 代碼](https://getfrostbyte.dev/?via=hn)
-
-Hi HN! I&#x27;m Thomas.I&#x27;ve been triyng to 構建 and plan apps since I was 13 (I&#x27;m 22 now). I&#x27;ve tried using Trello, Notion, Linear and a few other tools, but none of them have really h
-
-- ⭐ 18 分｜💬 8 留言｜👤 Skyfall106
-
-### 22. [OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d)
-
-- ⭐ 125 分｜💬 55 留言｜👤 luu
-
-### 23. [Dehydrated tardigrades may be able to survive a millennium on Mars](https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars)
-
-- ⭐ 79 分｜💬 25 留言｜👤 gmays
-
-### 24. [The enduring appeal of the puzzle game](https://thebaffler.com/latest/blockheads-dolan)
-
-- ⭐ 8 分｜💬 0 留言｜👤 ohjeez
-
-### 25. [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
-
-- ⭐ 531 分｜💬 175 留言｜👤 quintussss
-
-### 26. [The trouble with five (2007)](https://plus.maths.org/trouble-five)
-
-- ⭐ 38 分｜💬 4 留言｜👤 vismit2000
-
-### 27. [Sidewalk Archive: How has ordinary life changed since the earliest films?](https://www.sidewalkarchive.com)
-
-- ⭐ 28 分｜💬 5 留言｜👤 benbreen
-
-### 28. [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2)
-
-https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;Tesla-spacex-elon-musk-merger-ma-...https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5...
-
-- ⭐ 337 分｜💬 556 留言｜👤 ViktorRay
-
-### 29. [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
-
-- ⭐ 198 分｜💬 107 留言｜👤 woodruffw
-
-### 30. [Xbox partners CLI](https://github.com/xbox/cli/blob/main/docs/README.md)
-
-- ⭐ 184 分｜💬 83 留言｜👤 tosh
+- ⭐ 303 分｜💬 50 留言｜👤 mtlynch
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- Lawmakers Probe Data 安全 at ID Verification Firms
-- Converge (YC S23) is 招聘 a product 工程師 (NYC)
+- Ask HN: Is AI "Skill" Irrelevant?
+- To Catch an Uplift: Measuring the Impact of Ads on Netflix
+- They are vibecoding in the field
+- 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets
+- Open-weight models don't read PDFs. Their providers do, differently
+- Cohere Transcribe 2: Open-Weight Speech Recognition
+- Show HN: I found a dead Microsoft URL on a $3 shirt and registered it
+- Chrome Prerendering Is Weird
+- 神經網絡 Deformable Optimizer: a learned iterative solver for cloth simulation
+- Nokia Composer in 512 Bytes
+- Small acts of kindness matter more than you think (2023)
+- Real Tracks Are Becoming Too Expensive for Racing Games
+- The dangerous idea that we can just replace someone
+- Ask HN: Is learning a waste of time?
+- Asked coding agents to record the problems while working, they recorded nothing
+- vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB
+- Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier
 - So all 軟體 is free as in money now?
+- First footage of an anglerfish sucking prey into its toothed maw
+- Are Your Tests Slop?
+- Ask HN: 什麼是 your personal infosec setup?
+- Let's Make a Theremin
+- Lawmakers Probe Data 安全 at ID Verification Firms
+- Beyond the Theorem Economy
+- Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years
+- GitHub needs collective moderation primitives
+- OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o
+- Dehydrated tardigrades may be able to survive a millennium on Mars
+- Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)
+- Ask HN: How do I make less mistakes?
+- From a 2000 Motorola T900 pager to an ESP32 Meshtastic node
+- Xbox partners CLI
+- The Singularity
+- Cursed circuits #7: incandescent gain control
+- The life and times of "Colorless green ideas sleep furiously" (2010)
 - P-256, Workhorse Elliptic Curve, Dies at 29
+- Working from home can save energy and reduce emissions 120M tonnes annually
+- Intel confirms hyper-threading flaw across multiple CPU generations
+- Anonymous Lean proof of resolution of singularities
 - Exit Signs: A deep dive into the backhaul infrastructure of residential proxies
 - A Better UTF-8 Automaton
-- Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)
-- Disruption with GitHub Actions
-- Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)
-- No 新 Crops
+- Critical Vulnerability Chain in TeamViewer Clients
+- Show HN: Frostbyte – A lightweight Linear alternative for you and Claude 代碼
+- The trouble with five (2007)
 - Show HN: A map of where your savings would last a lifetime
-- Germany in ruins: Remaking an 80-year-old map
+- Show HN: Trained a 2B 大型語言模型 for multilingual grammar checking
+- FreeCAD 26.3 發布, moving to three releases a year
+- NVIDIA legal chief distances himself from customer vetting over smuggling
+- Sidewalk Archive: How has ordinary life changed since the earliest films?
 - Materia-UI: A Final Fantasy VII UI component library
 - Ask HN: Were you notified by DoorDash about its 274M-account data breach?
-- Qwen 4 Is Looped?
-- NSF – Accelerated Bachelor's to PhD (AccelPhD)
-- Anonymous Lean proof of resolution of singularities
-- The Flattening of Culture Enters the A.I. Era
-- The smooth 4D Poincaré conjecture is false
-- ASCII Validation from 2.5 to 114 GB/s with SIMD
-- Bento: Take 軟體 Apart
-- When your kids cut snowflakes this December, teach them prime factorization
-- What AI math is like: a look into the sub-n-log-n multiplication algorithm
-- FreeCAD 26.3 發布, moving to three releases a year
-- Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
-- Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust
-- Intel confirms hyper-threading flaw across multiple CPU generations
-- Formally verifying Erlang/Elixir programs with embedded Lean proofs
-- Little Snitch 7 is available
-- Nasdaq 23/5 Trading
-- Chess Openings
 - The bitter lesson for 代理 memory
-- Optimizing beyond the compiler with kernel‑checked equivalence proofs
-- Visited Links Are Purple
-- Show HN: Low-Poly Version of Helsinki
-- If you use Tokio, you should override the default allocator
+- What kind of facilities does the Internet Archive have and how is it operated?
+- NVIDIA lawyer contradicted Jensen Huang on Megaspeed sales
+- What AI math is like: a look into the sub-n-log-n multiplication algorithm
+- Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows
+- When your kids cut snowflakes this December, teach them prime factorization
+- Amazon favored to 構建 UK's largest data center in Teesside, 1.4GW by 2029
+- The smooth 4D Poincaré conjecture is false
+- The enduring appeal of the puzzle game
+- Five US state leaders to delay Anthropic's index entry, citing SpaceX volatility
+- The Flattening of Culture Enters the A.I. Era
+- No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
+- NSF – Accelerated Bachelor's to PhD (AccelPhD)
+- Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)
+- Formally verifying Erlang/Elixir programs with embedded Lean proofs
+- No 新 Crops
+- Bento: Take 軟體 Apart
+- Disruption with GitHub Actions
 - Making open-source models reliable research assistants for mathematicians
-- I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
-- 安全 Incident Follow-Up
-- Electronic 硬體 design rules
-- Woolworths Australia shuts down online shopping due to another cyber attack
-- Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s
-- Z86_PC – Full PC Platform and FPGA SoC for Z86
-- Europe's Decrease in Cold Deaths Larger Than Its Increase in Heat Deaths
-- Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
-- 大型語言模型 UI smells and 如何 avoid them
-- Good Product Development Teams Have Messy Boundaries
-- The 軟體 industry was built on a capability gap that no longer exists
-- Microsoft Exchange 伺服器 vulnerability (CVE-2026-145693) in active exploitation
-- Stolen HashiCorp release keys put Terraform and Vault users at risk
-- US State Department Hit by Major Cyberattack Forcing Shutdown of Payments 系統
-- Formally detecting logical errors in US law
-- Is Amazon's writing culture collapsing because of AI?
-- How fast can you break an elliptic curve?
-- Amazon Ergo vs. Claude: A 代碼 Review Benchmark
-- NSA weighing restrictions on AI-powered cryptography work
-- Sovereign Agents: The Pathway to Irreversible Loss of Control
-- Show HN: German Enigma Machine Walkthrough
-- Volumetric 3D based on two-frequency upconversion of Er3-doped Tellurite (2024)
-- Amiga Books: All models are covered from the A1000 to the A4000
-- Claude now burns your own tokens preparing bug reports for Anthropic
-- Cracking the cryptogram in a Zürich law firm's window
-- Notre Dame in Paris unveils controversial 新 stained-glass windows
-- Sparse attention offload to SSD from MiniMax
-- Using Kindle Paperwhite first gen (5th gen) in 2026
-- Lutnick Meddled in NVIDIA Probes So Much That His Deputies Went to FBI
-- Show HN: 如何 Master Sales in the Shortest Time?
-- Sift: The Lisp formatter I kept trying to write (+lint and LSP)
-- I randomly started caring about coconut water
-- A Design for a Mechanical Computer
 
 
 ---
