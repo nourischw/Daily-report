@@ -4,188 +4,193 @@
 
 ---
 
-### 1. [微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用](https://www.ithome.com.tw/news/181142)
+### 1. [AWS要為AI代理改造IT基礎架構（下）：加速推論、控管成本，以縱深信任管理代理行動](https://www.ithome.com.tw/news/181170)
+
+AI代理越來越能自主執行複雜任務，仍有不少企業搭配真人審核，才敢放行。隨著AI代理越用越深、越廣，真人把關逐漸成為規模化的瓶頸。AWS要為AI代理改造IT基礎架構，不只得升級算力和資料服務，也得處理信任和成本問題。今年re:Invent大會上，AWS從推論模型、成本控管到縱深信任框架，揭露了這部分的改造布局。
+以Ergo加速推論，用Bedrock Gateway控管成本
+在AWS提出的五層AI代理架構中，推論層面臨的課題是如何支援大規模AI代理的推論工作負載。AWS執行長Matt Garman指出，重點包括資料隱私、模型選擇、效能與成本控管。
+
+- 📰 **iThome 科技**
+
+### 2. [AWS要為AI代理改造IT基礎架構（上）：升級算力與網路，用DuckDB重整分析核心](https://www.ithome.com.tw/news/181169)
+
+用一句話形容今年re:Invent大會：AWS要為代理打造新一代的IT基礎架構。
+AWS執行長Matt Garman在主題演講中強調，過去是人和軟體的互動，未來是人、代理和軟體的交互作用，更出���了新型態的超級使用者，帶來的流量模式和工作負載，是現有公雲服務從來沒有考慮過的需求。「軟體基礎架構必須重構，來因應這樣的未來，工具和工作方法也需要重新發明。」他強調。
+隱私和資安有辦法優先考慮嗎？代理成本有辦法事先預估嗎？能不能信任代理的行動？「信任、資安、成本」這些AWS常被顧客問到的老問題，也是AI代理時代必須重新審視的課題。
+
+- 📰 **iThome 科技**
+
+### 3. [MIT從模型架構著手降低AI耗電，有望減少訓練及推論電力需求](https://www.ithome.com.tw/news/181165)
+
+美國麻省理工學院（MIT）今天（12/9）公布一項研究成果，研究團隊提出名為網絡 of Theseus（NoT）的AI模型架構轉換方法，讓AI模型訓練及部署可以採用不同的神經網路架構。MIT指出，這項技術有望減少AI訓練所需的時間、成本及電力，也讓AI模型在部署時使用更少的記憶體及電力資源。
+
+- 📰 **iThome 科技**
+
+### 4. [Red Hat AI 3.6強化AI代理人安全控管，引進沙箱及跨叢集模型服務](https://www.ithome.com.tw/news/181163)
+
+紅帽發表企業AI平臺Red Hat AI 3.6，整合OpenShell沙箱執行環境，讓企業從基礎設施層限制AI代理人可執行的操作及存取的資源。新版也引進跨叢集模型即服務（MaaS）功能，讓企業集中管理分散於不同資料中心及雲端環境的模型推論服務。
+
+- 📰 **iThome 科技**
+
+### 5. [雀巢傳出遭到入侵，勒索軟體駭客聲稱竊得近100萬筆員工紀錄](https://www.ithome.com.tw/news/181167)
+
+知名食品公司雀巢近日傳出疑似遭到入侵，駭客聲稱竊得內部資料並索討高額贖金。根據法國資安新聞網站Cyberattaque報導，勒索軟體駭客組織Emperador於12月6日將雀巢列為受害者，號稱握有該公司數十萬份內部檔案，要求以比特幣或門羅幣支付8,000萬美元贖金，換取資料不被公開。若是雀巢不予理會，駭客揚言將在12月26日公開手上的資料。
+
+- 📰 **iThome 科技**
+
+### 6. [Fortra遭遇AI驅動的攻擊事件，緊急停用Cobalt Strike下載服務並撤銷授權金鑰](https://www.ithome.com.tw/news/181162)
+
+以打造滲透測試工具Cobalt Strike的資安公司Fortra揭露近日發生的資安事故，該公司在偵測到異常活動後，於11月30日緊急關閉Cobalt Strike下載伺服器，並暫時停用多項產品的部分對外服務。Fortra強調，這是一起以AI驅動的資安事故（AI-driven cybersecurity event），尚無客戶資訊外流的跡象，不過，該公司並未進一步說明AI在攻擊活動當中扮演的角色，也沒有透露攻擊者入侵的管道。
+
+- 📰 **iThome 科技**
+
+### 7. [AI資料中心空汙情形有多嚴重？MIT透過衛星估算Colossus 2平均每小時排放870公斤氮氧化物](https://www.ithome.com.tw/news/181160)
+
+美國麻省理工學院（MIT）今天（12/9）公布一項研究成果，研究團隊利用美國NASA的衛星觀測資料，估算馬斯克旗下的Colossus 2 AI資料中心天然氣發電設施的氮氧化物（NOx）排放量，發現平均每小時排放約870公斤，最高達1,250公斤。
+MIT表示，這是研究人員首次利用衛星觀測量化資料中心的空氣汙染排放，相關研究成果已刊登於《美國國家科學院院刊》（PNAS）。
+
+- 📰 **iThome 科技**
+
+### 8. [【資安日報】12月9日，韓國雲端運算公司NHN 雲端被入侵，駭客疑似利用NVIDIA驅動程式弱點得逞](https://www.ithome.com.tw/news/181161)
+
+本日新聞焦點
+● 韓國雲端運算公司NHN 雲端遭駭，駭客疑利用NVIDIA驅動程式弱點
+● 英國就業及退休金部遭疑似AI驅動網攻，部分線上服務中斷
+● 微軟發布12月例行更新修補1,329個漏洞，另揭露4個零時差漏洞
+
+- 📰 **iThome 科技**
+
+### 9. [Eclipse基金會推出AI Registry，建立AI代理人元件跨組織信任機制](https://www.ithome.com.tw/news/181158)
+
+Eclipse基金會推出��綁定特定廠商的開源AI代理人元件登錄服務AI Registry測試版，收錄逾1,500個元件的資訊，並讓各組織發布及共享元件核准結果。企業可查詢元件來源、發布者及版本資訊，採用其他可信組織的核准結果，減少在不同AI開發工具中重複審查元件的工作。
+
+- 📰 **iThome 科技**
+
+### 10. [歐洲電信監管機構就AI環境影響展開公開諮詢，聚焦AI代理人對通訊網路的影響](https://www.ithome.com.tw/news/181157)
+
+歐洲電子通訊監管機構（BEREC）近期針對AI對電信及資通訊科技（ICT）產業的環境影響展開公開諮詢，並公布永續AI報告草案，除了關注AI運算所需的能源、水資源及硬體設備，也將觀察範圍延伸至通
+
+- 📰 **iThome 科技**
+
+### 11. [NVIDIA修補量子運算開發平臺CUDA-Quantum重大指令注入漏洞](https://www.ithome.com.tw/news/181156)
+
+NVIDIA於12月8日修補量子運算開發平臺CUDA-Quantum（CUDA-Q）重大漏洞CVE-2026-24224，CVSS 3.1評分達9.8分。CUDA-Quantum是支援Python及C++的量子運算開發工具，讓開發人員能在同一程式整合中央處理器（CPU）、GPU及量子處理器（QPU）資源，開發混合式量子運算應用。
+
+- 📰 **iThome 科技**
+
+### 12. [歐盟CRA全面適用倒數一年，東擎宣布取得安全開發與漏洞處理程序第三方驗證，為正式符合性評鑑做準備](https://www.ithome.com.tw/news/181149)
+
+距離歐盟《網路韌性法案》（Cyber Resilience Act，CRA）於2027年12月11日全面適用僅剩約一年，國內資通訊產品製造商的合規準備工作也有新進展。工業電腦業者東擎科技於12月8日宣布，攜手工研院及臺灣檢驗科技（SGS），完成CRA產品安全開發與漏洞處理程序的合規評估，並率先取得SGS核發的合規驗證（Verification of Compliance，VoC）。
+
+- 📰 **iThome 科技**
+
+### 13. [Mozilla發布Firefox 162，修補114個漏��](https://www.ithome.com.tw/news/181155)
+
+12月8日Mozilla基金會發布Firefox大改版162，總共修補114個漏洞，其中61個存在高風險、33個有中度風險，以及20個有低風險。此次修補範圍涵蓋瀏覽器多個核心元件，包括圖形處理、JavaScript引擎、網頁排版、網路通訊及DOM等，部分漏洞可能導致權限提升、同源政策繞過，甚至突破瀏覽器沙箱限制。
+
+- 📰 **iThome 科技**
+
+### 14. [PHP2Shell漏洞揭露逾一個月，調查發現94％企業仍面臨直接供應商曝險](https://www.ithome.com.tw/news/181144)
+
+今年10月揭露的PHP重大資安漏洞PHP2Shell，儘管修補程式已發布逾一個月，企業供應鏈的曝險情況仍不容忽視。成立於2016年、專精於第三方資安風險管理的以色列資安業者Panorays，針對此一漏洞對企業供應鏈的影響，於12月7日公布調查結果，指出企業供應鏈中存在曝險的供應商數量雖已減少58％，但至少有一家直接簽約的供應商暴露於這項漏洞風險的企業，比例高達94％，此一比例與一個月前相同。這也��表，整體供應鏈曝險雖已大幅改善，多數企業仍難以擺脫直接供應商的漏洞曝險問題。
+
+- 📰 **iThome 科技**
+
+### 15. [Red Hat揭露OpenShift重大權限提升漏洞](https://www.ithome.com.tw/news/181154)
+
+Red Hat於12月8日揭露OpenShift容器平臺重大權限提升漏洞CVE-2026-133354，CVSS 3.1評分達9.9分，影響OpenShift Container Platform 4及5。漏洞存在於負責管理Operator生命週期的元件Operator Lifecycle 經理（OLM），其自動聚合角色權限的機制，未適當限制Operator自訂資源的存取權限。
+
+- 📰 **iThome 科技**
+
+### 16. [Google發布Chrome 159，修補273個漏洞](https://www.ithome.com.tw/news/181153)
+
+12月8日Google推出Chrome穩定版大改版159，總共修補273個漏洞，其中6個有重大風險、100個有高風險、100個有中度風險，其餘67個有低風險。
+
+- 📰 **iThome 科技**
+
+### 17. [歐盟首次指定雲端服務守門人，AWS與Azure須在半年內符合數位市場法](https://www.ithome.com.tw/news/181150)
+
+歐盟執委會於12月8日宣布，將Amazon及微軟旗下的雲端運算服務AWS與Microsoft Azure納入《數位市場法》（DMA）監管，兩家公司成為歐盟首批雲端運算服務守門人，須在6個月內使相關雲端服務符合DMA規範。歐盟希望藉此降低企業轉換雲端供應商的障礙，增加雲端市場的競爭機會。
+
+- 📰 **iThome 科技**
+
+### 18. [Google推出Nano Banana 3，主打圖層分解及精準影像編輯](https://www.ithome.com.tw/news/181152)
+
+Google周二（12/8）推出新一代影像生成模型Nano Banana 3，主打圖層分解及物件級編輯能力，同時改版Gemini的影像創作介面，將AI影像生成延伸至專業影像設計工作流程。
+
+- 📰 **iThome 科技**
+
+### 19. [Adobe警示ColdFusion存在重大漏洞，呼籲用戶儘快修補](https://www.ithome.com.tw/news/181143)
+
+12月8日Adobe發布本月份上半的例行更新，總共為旗下10款應用系統修補116個漏洞，並將ColdFusion、Adobe Experience 經理（AEM），以及
+
+- 📰 **iThome 科技**
+
+### 20. [Meta公布Muse Ember 1.1降價30%，提供一週免費使用](https://www.ithome.com.tw/news/181151)
+
+Meta週二（12/8）公布最新輕量級多模態推理模型Muse Ember 1.1，改進了代理人、程式撰寫及多模態處理的能力，但比前一代調降價格30%，並在12月15日之前提供免費使用。
+
+- 📰 **iThome 科技**
+
+### 21. [Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術](https://www.ithome.com.tw/news/181148)
+
+Anthropic周二（12/8）更新使用政策及擴大資安防護機制，明文禁止用戶利用Claude研發或��進破解主流密碼技術的方法，或求解這些密碼技術賴以確保安全性的數學難題，新規定適用於所有用戶。
+
+- 📰 **iThome 科技**
+
+### 22. [Gemini 4 Carbon、3.8 Flash分別於12月及2027年1月恢復API原價](https://www.ithome.com.tw/news/181147)
+
+Google最新Gemini 4 Carbon於11月全面上線並祭出API請求半價優惠，已於12月1日起調回原價。3.8 Flash則於2027年1月1日起適用原價。
+
+- 📰 **iThome 科技**
+
+### 23. [Google將終止才推出2個月的Gemini 4 Argon，引發用戶不滿](https://www.ithome.com.tw/news/181146)
+
+Google日前宣佈，將在12月15日終止10月中旬才全面推出的旗艦模型Gemini 4 Argon，並以Gemini 4 Carbon或Neon取代，眾多用戶感到不解與不滿。
+Google指出，自2026年12月15日起，用戶將無法在Google AI Studio選用Gemini 4 Argon，所有對Gemini 4 Argon的API請求將自動導向Carbon，適用Carbon費率。Google呼籲用戶將程式中的模型識別碼改為Carbon，若以快速回應為重點，則可改用Gemini 4 Neon。
+
+- 📰 **iThome 科技**
+
+### 24. [Dell修補Container Storage Modules 14個漏洞，含兩個CVSS 9.9分重大漏洞](https://www.ithome.com.tw/news/181145)
+
+Dell於12月4日修補容器儲存模組（Container Storage Modules，CSM）多個資安漏洞。CSM是Dell為Kubernetes環境提供的容器儲存整合模組，負責連接Dell儲存設備與Kubernetes平臺，讓管理者能在容器化環境中配置、管理及監控儲存資源。
+
+- 📰 **iThome 科技**
+
+### 25. [微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用](https://www.ithome.com.tw/news/181142)
 
 微軟周二（12/8）發布AI安全白皮書《AI安全刻不容緩》（AI Safety Can&#039;t Wait），呼籲美國國會於2027年上半年跨黨派通過全面性的AI安全法案，並提出5項政策建議，包括立法限制高風險AI能力的研發及使用、強制前沿AI模型接受政府安全評估，以及要求雲端服務業者確認AI客戶身分等。
 
 - 📰 **iThome 科技**
 
-### 2. [歐盟網路安全局ENISA成為CVE計畫第三個頂層根機構，與美國CISA、MITRE並列](https://www.ithome.com.tw/news/181132)
+### 26. [歐盟網路安全局ENISA成為CVE計畫第三個頂層根機構，與美國CISA、MITRE並列](https://www.ithome.com.tw/news/181132)
 
 全球資安漏洞識別及管理體系出現重要變化，通用漏洞與揭露（CVE）計畫官網於12月3日發布公告，歐盟網路安全局（ENISA）正式成為該計畫第三個、也是首個美國以外的頂層根機構（TL-Root），與美國網路安全暨基礎設施安全局（CISA）、MITRE並列。此外，ENISA也取得最終受理CVE編號核發機構（CNA-LR）的資格。
 
 - 📰 **iThome 科技**
 
-### 3. [微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時差漏洞](https://www.ithome.com.tw/news/181141)
+### 27. [微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時差漏洞](https://www.ithome.com.tw/news/181141)
 
-12月8日微軟發布2026年12月例行更新（Patch Tuesday），總共修補1,329個由該公司登記CVE編號的漏洞，較上個月1,094個增加約兩成。若加上197個Chrome漏洞，本次修補的漏洞數量達到1,522個。從漏洞存在的產品來看，近三分之二為Windows漏洞，有811個，其次是Office和SQL 伺服器，分別有220與104個。
-
-- 📰 **iThome 科技**
-
-### 4. [Woolworths資安事件擴大，暫停澳洲及紐西蘭線上購物服務](https://www.ithome.com.tw/news/181139)
-
-澳洲零售巨擘Woolworths Group繼日前揭露客戶資料庫遭駭後，12月8日再度向澳洲證券交易所（ASX）發布公告，指出在其他系統也發現疑似駭客未經授權的活動，為防範風險，已隔離受影響的系統，並暫停澳洲及紐西蘭的線上購物服務。
+12月8日微軟發布2026年12月例行更新（Patch Tuesday），總共公布1,329個新漏洞，較上個月1,094個增加約兩成。從漏洞存在的產品來看，近三分之二為Windows漏洞，有811個，其次是Office和SQL 伺服器，分別有220與104個。
 
 - 📰 **iThome 科技**
 
-### 5. [美國司法部發布AI案件起訴指引，聚焦企業AI權限管控、事件追溯及安全測試](https://www.ithome.com.tw/news/181110)
+### 28. [Woolworths資安事件擴大，暫停澳洲及紐西蘭線上購物服務](https://www.ithome.com.tw/news/181139)
 
-美國司法部（Department of Justice，DOJ）12月3日發布AI相關案件的起訴及企業法遵評估指引，說明聯邦檢察官在調查刑事案件及決定是否起訴時，如何評估企業管理AI風險及落實法遵的情況。
+澳洲零售巨擘Woolworths Group繼日前揭露客戶資料庫遭駭後，12月8日再度向澳洲證券交易所（ASX）發布公告，指出在其他系統也發現疑似駭客入侵的跡象，為防範風險，已隔離受影響的系統，並暫停澳洲及紐西蘭的線上購物服務。
+
+- 📰 **iThome 科技**
+
+### 29. [美國司法部發布AI案件起訴指引，聚焦企業AI權限管控、事件追溯及安全測試](https://www.ithome.com.tw/news/181110)
+
+美國司法部（Department of Justice，DOJ）12月3日發布AI相關案件的起訴及企業法遵評估指引，說明聯邦檢察官在調查刑事案件及決定是否起訴時，���何評估企業管理AI風險及落實法遵的情況。
 這份指引並未新增法律義務，不能僅因AI系統出現非預期行為，就認定企業或相關人員須負刑事責任，但企業及相關人員也不能將工作交由AI執行，就藉此免責。
 
 - 📰 **iThome 科技**
 
-### 6. [AWS擴大可信身分傳遞機制，強化人類與非人類身分的存取授權及稽核](https://www.ithome.com.tw/news/181109)
+### 30. [AWS擴大可信身分傳遞機制，強化人類與非人類身分的存取授權及稽核](https://www.ithome.com.tw/news/181109)
 
 雲端服務業者AWS宣布擴大可信身分傳遞（Trusted Identity Propagation，TIP）功能的適用範圍，強化身分與存取管理（Identity and Access Management，IAM）機制。
-
-- 📰 **iThome 科技**
-
-### 7. [AI寫得出App，卻不一定能順利上架！星數破萬的GitHub專案用Skill和Hook把關發布合規](https://www.ithome.com.tw/news/181136)
-
-Claude 代碼、Codex等AI Coding工具越來越普及，就算是沒有程式開發經驗的素人，也能在短時間打造一款App。不過，寫得出App，不代表能順利通過Apple和Google商店的上架審核。
-
-- 📰 **iThome 科技**
-
-### 8. [英國就業及退休金部遭疑似AI驅動網攻，造成部分線上服務中斷](https://www.ithome.com.tw/news/181135)
-
-英國就業及退休金部（DWP）疑似遭遇AI驅動網路攻擊，該部門於11月26日偵測到系統內有可疑活動，隨即關閉部分對外服務，以降低民眾個資遭存取的風險。英國政府於11月27日首度對外公布事件，並由國家網路安全中心等單位協助調查，稍後在11月29日更新的訊息中，表示尚無證據顯示民眾個資遭竊。
-
-- 📰 **iThome 科技**
-
-### 9. [SAP發布12月例行更新，修補兩個滿分重大漏洞](https://www.ithome.com.tw/news/181120)
-
-12月8日SAP發布2026年12月例行更新（安全 Patch Day），一共發布34則公告（有兩則於GitHub發布），並更新4則公告的內容。
-
-- 📰 **iThome 科技**
-
-### 10. [韓國NHN 雲端遭駭波及同集團支付服務PAYCO，逾600萬會員資料外洩](https://www.ithome.com.tw/news/181119)
-
-韓國大型網路服務業者NHN集團重大資安事件的影響範圍持續擴大，旗下電子支付服務業者NHN PAYCO於12月8日揭露，因所使用的基礎設施服務遭駭，導致逾600萬會員的資料外洩。根據韓聯社報導，NHN集團相關人士證實，這起資料外洩事件源於日前NHN 雲端遭駭，至於是否還有其他客戶受害，目前仍在調查。
-
-- 📰 **iThome 科技**
-
-### 11. [尋求AI與永續發展的平衡，ITU啟動AI與能源國���標準研究](https://www.ithome.com.tw/news/181118)
-
-AI快速發展帶動全球算力及能源需求持續增加，如何在滿足AI運算需求的同時，降低其對氣候及環境的影響，已成為各國政府、科技業者及能源供應商共同面臨的挑戰。國際電信聯盟（ITU）近期說明新成立的AI與能源焦點小組的研究方向，將從AI基礎設施的永續性、AI促進能源系統轉型，以及算力與能源資源協同調度等面向展開研究，探索永續AI發展方向，並為未來國際標準制定奠定基礎。
-
-- 📰 **iThome 科技**
-
-### 12. [韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工](https://www.ithome.com.tw/news/181102)
-
-全球主要電動車電池製造商之一的韓國LG新能源（LG Energy Solution，LGES），於12月7日透過韓國交易所發布重大訊息，揭露該公司遭到網路攻擊，為防止損害擴大而暫停全球所有生產設施運作。根據韓國媒體報導，此次停工涉及6個國家共15處生產據點，截至8日上午已有13處恢復生產。值得注意的是，LG集團旗下資訊服務業者LG CNS也發現疑似遭到入侵的跡象，目前尚未確認兩起事件是否有關。
-
-- 📰 **iThome 科技**
-
-### 13. [韓國雲端運算公司NHN 雲端被入侵，駭客疑似利用NVIDIA驅動程式弱點得逞](https://www.ithome.com.tw/news/181117)
-
-韓國雲端服務公司NHN 雲端於12月6日發布資安公告，證實旗下雲端服務遭到外部人士未經授權存取，並被植入惡意程式。這起事件發生於光州（Gwangju）區域，攻擊者首次嘗試入侵發生在11月29日上午5時25分，根據初步調查結果，駭客疑似利用NVIDIA GPU驅動程式漏洞（未公布漏洞編號）入侵容器環境，後續更發現部分客戶虛擬機器出現對外連線紀錄，顯示攻擊可能已經影響底層虛擬化環境。不過，NHN 雲端強調，目前尚未發現個資外洩的跡象。
-
-- 📰 **iThome 科技**
-
-### 14. [多家機械鍵盤品牌共用的第三方設定軟體傳出漏洞，駭客恐藉由惡意網頁植入巨集](https://www.ithome.com.tw/news/181113)
-
-多家機械鍵盤品牌共用的第三方設定軟體傳出資安漏洞！資安研究人員Elvin Latifli（網路代號RickiDevs）近日於GitHub揭露，中國電腦周邊設備OEM／ODM業者深圳市榕源科技（RongYuan Technology）開發的鍵盤設定軟體存在安全設計缺失，攻擊者可能藉由惡意網頁竄改鍵盤設定，進而觸發系統命令執行。由於該軟體內建的設備資料庫涵蓋逾300個品牌及業者，突顯電腦周邊設備的軟體供應鏈資安風險。
-
-- 📰 **iThome 科技**
-
-### 15. [綠色軟體基金會推動Green Coding Skill，讓AI程式開發代理人具備節能減碳知識](https://www.ithome.com.tw/news/181116)
-
-隨著企業逐漸採用AI程式開發工具，綠色軟體基金會（Green 軟體 Foundation，GSF）也開始探索如何將綠色軟體開發指引整合至AI代理人，讓AI在生成及審查程式碼時，就能考量軟體的能源效率及環境影響，而非等到系統開發完成後，才透過軟體碳足跡量測找出改善方向。
-
-- 📰 **iThome 科技**
-
-### 16. [【資安日報】12月8日，金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP](https://www.ithome.com.tw/news/181115)
-
-本日新聞焦點
-● 金管會促金融業明年第1季底逐步汰除網銀非約定轉帳簡訊OTP
-● 韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工
-● AI衝擊現行公鑰密碼學，專家研判P-256等256位元ECC恐已遭破解
-
-- 📰 **iThome 科技**
-
-### 17. [印度駭客Patchwork鎖定123個組織，使用後門BadNews從事網路間諜活動](https://www.ithome.com.tw/news/181114)
-
-近日威脅情報公司Group-IB揭露印度駭客組織Patchwork最新一波網路間諜活動，他們一共鎖定123家企業組織，其中超過100家位於巴基斯坦，但在中國與斯里蘭卡也有企業組織被鎖定。從產業類型來看，約有五分之三是聯邦政府或省政府機關、四分之一為私人企業，其餘為網際��路服務供應商（ISP）與電信公司。
-
-- 📰 **iThome 科技**
-
-### 18. [TeamCity重大漏洞公開僅一天便出現攻擊活動，攻擊者可冒充建置代理程式](https://www.ithome.com.tw/news/181111)
-
-JetBrains揭露持續整合與交付（CI/CD）平臺TeamCity自行部署版本的重大安全漏洞CVE-2026-136858，CVSS風險評分為9.1分。攻擊者無須通過身分驗證，便可能冒充已獲授權的建置代理程式，竊取建置過程使用的憑證及竄改建置產物。
-
-- 📰 **iThome 科技**
-
-### 19. [金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP](https://www.ithome.com.tw/news/181094)
-
-面對近期重大資安事件接連發生，加上AI技術發展使網路攻擊速度加快，金管會於11月26日公布金融業資安防護強化措施，要求金融機構於年底前完成14項自評，並提報最近一次董事會審議。
-
-- 📰 **iThome 科技**
-
-### 20. [OpenSSL發布4.1.1版，修補16個漏洞](https://www.ithome.com.tw/news/181106)
-
-OpenSSL專案於12月1日發布4.1.1版，修補16個資安漏洞，包括3個中等程度與13個低風險等級漏洞。其中相對較嚴重的是涉及TLS交握期間記憶體管理問題的CVE-2026-123780，CVSS評分達7.5分，攻擊者可透過反覆傳送ClientHello訊息，使伺服器持續累積交握資料，最終耗盡記憶體並造成服務中斷。
-
-- 📰 **iThome 科技**
-
-### 21. [駭客借助AI入侵Apereo CAS單一登入伺服器，竊取約9千組多因素驗證資料](https://www.ithome.com.tw/news/181104)
-
-12月7日資安公司CrowdStrike揭露一起利用大型語言模型（大型語言模型）輔助執行的網路攻擊活動，駭客在10月4日至9日連續入侵3家企業，包括一家美國物流公司及兩家保險公司，入侵這些企業的開源單一登入（SSO）系統Apereo Central Authentication Service（CAS），利用該系統的Spring Expression Language（SpEL）注入漏洞（未公布漏洞編號），在未經身分驗證的情況下遠
-
-- 📰 **iThome 科技**
-
-### 22. [HashiCorp軟體簽章與發布憑證疑遭竊，官方籲暫停自動升級](https://www.ithome.com.tw/news/181099)
-
-HashiCorp發布安全公告，指出該公司於12月5日發現持續整合系統出現疑似惡意活動，正調查軟體建置、簽章及散布所使用的憑證是否遭竊。HashiCorp目前尚未發現已發布的社群版或企業版軟體遭到竄改的證據，但為防止攻擊者利用相關憑證發布惡意軟體，已限制新版軟體發布，並建議使用者暫停自動升級Terraform、供應者外掛程式及其他HashiCorp軟體。
-
-- 📰 **iThome 科技**
-
-### 23. [Apache警告已終止支援的機器學習平臺Submarine存在重大漏洞](https://www.ithome.com.tw/news/181103)
-
-11月27日Apache軟體基金會（ASF）指出，旗下已終止維護的端對端��器學習平臺Submarine存在重大漏洞CVE-2026-129817，此弱點涉及身分驗證不當，攻擊者有機會繞過API上的授權規則，CVSS嚴重程度評分為9.8，影響所有版本的Submarine。值得留意的是，由於該專案停止支援，ASF表示將不會發布修補程式，建議企業組織尋找替代方案，或限制對執行個體（instance）的存取權限，僅允許受信任的使用者才能存取。
-
-- 📰 **iThome 科技**
-
-### 24. [微軟Active Directory重大權限提升漏洞CVE-2026-118148出現公開PoC](https://www.ithome.com.tw/news/181101)
-
-微軟於11月10日修補的Active Directory網域服務（AD DS）權限提升漏洞CVE-2026-118148，近日在GitHub出現公開概念驗證程式（PoC）。此漏洞源於存取控制驗證不當，CVSS嚴重性評分為8.8分，可能導致擁有低權限帳號攻擊者取得系統權限。
-
-- 📰 **iThome 科技**
-
-### 25. [NVIDIA再傳資料外洩，駭客聲稱竊得650GB資料，包含Vera Rubin研發��訊](https://www.ithome.com.tw/news/181100)
-
-上個月勒索軟體組織The Gentlemen宣稱取得NVIDIA內部資料後，本月又有另一勒索軟體組織INC Ransom號稱取得了這家AI晶片龍頭將近650GB的資料，包括最新一代Vera Rubin運算平臺的內部研發文件、資料中心擴建計畫及與客戶的合作專案資訊。
-
-- 📰 **iThome 科技**
-
-### 26. [OpenAI等4家業者倡議AI情境資訊互通，降低平臺轉換成本](https://www.ithome.com.tw/news/181098)
-
-OpenAI、微軟、NVIDIA及雲端筆記平臺Notion周一（12/7）共同發表情境資訊互通（Interoperable Context）倡議，承諾擴充既有的AI互通標準及共同制定新標準，讓使用者能夠在不同AI代理人之間共享知識庫、文件、指令及技能，以降低更換AI工具的成本，促進AI生態系統的選擇自由。
-隨著AI代理人逐漸融入個人生活及企業工作流程，使用者也在個別AI平臺累積了大量情境資訊（Context），包括工作習慣、個人偏好、信任的資訊來源及專業知識等，這些資訊是AI代理人有效執行任務的關鍵，���也可能成為使用者更換AI平臺的障礙。
-
-- 📰 **iThome 科技**
-
-### 27. [Jira Data Center有332個存在高風險漏洞的執行個體暴露於公開網路](https://www.ithome.com.tw/news/181097)
-
-Atlassian於11月17日修補軟體開發與專案管理平臺Jira 軟體 Data Center兩個路徑遍歷漏洞，分別為CVE-2026-21606與CVE-2026-21607，兩者CVSS 4.0評分均為8.7分，可能導致未經驗證的遠端攻擊者讀取原本受保護的網頁應用程式檔案，造成敏感資訊外洩，原廠已提供10.3.27及11.3.13等修補版本。
-
-- 📰 **iThome 科技**
-
-### 28. [TeamViewer發布電腦版與行動裝置版用戶端更新，修補滿分重大漏洞](https://www.ithome.com.tw/news/181096)
-
-12月7日TeamViewer發布資安公告，旗下遠端監控與管理（RMM）產品的用戶端程式存在重大漏洞CVE-2026-125690，CVSS嚴重程度評分達到滿分10分，影響TeamViewer 遠端、TeamViewer Tensor，以及整合式IT管理平臺TeamViewer ONE等產品，不影響數位員工體驗管理平臺TeamViewer DEX、擴增實境工業作業平臺TeamViewer Frontline，以及數位客戶互動平臺TeamViewer
-
-- 📰 **iThome 科技**
-
-### 29. [DoorDash遭AI驅動網路攻擊，疑外洩2.74億個電子郵件地址](https://www.ithome.com.tw/news/181093)
-
-美國外送服務業者DoorDash上周四（12/3）揭露，駭客利用自動化AI工具入侵該公司系統並竊取用戶資料，而資料外洩查詢平臺Have I Been Pwned（HIBP）周一（12/7）表示，此次事件疑似造成2.74億個電子郵件地址外洩。
-
-- 📰 **iThome 科技**
-
-### 30. [微軟揭露Exchange 伺服器遭利用的零時差漏洞](https://www.ithome.com.tw/news/181092)
-
-12月6日微軟揭露可被用於欺騙的重大漏洞CVE-2026-145693，此弱點存在於郵件伺服器Exchange 伺服器的網頁收信介面Outlook on the 網頁（原名Outlook 網頁 Access）元件，CVSS嚴重程度為9.3��，影響Exchange 伺服器訂閱版（SE），以及2016、2019等內部建置版本，Exchange Online不受影響。
 
 - 📰 **iThome 科技**
 
@@ -193,6 +198,28 @@ Atlassian於11月17日修補軟體開發與專案管理平臺Jira 軟體 Data Ce
 
 ### 更多 AI 新聞 (70則)
 
+- Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban (**Wired**)
+- The UK Plans to Arm Police With £120 Million Worth of Weapons (**Wired**)
+- Amazon Bee Eclipse Review: AI Notetaking 助手 (**Wired**)
+- The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded (**Wired**)
+- The 最佳 Motorola Phones, From Signature 27 to Razr (2026) (**Wired**)
+- He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter (**Wired**)
+- 新 York Is Using AI to Clean Up ‘Policy Sludge’ (**Wired**)
+- AirPods Pro 3 Are Still at Their Black Friday Price (**Wired**)
+- The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends (**Wired**)
+- Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of (**Wired**)
+- Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value (**Wired**)
+- Rover Promo Codes and Referral Deals for December 2026 (**Wired**)
+- 最佳 Buy Discount Codes: 60% Off (**Wired**)
+- Walmart Promo Codes: 20% Off for December 2026 (**Wired**)
+- Udemy Coupon Codes: 20% Off December 2026 (**Wired**)
+- Instacart Promo 代碼: $15 Off | December 2026 (**Wired**)
+- Expedia Coupons: 50% Off (**Wired**)
+- HP Coupon Codes and Deals December 2026 (**Wired**)
+- Whoop Promo Codes: 20% Off This December 2026 (**Wired**)
+- eBay Coupons: 20% Off in December 2026 (**Wired**)
+- Casetify Promo Codes | 15% Off December 2026 (**Wired**)
+- Braun Promo Codes: 15% Off December 2026 (**Wired**)
 - Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort (**Wired**)
 - 最佳 Laptops for College Students (2026): MacBooks and Beyond (**Wired**)
 - Commodore Callback 8020 Review: Nostalgic Charm, Real Friction (**Wired**)
@@ -204,45 +231,23 @@ Atlassian於11月17日修補軟體開發與專案管理平臺Jira 軟體 Data Ce
 - The Data Center Industry Promises It’s Going to Do Better (**Wired**)
 - A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial (**Wired**)
 - An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing (**Wired**)
-- Wayfair Coupons: Up to 80% Off December 2026 (**Wired**)
-- NordVPN Coupons: 75% Off + 3 Months Free (**Wired**)
 - 50% Off DoorDash Promo 代碼 | December 2026 (**Wired**)
 - Paramount+ Coupon Codes and Deals for 2026 (**Wired**)
 - Peacock Promo Codes: 40% Off December 2026 (**Wired**)
-- Home Depot Promo Codes: 30% Off in December 2026 (**Wired**)
+- NordVPN Coupons: 75% Off + 3 Months Free (**Wired**)
 - Nike Promo Codes and Discounts: 30% for December 2026 (**Wired**)
+- Home Depot Promo Codes: 30% Off in December 2026 (**Wired**)
+- Wayfair Coupons: Up to 80% Off December 2026 (**Wired**)
+- Ulta Promo Codes: Up to 20% Off in December 2026 (**Wired**)
+- Chewy Promo Codes: 50% Off December 2026 (**Wired**)
 - LG Promo 代碼: 20% Off for December 2026 (**Wired**)
 - Dell Coupon Codes: 20% Off for December 2026 (**Wired**)
-- Chewy Promo Codes: 50% Off December 2026 (**Wired**)
-- Ulta Promo Codes: Up to 20% Off in December 2026 (**Wired**)
-- Dyson Promo Codes: 25% Off in December 2026 (**Wired**)
-- AT&amp;T Promo Codes: $50 Off This December 2026 (**Wired**)
 - Newegg Promo Codes and Coupons for December 2026 (**Wired**)
 - Squarespace Promo Codes: 50% Off in December 2026 (**Wired**)
+- AT&amp;T Promo Codes: $50 Off This December 2026 (**Wired**)
+- Dyson Promo Codes: 25% Off in December 2026 (**Wired**)
 - Jensen Huang and NVIDIA’s 熱門 Lawyer Can’t Get Their Stories Straight (**Wired**)
 - The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club (**Wired**)
-- NASA’s First Roman Space Telescope Images Usher in 新 Era of Astronomy (**Wired**)
-- Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months (**Wired**)
-- How a Secret Longevity Project in Bhutan Fell Apart (**Wired**)
-- Astronomers Release the Most Detailed 3D Map of the Milky Way (**Wired**)
-- Eli Lilly’s 新 Obesity Drug Led to More Weight Loss Than Zepbound (**Wired**)
-- The Potential Case—Sorry, Cases—Against Jensen Huang (**Wired**)
-- The 最佳 Portable CD Players (2026) (**Wired**)
-- ICE Admits It Paused 訓練 That 熱門 Officials Swore Under Oath Was Happening (**Wired**)
-- 最佳 Organic Mattresses (2026): Certified Nontoxic, Natural Sleep (**Wired**)
-- Tidal Is Building a Safe Haven From AI Music Slop (**Wired**)
-- 8 最佳 Space Heaters (2026): Tested, Measured, and Mistreated (**Wired**)
-- Akai MPC Sample Review: I Made a Beat in 5 Minutes (**Wired**)
-- A 新 Map Reveals That Empty Space Is far More Complex Than It Once Seemed (**Wired**)
-- A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond (**Wired**)
-- Vagueposting Is Fueling AI-Related Encryption Panic (**Wired**)
-- Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is (**Wired**)
-- Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know 為什麼 It Failed (**Wired**)
-- Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades (**Wired**)
-- Installing Your Own Fonts Is the Ultimate Kindle Customization Hack (**Wired**)
-- Somebody Made a Better Desktop App for Spotify (**Wired**)
-- Hungryroot Coupon Codes: 30% Off This December 2026 (**Wired**)
-- Jensen Huang’s Testimony Was an Embarrassment (**Wired**)
 - REA: The Open-Source AI Tool That Can Reverse 工程師 Almost Anything (2026 Guide) (**TechCrunch**)
 - How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO) (**TechCrunch**)
 - 熱門 10 AI Tools That Will Transform Your Content Creation in 2025 (**TechCrunch**)
