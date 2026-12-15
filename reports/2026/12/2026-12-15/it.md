@@ -4,208 +4,206 @@
 
 ---
 
-### 1. [Skydive](https://openai.com/index/meet-skydive/)
+### 1. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 
-- ⭐ 918 分｜💬 863 留言｜👤 amima
+- ⭐ 877 分｜💬 416 留言｜👤 edent
 
-### 2. [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+### 2. [Fibmalloc, the 新 fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
 
-- ⭐ 1804 分｜💬 779 留言｜👤 dares2573
+- ⭐ 62 分｜💬 17 留言｜👤 rfgplk
 
-### 3. [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
+### 3. [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
 
-- ⭐ 113 分｜💬 34 留言｜👤 steveklabnik
+- ⭐ 76 分｜💬 20 留言｜👤 jo3_l
 
-### 4. [Unauthorized access to the information 系統 of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
+### 4. [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
 
-- ⭐ 81 分｜💬 12 留言｜👤 LelouBil
+I&#x27;m a 初級 dev, and my productivity has gone crazy with 新 AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can ac
 
-### 5. [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
+- ⭐ 296 分｜💬 248 留言｜👤 akapadia4
 
-- ⭐ 132 分｜💬 47 留言｜👤 daRealDodo
+### 5. [Go Contributions in the 大型語言模型 Era](https://go.dev/blog/llm-era)
 
-### 6. [No home](https://ethanmarcotte.com/wrote/no-home/)
+- ⭐ 135 分｜💬 21 留言｜👤 technics256
 
-- ⭐ 274 分｜💬 103 留言｜👤 mikhael
+### 6. [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)
 
-### 7. [Gemini 代理](https://gemini.google/overview/agent/)
+- ⭐ 92 分｜💬 12 留言｜👤 ksec
 
-- ⭐ 367 分｜💬 198 留言｜👤 asdfologist
+### 7. [Owl Attacks Persist Outside Boston, Despite Capture of 熱門 Suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
 
-### 8. [為什麼 the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)
+- ⭐ 86 分｜💬 64 留言｜👤 bookofjoe
 
-- ⭐ 23 分｜💬 2 留言｜👤 Tomte
+### 8. [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
 
-### 9. [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
+- ⭐ 429 分｜💬 281 留言｜👤 goatley
 
-- ⭐ 234 分｜💬 98 留言｜👤 ohy
+### 9. [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
 
-### 10. [US cybersecurity firm Kryptos Logic provided 代碼 which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
+- ⭐ 43 分｜💬 20 留言｜👤 tosh
 
-- ⭐ 195 分｜💬 21 留言｜👤 bhrlady
+### 10. [This Weight Does Not Spark Joy](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/)
 
-### 11. [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
+- ⭐ 69 分｜💬 6 留言｜👤 hasheddan
 
-- ⭐ 643 分｜💬 78 留言｜👤 tech234a
+### 11. [SoundSource 6.3 and 新 macOS Permissions](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/)
 
-### 12. [I got hacked and now treat local 安全 with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
+- ⭐ 22 分｜💬 8 留言｜👤 leonaves
 
-- ⭐ 132 分｜💬 48 留言｜👤 MrLokans
+### 12. [Show HN: QR Torture Lab – 112 simulated QR 代碼 stress tests](https://threedollarqrcode.com/qr-print-lab/)
 
-### 13. [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
+I built a tool for &quot;stress-testing&quot; QR codes. You upload a QR 代碼 and it runs 112 simulated tests across 7 stress conditions (blur, glare, darkness, perspective distortion, folds, scratches
 
-- ⭐ 525 分｜💬 324 留言｜👤 Atreiden
+- ⭐ 31 分｜💬 4 留言｜👤 Ingineer008
 
-### 14. [Simulating iOS and Android](https://peachsim.com/why)
+### 13. [Perplexity: The Browser in the 代理 API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)
 
-- ⭐ 139 分｜💬 18 留言｜👤 nwienert
+- ⭐ 65 分｜💬 35 留言｜👤 gmays
 
-### 15. [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
+### 14. [Windows testing 2 新 sub 系統 NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
 
-- ⭐ 246 分｜💬 104 留言｜👤 rmedaer
+- ⭐ 17 分｜💬 11 留言｜👤 unknownhad
 
-### 16. [Ant Colony Simulation](https://antcolonysimulation.com/)
+### 15. [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 
-- ⭐ 84 分｜💬 22 留言｜👤 mutexkid
+- ⭐ 872 分｜💬 406 留言｜👤 bigwheels
 
-### 17. [Show HN: Grad – open-source post-訓練 stack for developers](https://github.com/gradiated/grad)
+### 16. [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4)
 
-for the last six months we&#x27;ve been 訓練 small open-weight models on anonymized 大型語言模型 traces from production environments, and they&#x27;ve been beating astra and fable on most narrowly scoped t
+- ⭐ 136 分｜💬 47 留言｜👤 1659447091
 
-- ⭐ 143 分｜💬 15 留言｜👤 james_impliu
+### 17. [Skydive](https://openai.com/index/meet-skydive/)
 
-### 18. [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+- ⭐ 1640 分｜💬 1417 留言｜👤 amima
 
-- ⭐ 472 分｜💬 199 留言｜👤 paulgdp
+### 18. [HarnessKG: Evolving Hypergraph Memory for 大型語言模型 Context Engineering](https://arxiv.org/abs/2612.19018)
 
-### 19. [大型語言模型 Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)
+- ⭐ 24 分｜💬 2 留言｜👤 donk8r
 
-- ⭐ 10 分｜💬 1 留言｜👤 sonabinu
+### 19. [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
 
-### 20. [NIH director says "Havana syndrome" research was manipulated, unethical](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/)
+I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can
 
-https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-ha...https:&#x2F;&#x2F;www.thecipherbrief.com&#x2F;inside-the-cia-havana-syndrom...https:&#x2F;&#x2F;www.ax
+- ⭐ 19 分｜💬 15 留言｜👤 ex-aws-dude
 
-- ⭐ 90 分｜💬 81 留言｜👤 rbanffy
+### 20. [Kyber – An OSS in-資料庫 reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper)
 
-### 21. [360-JEPA: Latent Prediction Is All You Need (2026)](https://deepcybo-physai.github.io/360-JEPA/)
+- ⭐ 22 分｜💬 4 留言｜👤 colinmcd
 
-- ⭐ 18 分｜💬 3 留言｜👤 typerandom
+### 21. [I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin](https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/)
 
-### 22. [Launch HN: AgentJam (YC W25) – Allow your 代理 to speak to any 代理 on the 網頁](https://agentjam.com)
+- ⭐ 5 分｜💬 0 留言｜👤 garyrob
 
-I’m Archit, and I created AgentJam (https:&#x2F;&#x2F;agentjam.com), which is a 網絡 that allows any 代理 to discover, message, and pay other agents for work.Demo: https:&#x2F;&#x2F;www.youtube.co
+### 22. [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
-- ⭐ 55 分｜💬 34 留言｜👤 4architmehta
+- ⭐ 84 分｜💬 57 留言｜👤 polyrand
 
-### 23. [代理 Orange associated with higher myelodysplastic syndromes in Vietnam vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
+### 23. [Polish Diacritics: 如何?](https://www.twardoch.com/download/polishhowto/index.html)
 
-- ⭐ 103 分｜💬 73 留言｜👤 gmays
+- ⭐ 110 分｜💬 67 留言｜👤 pndy
 
-### 24. [GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)
+### 24. [Spanish court has ordered Proton to comply with LaLiga's request and block sites](https://twitter.com/ProtonVPN/status/2132843995231666445)
 
-- ⭐ 185 分｜💬 45 留言｜👤 twoquestions
+- ⭐ 112 分｜💬 73 留言｜👤 akyuu
 
-### 25. [How AI is impacting Math 55 at Harvard](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa)
+### 25. [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
 
-https:&#x2F;&#x2F;archive.is&#x2F;pTXxN
+- ⭐ 37 分｜💬 11 留言｜👤 danielmillward
 
-- ⭐ 75 分｜💬 76 留言｜👤 jeffhwang
+### 26. ["Christmascene": A Christmas tree illuminated by quantum physics](https://www.admin.ch/en/newnsb/zxLuwCDmpUy5)
 
-### 26. [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
+- ⭐ 59 分｜💬 6 留言｜👤 andsoitis
 
-- ⭐ 42 分｜💬 14 留言｜👤 dverlaeckt80
+### 27. [Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
 
-### 27. [Generating Images Without 神經網絡 Networks: A Probabilistic Approach](https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69)
+- ⭐ 130 分｜💬 64 留言｜👤 edbltn
 
-- ⭐ 57 分｜💬 5 留言｜👤 relaxyoureloved
+### 28. [A Programmable Firewall for Linux](https://pfw.sh/)
 
-### 28. [Using Metadata in RTF](https://eclecticlight.co/2026/12/12/using-metadata-in-rtf/)
+- ⭐ 34 分｜💬 4 留言｜👤 ok_major_9889
 
-- ⭐ 8 分｜💬 0 留言｜👤 zdw
+### 29. [如何 get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
 
-### 29. [Tell Congress: No ID Checks for Open Models](https://osaidefense.org/campaigns/stop-the-trace-act/)
+- ⭐ 250 分｜💬 95 留言｜👤 weddpros
 
-- ⭐ 399 分｜💬 75 留言｜👤 bilsbie
+### 30. [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 
-### 30. [German, Anyone? (2006)](https://www.science.org/content/blog-post/german-anyone)
-
-- ⭐ 22 分｜💬 17 留言｜👤 theanonymousone
+- ⭐ 485 分｜💬 164 留言｜👤 steveklabnik
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- GitHub Sponsors is still not paying thousands of dollars to 開源 devs
-- Force People to Form Models
-- 3M open-weight models, and what's inside one
-- DeepSeek v4.1 Flash 1214 after an hour of use
-- Recalculating How We Use WebAssembly
-- The Central Nervous 系統 Minefield and AI Drug Development
-- An O(N) implicit representation for the Koch Snowflake
-- Ask HN: How do you deal with AI anxiety?
-- Cloudflare 宣布 $8.6B Agreement with Leading AI Company
-- Show HN: Pomar – Small, fast compiling, 系統 程式設計 language
-- Rails-formal: TLA+ models of concurrent designs in Ruby on Rails
-- If Lisp and C made a super-baby
-- Google suspends work with AI data labeling startup Mercor
-- Massachusetts court blocks Kalshi from offering sports betting in the state
-- Radio ga ga replaces screens with analog dials and e-ink display for AI audio
-- Advent of NT4
-- Show HN: IPv4 Explorer, every IPv4 address on one zoomable map
-- How do cryptographic algorithms get broken? – Lessons from MD4 and MD5
-- The Grateful Dead's long spiritual trip
-- 新 written message from Helen Keller found in Montana
-- Bild AI (YC W25) Is 招聘 Founding Product Engineers
-- Off-CPU latency profiling on Linux is an unsolved problem (by choice)
-- Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg
-- Soddy's Hexlet
-- PqSniff – find TLS and SSH connections on your 網絡 that are post-quantum
-- Canadian bird declared extinct for first time in 100 years
-- Maryland declares state of emergency as cyber-attacks affect government websites
-- Could This Red State Make Citizens United Obsolete?
-- Xcaml: A fork of OCaml to make it more like rust and Golang
-- I’m leaving Canonical and planning to support 開源 軟體 in Namibia
-- Anteater Lab – a variation on Langton's Ant that gobbles up the whole board
-- OXIL: Cold-resuming 1M-token 大型語言模型 context in 24s on a 64GB M1 Max
-- Has Junhan Sun cracked JEPA?
-- Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt
-- Microsoft says "Windows runs on WinUI" and shows off Apple's apps
-- Cryptography for normies – A brief primer on keys, tactics, and threats
-- Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release
-- 新 version of Monica, the personal CRM
-- Show HN: A logic puzzle game where you guide lasers with mirrors and portals
-- "The Witcher 4" will receive full Ukrainian voice acting
-- Cube-Root Attacks
-- Loading the Dice in SQLite
-- How Diplomats See the World
-- NORbert 2.0: Tang Primer 20K, open-source DDR3, and USB 2.0 HS
-- Be sure to clean up your SPF records when moving hosts
-- Turn production traces into small models that do one 工作 well
-- Photographic VR at 30 FPS on a 90 MHz Pentium in 1994
-- The Abdication
-- Apple Is Delaying Siri Recap and Live Rewind
-- Serial Diners Official Rules
-- TortillaGit: TortoiseGit for Everyone!
-- Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026
-- High court upholds order barring Kalshi sports event contracts
+- MacBooks can feel what you type: read keystrokes from the built-in motion sensor
+- The Xserve Raid Battery Module Has an iBook G3 Battery Inside
+- No home
+- Gemini 代理
+- Unauthorized access to the information 系統 of France's Ministry of Finance
+- I got hacked and now treat local 安全 with more care
+- Wait till AI turns its attention to papers in the humanities and social sciences
+- Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)
+- Kill Your Darlings: Your 網絡 Edge Needs to Go
+- Mecari – Japanese pronunciation and pitch accent predictor
+- DeepSeek-v4.1-Flash-1214
+- Show HN: Polyhedron nets, rearrange and fold in SVG+JS
+- Disrupting Claude's use in a deceptive recruitment operation for Russia's war
+- Meta is ripping books apart to scan them in bid to catch up with competitors
+- I cut GTA Online loading times by 70% (2021)
+- Permission received from Arm to keep running this site
+- Winamp clone in a 55kb HTML file
+- NIH director says "Havana syndrome" research was manipulated, unethical
+- US cybersecurity firm Kryptos Logic provided 代碼 which powered Predator spyware
+- Verification of the Alpöge–Anonymous–Claude Lean Proofs
+- Gadget Review: WiFi Carbon Monoxide Alarm (JKD-625W)
+- Europe votes to develop independent astronaut programme
+- 大型語言模型 Memory Calculator
+- Simulating iOS and Android
+- Haiku Activity and Contract Report, November 2026
+- Brazil's Nubank will provide an MCP 伺服器 for AI agents
+- A Spanish judge just gave LaLiga unchecked power to block the internet
+- NVIDIA's long-awaited Shield TV successor appears in YT 代碼 with Android 16
+- Relativistic Ringworlds (2019)
+- Launch HN: AgentJam (YC W25) – Allow your 代理 to speak to any 代理 on the 網頁
+- GPUI Kit 1.0
+- Show HN: Grad – open-source post-訓練 stack for developers
+- Legacy BIOS boot support removal from future Windows releases
 - Algorithmic wage experiments destabilize nursing
-- Ask HN: What word to use for "old" agents now?
-- Bash/POSIX-compatible shell implemented in Rust
-- Show HN: Clackety – Mechanical keyboard sounds for the 網頁
-- Ask HN: What are you working on? (December 2026)
-- Selected design of future euro banknotes
-- The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth
-- Europe, China Hit Major EV Milestones
-- Ask HN: 最佳 podcasts of 2026?
-- Consider the Lobster (2004) [pdf]
-- AI is writing the equivalent of the public internet every 15 days
-- Ask HN: What are you optimistic about?
-- Ugh, Fine, Let's Talk About AI
-- First steps on a 新 伺服器
-- Finland's Stubb predicts 'AI catastrophe' within the next 6 months
-- Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier
-- A Feed Reader on ATProto
+- HashiCorp HCP Terraform is still down after the weekend
+- Qualcomm builds its next flagship phone chip like a laptop processor
+- Stellantis to Pause Production at Nine North American Plants
+- Bild AI (YC W25) Is 招聘 Founding Product Engineers
+- The tech industry is discarding fifty years of 軟體 engineering wisdom
+- Ask HN: 如何 interview a 新 軟體 開發者 candidate in the AI age?
+- 360-JEPA: Latent Prediction Is All You Need (2026)
+- Puffin: A deterministic deflate re-compressor (for patching purposes)
+- 代理 Orange associated with higher myelodysplastic syndromes in Vietnam vets
+- GitHub Sponsors is still not paying thousands of dollars to 開源 devs
+- Ant Colony Simulation
+- Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive
+- How AI is impacting Math 55 at Harvard
+- Tell Congress: No ID Checks for Open Models
+- Evidence from Scaling Agents at Anthropic
+- Beal's Conjecture Solved [pdf]
+- Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log
+- DeepSeek v4.1 Flash 1214 after an hour of use
+- Force People to Form Models
+- Programmable Flow Protection: Filtering custom UDP traffic with verified C
+- Show HN: Luciferin, high-performance ambient lighting for PCs, TVs and consoles
+- Service Degradation on Microsoft 365
+- Weight-loss drug patients seek treatment for 'Ozempic breasts'
+- A man who tastes 50 types of cheese a day
+- How Diplomats See the World
+- Go talks catalog: Explore Go conference talks
+- Generating Images Without 神經網絡 Networks: A Probabilistic Approach
+- Make your own phone widgets with Claude
+- Meta promoted AI with dead 13-year-old-boy's photo six days after apology
+- 3M open-weight models, and what's inside one
+- MacBook can see through its screen – codycollier on X
+- TextMate Homepage Is Dead
+- Higher-order truths about chmess (2006)
+- Court Documents: Meta's Scheme to Scan and Destroy Books to Train AI
+- Recalculating How We Use WebAssembly
+- There's a difference between a programmer and vibecoder
 
 
 ---
