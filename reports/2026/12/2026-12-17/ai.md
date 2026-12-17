@@ -48,14 +48,14 @@ GitHub宣布Copilot桌面應用程式支援模型脈絡協定（模型 Context P
 
 ### 8. [Redis工程師GitHub帳號遭盜用，9個儲存庫遭植入竊密工作流程，套件簽章私鑰恐暴露](https://www.ithome.com.tw/news/181450)
 
-Redis於12月14日發生開發環境遭入侵事件，駭客利用兩名工程師遭盜用的GitHub帳號，在9個程式碼儲存庫植入惡意GitHub Actions工作流程，企圖竊取CI/CD環境中的機密憑證，涉及AWS金鑰、GitHub App私鑰及AI服務Token。
+開發記憶體快取系統Redis的團隊於12月14日發生開發環境遭入侵事件，駭客利用兩名工程師遭盜用的GitHub帳號，在9個程式碼儲存庫植入惡意GitHub Actions工作流程，企圖竊取CI/CD環境中的機密憑證，涉及AWS金鑰、GitHub App私鑰及AI服務Token。
 
 - 📰 **iThome 科技**
 
 ### 9. [臺灣生成式AI使用率首度突破五成，數位落差延伸至付費與人機協作](https://www.ithome.com.tw/news/181448)
 
 臺灣使用生成式AI的成年民眾在2026年首度超過半數。財團法人臺灣網路資訊中心（TWNIC）12月15日公布2026年《臺灣網路報告》，成年民眾生成式AI使用率從2025年的43.19％升至52.45％，增加9.26個百分點；每天使用的民眾占23.80％，相當於每四名成年人就約有一人每天使用生成式AI。
-隨著臺灣上網率升至93.20％，網路已成為大多數人的日常工具，數位落差的樣貌也隨之改變。過去關注的是民眾有沒有上網，如今則進一步涉及誰會使用生成式AI、誰有能力負擔進階工具，以及能否將AI融入工作，同時保有自主判斷能力。
+隨著臺灣上網率升至93.20％，網路已成為大多數人的日常工具，數位落差的樣貌也隨之改變。過去關注的是民眾有沒有上網，如今則進一步涉及誰會使用生成式AI、誰有能力負擔進階工具，以及能否將AI融入工作，同時保有自主判斷��力。
 
 - 📰 **iThome 科技**
 
@@ -67,7 +67,7 @@ Redis於12月14日發生開發環境遭入侵事件，駭客利用兩名工程�
 
 ### 11. [以色列國防相關企業遭攻擊，駭客企圖在UEFI開機階段以惡意程式RandReaper抹除磁碟資料](https://www.ithome.com.tw/news/181445)
 
-2026年3月下旬，以色列一家與國防產業有往來的營建及設備製造商遭駭客攻擊。資安公司ESET發現，疑似與伊朗有關的駭客組織企圖利用名為RandReaper的資料破壞軟體（Wiper），在UEFI開機階段試圖破壞磁碟資料，使電腦無法運作。
+2026年3月下旬，以色列一家與國防產業有往來的營建及設備製造商遭駭客攻擊。資安公司ESET發現，疑似與伊朗有關的駭客組織企圖利用名���RandReaper的資料破壞軟體（Wiper），在UEFI開機階段試圖破壞磁碟資料，使電腦無法運作。
 
 - 📰 **iThome 科技**
 
@@ -79,7 +79,7 @@ Redis於12月14日發生開發環境遭入侵事件，駭客利用兩名工程�
 
 ### 13. [PHP預告將於12月17日夜間發布重大安全更新](https://www.ithome.com.tw/news/181432)
 
-12月16日PHP開發團隊發布資安公告，預告將於12月17日夜間推出新一輪安全更新，修補影響所有受支援PHP版本的資安漏洞，其中最嚴重的漏洞達到重大等級。PHP提醒，管理人員應預先做���更新準備，待修補版本正式發布後儘速升級。由於兩個月前修補重大漏洞PHP2Shell（CVE-2026-109618、CVE-2026-109619）之後，隨即出現大規模掃描與漏洞利用嘗試，使得PHP預告修補的資訊格外受到資安界重視。
+12月16日PHP開發團隊發布資安公告，預告將於12月17日夜間推出新一輪安全更新，修補影響所有受支援PHP版本的資安漏洞，其中最嚴重的漏洞達到重大等級。PHP提醒，管理人員應預先做好更新準備，待修補版本正式發布後儘速升級。由於兩個月前修補重大漏洞PHP2Shell（CVE-2026-109618、CVE-2026-109619）之後，隨即出現大規模掃描與漏洞利用嘗試，使得PHP預告修補的資訊格外受到資安界重視。
 
 - 📰 **iThome 科技**
 
@@ -94,7 +94,7 @@ Redis於12月14日發生開發環境遭入侵事件，駭客利用兩名工程�
 
 ### 15. [愛立信：生成式AI行動數據流量占比18個月增至5倍，上行傳輸需求也將增加](https://www.ithome.com.tw/news/181430)
 
-根據愛立信（Ericsson）公布的2026年11月版行動趨勢報告，預估2027年全球5G用戶數將超越4G，成為主流的行動通訊服務。隨著AI應用逐漸普及，行動網路也將面臨不同於過去的流量需求。愛立信針對一個成熟行動通訊市場進行量測，發現短短18個月內，生成式AI占行動數據流量的比例增至原來的5倍，上行流量占比也同步提高。
+根���愛立信（Ericsson）公布的2026年11月版行動趨勢報告，預估2027年全球5G用戶數將超越4G，成為主流的行動通訊服務。隨著AI應用逐漸普及，行動網路也將面臨不同於過去的流量需求。愛立信針對一個成熟行動通訊市場進行量測，發現短短18個月內，生成式AI占行動數據流量的比例增至原來的5倍，上行流量占比也同步提高。
 
 - 📰 **iThome 科技**
 
@@ -131,7 +131,7 @@ Google週三（12/16）發布首個全雙工（full-duplex）模型Gemini Live D
 
 ### 21. [美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制](https://www.ithome.com.tw/news/181421)
 
-美國新墨西哥州、羅德島州、肯塔基州及新罕布夏州的���察長周三（12/16）聯手控告美中9家主要AI業者，要求建立具法律約束力的獨立安全監督機制，並聲請初步禁制令，要求其中5家業者在證明其AI模型具備合理的安全性之前，暫停訓練及發布新的高風險AI模型。
+美國新墨西哥州、羅德島州���肯塔基州及新罕布夏州的檢察長周三（12/16）聯手控告美中9家主要AI業者，要求建立具法律約束力的獨立安全監督機制，並聲請初步禁制令，要求其中5家業者在證明其AI模型具備合理的安全性之前，暫停訓練及發布新的高風險AI模型。
 
 - 📰 **iThome 科技**
 
@@ -141,7 +141,7 @@ Google週三（12/16）發布首個全雙工（full-duplex）模型Gemini Live D
 
 - 📰 **iThome 科技**
 
-### 23. [每千次繞過資安偵測服務僅需1美元！攻擊者可以超低價獲得讓17種網站機器人防護平臺失效的能力](https://www.ithome.com.tw/news/181419)
+### 23. [每千次繞過資安偵測服務僅需1美元！攻擊者��以超低價獲得讓17種網站機器人防護平臺失效的能力](https://www.ithome.com.tw/news/181419)
 
 資安業者CloudSEK於12月9日揭露一套疑似由中國網路犯罪團隊營運的機器人防護繞過服務，鎖定全球94家企業，提供繞過17種商用機器人管理、反詐欺及CAPTCHA驗證系統的能力，將原本需要逆向工程能力的攻擊技術，轉化為任何付費者都能使用的API服務。使用者以加密貨幣付款，即可透過這套服務的API取得有效防護驗證權杖及工作階段Cookie，每1,000次成功繞過的最低費用只需1美元。
 
@@ -149,7 +149,7 @@ Google週三（12/16）發布首個全雙工（full-duplex）模型Gemini Live D
 
 ### 24. [Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破](https://www.ithome.com.tw/news/181417)
 
-資安研究人員Juan Agustin Niccolini揭露近日修補的Linux核心權限提升漏洞Dirty Wrap，攻擊者只要能在受害系統執行程式，就可能利用核心TLS模組kTLS的弱點，竄改唯讀檔案在記憶體中的快取內容，進而取得root權限，CVSS嚴重程度評為7.8分，被登記為CVE-2026-145930列管。
+資安研究人員Juan Agustin Niccolini揭露近日修補的Linux核心權限提升漏洞Dirty Wrap，攻擊者只要能在具有該漏洞的系統執行程式，就可能利用核心TLS模組kTLS的弱點，竄改唯讀檔案在記憶體中的快取內容，進而取得root權限，CVSS嚴重程度評為7.8分，被登記為CVE-2026-145930列管。
 
 - 📰 **iThome 科技**
 
@@ -161,7 +161,7 @@ Adobe周三（12/16）宣布，將在Creative 雲端旗下應用程式中新增�
 
 ### 26. [法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線](https://www.ithome.com.tw/news/181411)
 
-近期微軟重大資安漏洞遭利用的情況備受關注，不僅盧森堡政府揭露有政府機關遭到入侵，法國也傳出類似事件。法國財政部於12月12日發布公告，指出旗下國庫總署（Direction générale du Trésor，DG Trésor）的資訊系統遭到網路攻擊，攻擊者於12月9日至10日夜間，利用微軟一套應用軟體近期出現的重大資安漏洞，取得該機關資訊��統的存取權限。
+近期微軟重大資安漏洞遭利用的情況備受關注，不僅盧森堡政府揭露有政府機關遭到入侵，法國也傳出類似事件。法國財政部於12月12日發布公告，指出旗下國庫總署（Direction générale du Trésor，DG Trésor）的資訊系統遭到網路攻擊，攻擊者於12月9日至10日夜間，利用微軟一套應用軟體近期出��的重大資安漏洞，取得該機關資訊系統的存取權限。
 
 - 📰 **iThome 科技**
 
@@ -177,7 +177,7 @@ Google本週宣布，AI影片創作工具Google Vids供免費及Google Workspace
 
 - 📰 **iThome 科技**
 
-### 29. [英國ICO揭重大醫療個資外洩���故的四大資安缺失，受害機構遭駭前就已得知相關問題](https://www.ithome.com.tw/news/181408)
+### 29. [英國ICO揭重大醫療個資外洩事故的四大資安缺失，受害機構遭駭前就已得知相關問題](https://www.ithome.com.tw/news/181408)
 
 已知的資安缺失若未能及時改善，尤其涉及身分驗證、存取控制等基礎防護措施，恐釀成重大資安事故。
 
@@ -193,12 +193,20 @@ Google本週宣布，AI影片創作工具Google Vids供免費及Google Workspace
 
 ### 更多 AI 新聞 (70則)
 
+- 為什麼 Do Feds Care About AI Researchers’ Sex Lives? (**Wired**)
+- An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him (**Wired**)
+- Howard Lutnick Tells Senators the NVIDIA Scandal Is Everyone’s Fault but His Own (**Wired**)
+- Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years (**Wired**)
+- Mistral Thinks Its 新 Open-Weight AI Models Are Cheap Enough to Leapfrog China’s (**Wired**)
+- AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI (**Wired**)
+- Anthropic Wants to Solve Biology. It Needs Scientists’ Help (**Wired**)
+- TikTok Hit With Record $2 Billion Fine for Addictive Design (**Wired**)
 - A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat (**Wired**)
-- Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks (**Wired**)
+- These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It (**Wired**)
 - A 新 ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form (**Wired**)
 - Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think (**Wired**)
 - ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing (**Wired**)
-- These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts (**Wired**)
+- These Couples Therapists Think AI Can Help Solve Your Relationship Crisis (**Wired**)
 - Home Depot Promo Codes: 30% Off in December 2026 (**Wired**)
 - Pura Promo Codes: $20 Off December 2026 (**Wired**)
 - Dermstore Coupons: 25% Off for December 2026 (**Wired**)
@@ -215,19 +223,19 @@ Google本週宣布，AI影片創作工具Google Vids供免費及Google Workspace
 - 最佳 Laptop Deals (2026): 5 Winners I’ve Tested Myself (**Wired**)
 - The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy (**Wired**)
 - Vimeo Promo Codes: 40% Off This December 2026 (**Wired**)
-- Dell Coupon Codes: 20% Off for December 2026 (**Wired**)
-- Therabody Promo Codes: 15% Off December 2026 (**Wired**)
-- LG Promo 代碼: 20% Off for December 2026 (**Wired**)
 - HBO Max Promo 代碼: 50% Off | December 2026 (**Wired**)
 - Mountain Hardwear Coupon 代碼 15% Off December 2026 (**Wired**)
-- Nike Promo Codes and Discounts: 30% for December 2026 (**Wired**)
-- Ulta Promo Codes: Up to 20% Off in December 2026 (**Wired**)
+- Dell Coupon Codes: 20% Off for December 2026 (**Wired**)
+- LG Promo 代碼: 20% Off for December 2026 (**Wired**)
 - Total Wireless Promo Codes &amp; Deals: 50% Off Select Plans (**Wired**)
+- Ulta Promo Codes: Up to 20% Off in December 2026 (**Wired**)
+- Nike Promo Codes and Discounts: 30% for December 2026 (**Wired**)
 - Motorola Coupon 代碼 for December 2026 (**Wired**)
+- Therabody Promo Codes: 15% Off December 2026 (**Wired**)
 - Alo Discount 代碼: 20% Off December 2026 (**Wired**)
 - Groupon Promo Codes: 60% Off in December 2026 (**Wired**)
-- eBay Coupons: 20% Off in December 2026 (**Wired**)
 - Dyson Promo Codes: 25% Off in December 2026 (**Wired**)
+- eBay Coupons: 20% Off in December 2026 (**Wired**)
 - Border Patrol 代理 Charged With Murder in Alex Pretti’s Killing (**Wired**)
 - Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name (**Wired**)
 - Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying (**Wired**)
@@ -235,14 +243,6 @@ Google本週宣布，AI影片創作工具Google Vids供免費及Google Workspace
 - Science Corp. Is Making a ‘Living’ Brain Implant (**Wired**)
 - Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials (**Wired**)
 - 最佳 Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More (**Wired**)
-- 11 Peculiar Gifts Sure to Please the Weirdest Person You Know (**Wired**)
-- 最佳 Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More (**Wired**)
-- How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality (**Wired**)
-- 26 最佳 Gifts for Men, Manly Men, and Manly Man Men (2026) (**Wired**)
-- The Perfect Tech Travel Kit (2026): 3 Anker Chargers (**Wired**)
-- The 最佳 3-in-1 Apple Charging Stations After Testing 30+ Models (**Wired**)
-- Google’s Latest AI 模型 Let Me Strip My Selfie—and Yank the Briefs Down (**Wired**)
-- B&amp;H Photo Promo Codes and Deals This December 2026 (**Wired**)
 - REA: The Open-Source AI Tool That Can Reverse 工程師 Almost Anything (2026 Guide) (**TechCrunch**)
 - How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO) (**TechCrunch**)
 - 熱門 10 AI Tools That Will Transform Your Content Creation in 2025 (**TechCrunch**)
