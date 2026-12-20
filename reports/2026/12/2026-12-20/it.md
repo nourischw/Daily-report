@@ -4,210 +4,213 @@
 
 ---
 
-### 1. [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+### 1. [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
 
-- ⭐ 843 分｜💬 369 留言｜👤 ashbreaker
+- ⭐ 166 分｜💬 34 留言｜👤 anigbrowl
 
-### 2. [Show HN: A 網頁 browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+### 2. [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+
+- ⭐ 202 分｜💬 17 留言｜👤 ModelForge
+
+### 3. [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
+
+- Use lists instead of long paragraphs. - One prediction per list item.
+Historical:2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=462973482025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;i
+
+- ⭐ 186 分｜💬 415 留言｜👤 csomar
+
+### 4. [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+
+- ⭐ 79 分｜💬 8 留言｜👤 todsacerdoti
+
+### 5. [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
+
+- ⭐ 49 分｜💬 8 留言｜👤 sdko
+
+### 6. [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer)
+
+- ⭐ 21 分｜💬 0 留言｜👤 surprisetalk
+
+### 7. [Show HN: A 網頁 browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 
 Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few mon
 
-- ⭐ 232 分｜💬 119 留言｜👤 johndamaia
+- ⭐ 366 分｜💬 164 留言｜👤 johndamaia
 
-### 3. [TypeScript's 新 Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+### 8. [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
 
-- ⭐ 378 分｜💬 97 留言｜👤 colinmcd
+- ⭐ 51 分｜💬 6 留言｜👤 kordlessagain
 
-### 4. [Rome: Rise and Fall – A 新 C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
+### 9. [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
 
-- ⭐ 86 分｜💬 9 留言｜👤 ibobev
+- ⭐ 33 分｜💬 10 留言｜👤 indigodaddy
 
-### 5. [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
+### 10. [TypeScript's 新 Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
 
-- ⭐ 53 分｜💬 6 留言｜👤 moyer
+- ⭐ 484 分｜💬 119 留言｜👤 colinmcd
 
-### 6. [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
+### 11. [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
 
-- ⭐ 172 分｜💬 71 留言｜👤 cauliflower99
+- ⭐ 1261 分｜💬 535 留言｜👤 ashbreaker
 
-### 7. [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
+### 12. [Rome: Rise and Fall – A 新 C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 
-- ⭐ 116 分｜💬 8 留言｜👤 qwertox
+- ⭐ 152 分｜💬 48 留言｜👤 ibobev
 
-### 8. [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
+### 13. [The next version of Bluetooth will stream video](https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/)
 
-- ⭐ 118 分｜💬 22 留言｜👤 asadm
+- ⭐ 62 分｜💬 43 留言｜👤 DamnInteresting
 
-### 9. [The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)
+### 14. [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 
-- ⭐ 7 分｜💬 0 留言｜👤 wallflower
+- ⭐ 262 分｜💬 97 留言｜👤 cauliflower99
 
-### 10. [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
+### 15. [The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)
 
-- ⭐ 64 分｜💬 14 留言｜👤 maxweylandt
+- ⭐ 67 分｜💬 29 留言｜👤 wallflower
 
-### 11. [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
+### 16. [Flipping 450 pixels with 9 solenoids and precision timing [video]](https://www.youtube.com/watch?v=t78lDbjub_c)
 
-- ⭐ 371 分｜💬 199 留言｜👤 ferfumarma
+- ⭐ 103 分｜💬 12 留言｜👤 moyer
 
-### 12. [Was It Picasso's Work? Is It Yours?](https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours)
+### 17. [Valk Lang 0.11 Release](https://valk-lang.dev/blog/valk-0-11)
 
-- ⭐ 20 分｜💬 3 留言｜👤 shagie
+- ⭐ 17 分｜💬 7 留言｜👤 ctxcode
 
-### 13. [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
+### 18. [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
 
-This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.As a side effect and to my surprise, the document assumed to be the 1986
+- ⭐ 174 分｜💬 54 留言｜👤 asadm
 
-- ⭐ 124 分｜💬 15 留言｜👤 Rochus
+### 19. [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 
-### 14. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” 代碼](https://news.ycombinator.com/item?id=50968353)
+- ⭐ 173 分｜💬 29 留言｜👤 qwertox
+
+### 20. [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)
+
+- ⭐ 126 分｜💬 52 留言｜👤 giuliomagnifico
+
+### 21. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” 代碼](https://news.ycombinator.com/item?id=50968353)
 
 I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I&#x27;ve been using OpenAI
 
-- ⭐ 1691 分｜💬 506 留言｜👤 f6v
+- ⭐ 1770 分｜💬 526 留言｜👤 f6v
 
-### 15. [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
+### 22. [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
 
-- ⭐ 38 分｜💬 3 留言｜👤 JiachengMiao25
+This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.As a side effect and to my surprise, the document assumed to be the 1986
 
-### 16. [Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery](https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html)
+- ⭐ 147 分｜💬 18 留言｜👤 Rochus
 
-- ⭐ 18 分｜💬 5 留言｜👤 bookofjoe
+### 23. [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
 
-### 17. [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)
+- ⭐ 89 分｜💬 21 留言｜👤 maxweylandt
 
-- ⭐ 129 分｜💬 32 留言｜👤 jordanf
+### 24. [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
 
-### 18. [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
+- ⭐ 553 分｜💬 291 留言｜👤 ferfumarma
 
-- ⭐ 223 分｜💬 132 留言｜👤 vrganj
+### 25. [Was It Picasso's Work? Is It Yours?](https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours)
 
-### 19. [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+- ⭐ 48 分｜💬 22 留言｜👤 shagie
+
+### 26. [What if the genie helped us experience beauty in 代碼?](https://newsletter.kentbeck.com/p/human-need-beauty)
+
+- ⭐ 41 分｜💬 10 留言｜👤 KentBeck
+
+### 27. [Ask HN: Future of AI?](https://news.ycombinator.com/item?id=50977135)
+
+Considering that AI is currently doing every 軟體 工作 very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantag
+
+- ⭐ 121 分｜💬 238 留言｜👤 Mahdiii
+
+### 28. [Battle of Kadesh](https://en.wikipedia.org/wiki/Battle_of_Kadesh)
+
+- ⭐ 60 分｜💬 83 留言｜👤 redwood
+
+### 29. [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 
 https:&#x2F;&#x2F;github.com&#x2F;OpenAI&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...
 
-- ⭐ 337 分｜💬 259 留言｜👤 aghuang
+- ⭐ 368 分｜💬 274 留言｜👤 aghuang
 
-### 20. [Announcing: Login with Bridgy](https://blog.anew.social/announcing-login-with-bridgy/)
+### 30. [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
 
-- ⭐ 17 分｜💬 2 留言｜👤 charlieok
-
-### 21. [What if the genie helped us experience beauty in 代碼?](https://newsletter.kentbeck.com/p/human-need-beauty)
-
-- ⭐ 4 分｜💬 0 留言｜👤 KentBeck
-
-### 22. [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)
-
-- ⭐ 405 分｜💬 215 留言｜👤 thunderbong
-
-### 23. [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
-
-- ⭐ 24 分｜💬 2 留言｜👤 unknownboard
-
-### 24. [What 代碼 looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
-
-- ⭐ 463 分｜💬 59 留言｜👤 mwcampbell
-
-### 25. [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
-
-- ⭐ 342 分｜💬 112 留言｜👤 cookmeplox
-
-### 26. [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-
-- ⭐ 912 分｜💬 408 留言｜👤 lukasschwab
-
-### 27. [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
-
-See also https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256
-
-- ⭐ 2733 分｜💬 892 留言｜👤 fauigerzigerk
-
-### 28. [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
-
-- ⭐ 43 分｜💬 15 留言｜👤 iamank
-
-### 29. [1Password to stop using Linux devices after fake 工作 interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
-
-- ⭐ 436 分｜💬 393 留言｜👤 taubek
-
-### 30. [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
-
-- ⭐ 137 分｜💬 45 留言｜👤 coderion
+- ⭐ 116 分｜💬 10 留言｜👤 JiachengMiao25
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
+- It's already too late
+- Show HN: Supergif – Rethinking GIF compression 38 years later
+- What 代碼 looks like when you're blind
+- Woman experienced 'hibernation-like' state in winter for more than 30 years
+- City Wikis could make the internet kinda fun again
+- US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+- Anthropic is becoming one of the greatest threats to scientific freedom
+- 1Password to stop using Linux devices after fake 工作 interview led to breach
+- Notes from atop the A.I. summit
+- Don't pay Claude API rates
+- Can Archives Remain Open in the Age of AI?
+- Announcing: Login with Bridgy
+- What models do when humanity disappears
+- Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery
 - AMD's Venice SoC: Navigating the Data Canals
-- Ask HN: What are your predictions for 2027?
+- Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
 - FLAME: Modified LAME MP3 encoder
 - MIT + NO Claude License (MITNC-1.0)
+- Help I've been hacked (The Hoof GP on YouTube) [video]
 - Brilliant computer chip Diné weaving
 - Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel
-- Replicas halved p99 for my vector search; shards didn't
-- Google confirms sign-in requirement for extensive search results
-- Evan Czaplicki: Dragging SQL into the '90s [video]
-- Anthropic employee: I'd need to see the exact methods for your [ ] 模型 work
-- Claudnt: A chatbot that refuses every request
+- Please consider making Rattle private
+- Meta's Muse will use AI conversations to inform ads on Facebook and Instagram
+- OpenAI faces harsher demands from lenders as doubts about its future grow
 - The idea was so cool I just had to try it
-- Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs
 - ADHD Simulator
+- Bun 1.5: the compiler behind Claude 代碼's 40% memory cut opens to everyone
+- Evan Czaplicki: Dragging SQL into the '90s [video]
+- Google confirms sign-in requirement for extensive search results
+- Claudnt: A chatbot that refuses every request
 - Tell HN: LinkedIn is resorting to fraud to sell premium
-- Digital Watercolors Postcards
-- The Icing Problem
 - Gitlab.com now supports post-quantum SSH keys
-- I Reverse-Engineered My TV 遠端 Just to Change the Color of an RGB Lamp
-- Signal Desktop Retains Contact Info After You Delete a Chat
-- Lisperati 1000 DIY handheld computer (2021)
+- Digital Watercolors Postcards
+- Beyond Meat ousts CEO and cuts 7% of workforce
+- Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs
 - Anna's Archive Torrent Swarm Triage
-- Fast 軟體 Rendered 3D Graphics in an Interpreted Language
-- SSHush – a policy-aware SSH 代理
-- Precision Clock XL
-- A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened
-- MonetLaundering: Where has every $10M+ artwork gone since 1987?
-- What Happened to 3dfx
-- Linux in the Land of LLMs [video]
-- Notes from atop the A.I. summit
-- Is Anthropic OK?
-- Future of AI
 - Ask HN: Should HN have its own /meet page?
-- Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks
-- The Microverdi is Europe's tiny and cheap answer to the Slate Truck
+- What Happened to 3dfx
+- Lisperati 1000 DIY handheld computer (2021)
+- Own Your Phone
+- Signal Desktop Retains Contact Info After You Delete a Chat
+- 42% of tested websites with 'reject all' cookies option still loaded tracking
+- SSHush – a policy-aware SSH 代理
+- Linux in the Land of LLMs [video]
+- I Reverse-Engineered My TV 遠端 Just to Change the Color of an RGB Lamp
+- The Icing Problem
+- Precision Clock XL
 - The Missing IBM Slides
 - Wix refunded my com domain transfer, locked my account, and now claims ownership
-- Low Tech Webring Directory (2025)
-- Own Your Phone
+- The Microverdi is Europe's tiny and cheap answer to the Slate Truck
 - IP address retention by ISPs approved in Germany
-- Ask HN: How can one help improve open models?
+- Fast 軟體 Rendered 3D Graphics in an Interpreted Language
+- Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks
+- Low Tech Webring Directory (2025)
+- NY Gov. vetoes balcony solar and surveillance pricing bills
 - Expanding our safeguards on AI research
-- Finding a zero-day RCE in Zoom's custom video codec
-- Generative Recommendation at Netflix with Semantic IDs
-- Muse Glimmer 1.5
+- Ask HN: How can one help improve open models?
+- Replicas halved p99 for my vector search; shards didn't
 - Internet Friends
+- Muse Glimmer 1.5
+- A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened
+- Run Gemma 4 faster on desktop with 新 LiteRT accelerators
+- Finding a zero-day RCE in Zoom's custom video codec
+- Three bugs in Anthropic's verified Rattle parser
+- Gemini Helium
+- Glasskube (YC S24) Is 招聘 a Founding GTM in Chicago
 - Disassembling a ThinkPad 220 from Japan
-- Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard
 - Is This a Pigeon? (×300)
 - The wastefulness of tech
-- Three bugs in Anthropic's verified Rattle parser
-- Run Gemma 4 faster on desktop with 新 LiteRT accelerators
-- HTC, the Haskell Typechecker
-- Gemini Helium
-- SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say
-- PureDarwin 2026.12: A Fresh Start
-- Pwning the Wii: Contentbomb
-- Pirsig's Metaphysics of Quality
-- Glasskube (YC S24) Is 招聘 a Founding GTM in Chicago
 - The Future of Libjpeg-Turbo
-- What Were the Squinkies?
-- Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
-- Mistral 5 Nano and Flash
-- Bill C-22's passage is a generational mistake
-- German directors' doc on stolen film wins International Emmy
-- The end of Anna's Archive
-- GTA VI Now Playable at 30 FPS on Linux
-- License plate cameras appear to violate Pennsylvania law against surveillance
-- Tektronix TDS3000(B) Rotary Encoder Repair
-- UWS woman still lives with 2 turtles she saved from soup in 1975
 
 
 ---
