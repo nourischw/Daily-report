@@ -10,7 +10,7 @@
 
 - 📰 **iThome 科技**
 
-### 2. [MITRE公布2026年CWE 熱門 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算](https://www.ithome.com.tw/news/181487)
+### 2. [MITRE公布2026年CWE 熱門 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算公式](https://www.ithome.com.tw/news/181487)
 
 美國非營利組織MITRE於12月16日公布2026年最危險軟體弱點前25名（CWE 熱門 25），今年除了分析的漏洞資料規模較去年增加一倍以上，從3萬9,080筆CVE紀錄增至8萬1,550筆，更值得關注的是，此次首度將漏洞實際遭利用的情況及遭利用的可能性納入評分，使得多項軟體弱點的排名出現顯著變化。
 
@@ -24,7 +24,7 @@
 
 ### 4. [臺灣電子支票明年7月試營運、10月正式上線，加速企業票據作業無紙化](https://www.ithome.com.tw/news/181484)
 
-台北金融科技展（FinTech Taipei 2026）在今天（12/18）登場，為期2天，由金融業者、新創業者展示國內最新金融科技進展，其中臺灣票據交換所（簡稱票交所）也公布電子支票平臺的推動時程，預計於2027年7月試營運、10月正式上線。未來企業及民眾可透過既有的企業網銀、個人網銀或行動銀行，線上簽發、背書轉讓及管理電子支票，收票人也可���過自動存入及提示機制取得票款，推動企業票據作業無紙化及自動化。
+台北金融科技展（FinTech Taipei 2026）在今天（12/18）登場，為期2天，由金融業者、新創業者展示國內最新金融科技進展，其中臺灣票據交換所（簡稱票交所）也公布電子支票平臺的推動時程，預計於2027年7月試營運、10月正式上線。未來企業及民眾可透過既有的企業網銀、個人網銀或行動銀行，線上簽發、背書轉讓及管理電子支票，收票人���可透過自動存入及提示機制取得票款，推動企業票據作業無紙化及自動化。
 
 - 📰 **iThome 科技**
 
@@ -68,7 +68,7 @@ GitHub宣布Apple整合開發環境（IDE）Xcode正式支援旗下AI程式開�
 
 資安新聞焦點
 ● PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞
-● Node.js 26解析JSON有重大漏洞，遠端攻擊者��使應用程式當機
+● Node.js 26解析JSON有重大漏洞，遠端攻��者恐使應用程式當機
 ● 美國CISA警告22個漏洞遭積極利用
 
 - 📰 **iThome 科技**
@@ -89,7 +89,7 @@ GitHub宣布Apple整合開發環境（IDE）Xcode正式支援旗下AI程式開�
 ### 14. [日本高絲線上美容諮詢服務被駭，外洩超過5000筆用戶個資及3000筆影像資料](https://www.ithome.com.tw/news/181470)
 
 日本化妝品業者高絲（KOSÉ）本週公告線上諮詢服務DECORTÉ Personal Beauty Concierge遭未授權存取，有超過5000筆用戶個資、電子郵件地址及超過3000筆皮膚影像資訊外洩，並且已有部分用戶收到非本人操作所觸發的密碼重設通知。
-這項服務是高絲旗下專櫃品牌黛珂（DECORTÉ）在日本的線上美容諮詢與肌膚分析服務。它主要提供一對一的線上保養與��妝諮詢，內容包括肌膚狀況分析與產品挑選建議。它提供視訊或文字諮詢，消費者也可以上傳皮膚照片由系統協助自助檢測。
+這項服務是高絲旗下專櫃品牌黛珂（DECORTÉ）在日本的線上美容諮詢與肌膚分析服務。它主要提供一對一的線上保��與彩妝諮詢，內容包括肌膚狀況分析與產品挑選建議。它提供視訊或文字諮詢，消費者也可以上傳皮膚照片由系統協助自助檢測。
 
 - 📰 **iThome 科技**
 
@@ -101,7 +101,7 @@ GitHub宣布Apple整合開發環境（IDE）Xcode正式支援旗下AI程式開�
 
 ### 16. [美國CISA警告22個漏洞遭積極利用，涵蓋思科、Fortinet、Veeam、SAP等廠商的產品](https://www.ithome.com.tw/news/181468)
 
-美國網路安全與基礎設施安全局（CISA）於12月16日宣布，將22個遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），影響範圍涵蓋網路設備、伺服器、企業應用程式、資料庫及作業系統，包括思科、Fortinet、Veeam、SAP、F5、微軟及���果等廠商產品。
+美國網路安全與基礎設施安全局（CISA）於12月16日宣布，將22個遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），影響範圍涵蓋網路設備、伺服器、企業應用程式、資料庫及作業系統，包括思科、Fortinet、Veeam、SAP、F5、微���及蘋果等廠商產品。
 
 - 📰 **iThome 科技**
 
@@ -126,7 +126,7 @@ Mistral 5 NemoChonks是專指與NVIDIA Nemotron團隊合作完成的Mistral 5系
 
 ### 20. [Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機](https://www.ithome.com.tw/news/181462)
 
-12月17日Node.js專案揭露存在於JavaScript引擎V8的重大漏洞CVE-2026-143945，問題出在Node.js內建的JSON.parse()功能函式處理特定錯誤JSON資料時，可能引發記憶體破壞，讓攻擊者在不需要登入或取得任何權限的情況下，遠端造成應用程式服務中斷，甚至執行任意程式碼，CVSS嚴重程度達9.8分，影響Node.js 26.x與27測試版，不影響Node.js 22與24，開發團隊已發布
+12月17日Node.js專案揭露存在於JavaScript引擎V8的重大漏洞CVE-2026-143945，問題出在Node.js內建的JSON.parse()功能函式處理特定���誤JSON資料時，可能引發記憶體破壞，讓攻擊者在不需要登入或取得任何權限的情況下，遠端造成應用程式服務中斷，甚至執行任意程式碼，CVSS嚴重程度達9.8分，影響Node.js 26.x與27測試版，不影響Node.js 22與24，開發團隊已發布
 
 - 📰 **iThome 科技**
 
@@ -151,7 +151,7 @@ Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI�
 
 ### 24. [回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成](https://www.ithome.com.tw/news/181425)
 
-2026年公布的軟體漏洞數量創下歷史新高，漏洞利用相關流量占��也大幅攀升。網路服務暨資安業者Cloudflare發布2026年度網路回顧，指出2026年前11個月公布的漏洞數量已超過2025年全年的兩倍，該公司觀察到的漏洞利用相關流量占比也增加逾一倍，並認為這些現象可能與AI能力快速進步有關。此外，後量子加密的採用及網路路由安全機制的部署也有顯著進展。
+2026年公布的軟體漏洞數量創下歷史新高，漏洞利用相關流��占比也大幅攀升。網路服務暨資安業者Cloudflare發布2026年度網路回顧，指出2026年前11個月公布的漏洞數量已超過2025年全年的兩倍，該公司觀察到的漏洞利用相關流量占比也增加逾一倍，並認為這些現象可能與AI能力快速進步有關。此外，後量子加密的採用及網路路由安全機制的部署也有顯著進展。
 
 - 📰 **iThome 科技**
 
@@ -169,7 +169,7 @@ Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI�
 
 ### 27. [採16張B300 GPU打造二號雲，臺北榮總要以雙雲架構分工AI研發與臨床應用](https://www.ithome.com.tw/news/181456)
 
-3年前，臺北榮總以32張NVIDIA A100 GPU打造自家超級電腦「北榮一號雲」，隨著院內AI研發及臨床應用需求增加，算力已趨近飽和。臺北榮總今（12月17日）正式啟用採16張NVIDIA B300 GPU打造的「北榮二號雲」，不只擴充地端AI算力，更重新分配兩朵雲的任務，由一號雲支援日常臨床AI應用，二號雲專責大型AI模型訓練，兩朵雲共用4.2 PB的儲存池。
+3年前，臺北榮總以32張NVIDIA A100 GPU打造自家超級電腦「北榮一號雲」，隨著院內AI研發及臨床應用需求增加，算力已趨近飽和。臺北榮總今（12月17日）正式啟用採16張NVIDIA B300 GPU打造的「北榮二號雲」，不只擴充地端AI算力，更重新分配兩朵雲的任務，由一號雲支援日常臨床AI應用，二號雲專責大型AI模型訓練，兩朵雲共用4.2 PB的儲存池��
 
 - 📰 **iThome 科技**
 
@@ -181,7 +181,7 @@ Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI�
 
 ### 29. [Meta攜手臺灣刑事警察局及國際夥伴打擊跨國詐騙，切斷緬甸40處詐騙園區非法網路連線](https://www.ithome.com.tw/news/181453)
 
-為打擊東南亞地區的跨國詐騙集團，Meta於12月16日公布第五次聯合打詐行動週（Joint Disruption Week）的成果���此次行動於12月2日至4日在泰國曼谷展開，由泰國警方反網路詐騙中心（ACSC）攜手Meta及美國聯邦調查局（FBI）舉辦，共匯集泰國、美國、澳洲、加拿大、印度、印尼、日本、馬來西亞、紐西蘭、菲律賓、新加坡、南韓及臺灣等13個國家與地區的執法機關，微軟、LinkedIn及多家電信與資安業者也參與其中。
+為打擊東南亞地區的跨國詐騙集團，Meta於12月16日公布第五次聯合打詐行動週（Joint Disruption Week）的���果。此次行動於12月2日至4日在泰國曼谷展開，由泰國警方反網路詐騙中心（ACSC）攜手Meta及美國聯邦調查局（FBI）舉辦，共匯集泰國、美國、澳洲、加拿大、印度、印尼、日本、馬來西亞、紐西蘭、菲律賓、新加坡、南韓及臺灣等13個國家與地區的執法機關，微軟、LinkedIn及多家電信與資安業者也參與其中。
 
 - 📰 **iThome 科技**
 
@@ -195,6 +195,9 @@ Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI�
 
 ### 更多 AI 新聞 (70則)
 
+- The 最佳 AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models (**Wired**)
+- This Screen-Free Digital Camera Makes It Painless to Print Photos (**Wired**)
+- The US Has a Poop Problem, and Congress Just Made It Worse (**Wired**)
 - The 最佳 Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More (**Wired**)
 - 10 最佳 Coffee Subscriptions (2026), Tested by Caffeine Hounds (**Wired**)
 - I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up (**Wired**)
@@ -202,8 +205,8 @@ Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI�
 - ‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story (**Wired**)
 - Your Phone Now Comes With a Feature to Cure Your Motion Sickness (**Wired**)
 - 最佳 AT&amp;T Plan (2026): From Value to Elite (**Wired**)
-- The 最佳 Sonos Deals (2026): 30% Off Soundbars and Speakers (**Wired**)
 - The ‘Dune’ Universe Hates AI Weapons. We All Should (**Wired**)
+- The 最佳 Sonos Deals (2026): 30% Off Soundbars and Speakers (**Wired**)
 - The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing (**Wired**)
 - I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like (**Wired**)
 - Vevor Coupon Codes &amp; Discounts for January 2027 (**Wired**)
@@ -217,8 +220,8 @@ Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI�
 - The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert (**Wired**)
 - 20 最佳 TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors (**Wired**)
 - The 最佳 Gifts Under $25 for Everyone on Your List (2026) (**Wired**)
-- What to Watch: The 20 最佳 Movies About Technology, AI, and Surveillance (**Wired**)
 - 20 最佳 Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors (**Wired**)
+- What to Watch: The 20 最佳 Movies About Technology, AI, and Surveillance (**Wired**)
 - 最佳 Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking (**Wired**)
 - You Can Be a Polyamorous AI Researcher With a 熱門-Secret Clearance, Experts Say (**Wired**)
 - A Fusion Company Put Its Power Plant Design Through Peer Review (**Wired**)
@@ -242,9 +245,6 @@ Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI�
 - Dermstore Coupons: 25% Off for December 2026 (**Wired**)
 - ABT Promo Codes &amp; Discounts for December 2026 (**Wired**)
 - My AI Agents Are Starting to Anticipate My Needs, and I’m Scared (**Wired**)
-- Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA (**Wired**)
-- Geneva Will Provide Cocaine Vapes to People Addicted to Crack (**Wired**)
-- Meta’s Big Data Center Push Is Off to a Rocky Start (**Wired**)
 - REA: The Open-Source AI Tool That Can Reverse 工程師 Almost Anything (2026 Guide) (**TechCrunch**)
 - How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO) (**TechCrunch**)
 - 熱門 10 AI Tools That Will Transform Your Content Creation in 2025 (**TechCrunch**)
