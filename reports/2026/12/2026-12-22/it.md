@@ -4,216 +4,217 @@
 
 ---
 
-### 1. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+### 1. [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 
-- ⭐ 1339 分｜💬 410 留言｜👤 ubutler
+- ⭐ 938 分｜💬 250 留言｜👤 hoodied
 
-### 2. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+### 2. [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
 
-- ⭐ 307 分｜💬 76 留言｜👤 tocariimaa
+Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.
 
-### 3. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+- ⭐ 505 分｜💬 204 留言｜👤 pif
 
-- ⭐ 265 分｜💬 109 留言｜👤 0xbadcafebee
+### 3. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 
-### 4. [Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/)
+- ⭐ 2361 分｜💬 666 留言｜👤 ubutler
 
-- ⭐ 130 分｜💬 25 留言｜👤 Lockal
+### 4. [Bosch 推出 official heat pump APIs for local and 遠端 access](https://developer.bosch-homecomfortgroup.com/)
 
-### 5. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- ⭐ 49 分｜💬 18 留言｜👤 n03dic0de3
+
+### 5. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+
+- ⭐ 833 分｜💬 401 留言｜👤 0xbadcafebee
+
+### 6. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+
+- ⭐ 717 分｜💬 138 留言｜👤 tocariimaa
+
+### 7. [Ask HN: Where did you move to from Claude 代碼](https://news.ycombinator.com/item?id=51002896)
+
+For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the 模型 to write secure 代碼.Where did 
+
+- ⭐ 573 分｜💬 277 留言｜👤 fnoef
+
+### 8. [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
+
+In light of Anthropic’s recent restrictions on mathematics, research, biology, and 安全, I’ve decided I can no longer contribute to its revenue.
+
+- ⭐ 622 分｜💬 160 留言｜👤 Can_K
+
+### 9. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
 系統 card: https:&#x2F;&#x2F;assets.Claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...
 
-- ⭐ 1080 分｜💬 1227 留言｜👤 _hmj
+- ⭐ 1217 分｜💬 1306 留言｜👤 _hmj
 
-### 6. [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+### 10. [A Language 模型 Built by Hand](https://www.vals.ai/research/hand-built-language-model)
 
-- ⭐ 229 分｜💬 42 留言｜👤 acossta
+- ⭐ 20 分｜💬 2 留言｜👤 bearbin
 
-### 7. [Upload your 代理 logs to accelerate open-source 大型語言模型 research](https://commontraces.org/)
+### 11. [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+
+- ⭐ 550 分｜💬 83 留言｜👤 acossta
+
+### 12. [Simulated Violin](https://www.virtu.is/p/simulated-violin)
+
+- ⭐ 66 分｜💬 16 留言｜👤 chaosprint
+
+### 13. [Upload your 代理 logs to accelerate open-source 大型語言模型 research](https://commontraces.org/)
 
 See also https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces
 
-- ⭐ 584 分｜💬 229 留言｜👤 MonLiH
+- ⭐ 829 分｜💬 254 留言｜👤 MonLiH
 
-### 8. [Pi Roam](https://pi.dev/roam)
+### 14. [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
 
-- ⭐ 749 分｜💬 214 留言｜👤 warthog
+- ⭐ 128 分｜💬 33 留言｜👤 thelastgallon
 
-### 9. [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
+### 15. [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
+
+Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;
+
+- ⭐ 587 分｜💬 89 留言｜👤 epsteingpt
+
+### 16. [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
 
 This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data.
 Under MiFIR and the older M
 
-- ⭐ 48 分｜💬 4 留言｜👤 janmo
+- ⭐ 236 分｜💬 39 留言｜👤 janmo
 
-### 10. [Apple Container (2025)](https://github.com/apple/container)
+### 17. [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
 
-- ⭐ 164 分｜💬 30 留言｜👤 based2
+- ⭐ 54 分｜💬 14 留言｜👤 surprisetalk
 
-### 11. [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
+### 18. [Pi Roam](https://pi.dev/roam)
 
-Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;
+- ⭐ 862 分｜💬 242 留言｜👤 warthog
 
-- ⭐ 106 分｜💬 12 留言｜👤 epsteingpt
+### 19. [Does 軟體 Architecture Still Matter When AI Writes All the 代碼](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code)
 
-### 12. [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
+- ⭐ 20 分｜💬 21 留言｜👤 tomerbd
 
-- ⭐ 423 分｜💬 146 留言｜👤 xnx
+### 20. [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
 
-### 13. [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
+- ⭐ 33 分｜💬 17 留言｜👤 xlii
 
-- ⭐ 83 分｜💬 17 留言｜👤 mesmertech
+### 21. [The Sword Polisher Who Chooses Not to Finish](https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish)
 
-### 14. [slean: A faster, drop-in Lean 4 toolchain that just works](https://github.com/vjeux/slean)
+- ⭐ 6 分｜💬 0 留言｜👤 bookofjoe
 
-- ⭐ 32 分｜💬 9 留言｜👤 bpierre
+### 22. [Astra Refuses to Write 代碼](https://news.ycombinator.com/item?id=51004152)
 
-### 15. [Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)
+This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through 
 
-Hi HN!
-I&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business 軟體.Vending-Ben
+- ⭐ 91 分｜💬 40 留言｜👤 8lamaster8
 
-- ⭐ 112 分｜💬 40 留言｜👤 lukaspetersson
+### 23. [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html)
 
-### 16. [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
+- ⭐ 11 分｜💬 0 留言｜👤 classichasclass
 
-- ⭐ 292 分｜💬 72 留言｜👤 yearoftherabbit
+### 24. [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
 
-### 17. [OpenAI Voyager](https://openai.com/index/voyager/)
+- ⭐ 509 分｜💬 166 留言｜👤 xnx
 
-- ⭐ 584 分｜💬 401 留言｜👤 thm
+### 25. [A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/)
 
-### 18. [macOS Golden Gate 27.3.1 發布](https://support.apple.com/en-us/150285)
+- ⭐ 37 分｜💬 30 留言｜👤 jonathanmkeegan
 
-- ⭐ 139 分｜💬 81 留言｜👤 screenact-app
+### 26. [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
 
-### 19. [Show HN: Pi, Claude 代碼 and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
+- ⭐ 201 分｜💬 42 留言｜👤 mesmertech
 
-- ⭐ 13 分｜💬 0 留言｜👤 kristopolous
+### 27. [Zotero 11](https://www.zotero.org/blog/zotero-11/)
 
-### 20. [4k malicious 代理 skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+- ⭐ 44 分｜💬 3 留言｜👤 y1zhou
 
-- ⭐ 293 分｜💬 88 留言｜👤 acossta
+### 28. [Apple Container (2025)](https://github.com/apple/container)
 
-### 21. [NVIDIA and SpaceXSI Join the Frontier 模型 Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
+- ⭐ 236 分｜💬 53 留言｜👤 based2
 
-- ⭐ 146 分｜💬 90 留言｜👤 antimora
+### 29. [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
 
-### 22. [A cheating scandal at the world stone skimming championship](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal)
+- ⭐ 146 分｜💬 127 留言｜👤 felipevb
 
-- ⭐ 71 分｜💬 15 留言｜👤 filleokus
+### 30. [Show HN: Pi, Claude 代碼 and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
 
-### 23. [Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
-
-https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1115628&#x2F;
-
-- ⭐ 164 分｜💬 51 留言｜👤 ndr
-
-### 24. [GNM – Google's 新 open-source 3D digital human head engine](https://google.github.io/GNM/)
-
-- ⭐ 94 分｜💬 15 留言｜👤 unitpriceindex
-
-### 25. [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
-
-Related: https:&#x2F;&#x2F;www.math.columbia.edu&#x2F;~woit&#x2F;wordpress&#x2F;?p=16057
-
-- ⭐ 353 分｜💬 163 留言｜👤 chaos_emergent
-
-### 26. [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html)
-
-- ⭐ 61 分｜💬 13 留言｜👤 aburan28
-
-### 27. [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
-
-- ⭐ 127 分｜💬 47 留言｜👤 benbreen
-
-### 28. [Quanta: Interactive platform for exploring quantum physics, math and science](https://quanta.moonlabs.one/)
-
-- ⭐ 10 分｜💬 0 留言｜👤 jonbaer
-
-### 29. [Darktable 5.8](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
-
-- ⭐ 289 分｜💬 70 留言｜👤 xiaoyu2006
-
-### 30. [A Plan 9-Style OS on a Teensy, and My Plan to Make It a Phone [video]](https://www.youtube.com/watch?v=4_C30Rx6row)
-
-- ⭐ 14 分｜💬 0 留言｜👤 surprisetalk
+- ⭐ 101 分｜💬 11 留言｜👤 kristopolous
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- Working on Servo and improving the 網頁 platform for everyone
-- Astra can hear your handwriting
-- How it works: time-based garbage collection triggering
-- A protein-folding expert would like a word with mathematicians
-- The unreasonable effectiveness of affine transformations
-- Detecting the Geminids Meteor Shower with RTL-SDR
-- I am not afraid for the future of mathematics
-- Starship Flight 16
-- How the carrier snail carefully dresses itself
-- Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known
-- Japan favoured by AI models when tested on open-ended cultural questions
-- Formal Methods Theater
-- Bike Around NYC
-- Show HN: I built an HTML tool that decodes HN comment history
-- Reference and emulation material about Bull GAMMA 60 second generation computer
-- A map of almost 40k places in the US that have been renamed
-- Old Intel Datasheets Are a Mess
+- Vending-Bench 3
+- Opus 5.6 blocks any research in number theory and algebraic geometry
+- Git 2.98
+- 4k malicious 代理 skills on skills.sh deliver a Windows infostealer
+- Radiance Sweeping – Building Real-Time Global Illumination
+- macOS Golden Gate 27.3.1 發布
+- NVIDIA and SpaceXSI Join the Frontier 模型 Forum
+- Secret Arrests Have Been Rare in the U.S. – Until Now
+- GNM – Google's 新 open-source 3D digital human head engine
+- From Modern Alchemy to a 新 Renaissance – MCC (1986) [pdf]
+- Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI
+- LLMs Do Lossy Lookups
+- A cheating scandal at the world stone skimming championship
+- Lost John le Carré novella featuring George Smiley discovered in Oxford
+- The Resurrection of StaLIn
+- Ask HN: Who is still coding and 為什麼?
+- slean: A faster, drop-in Lean 4 toolchain that just works
+- IACR Board Statement on AI and the Future of Open Cryptographic Research
 - With models later than Claude 5.5, structured outputs might never match schema
-- A shallow dive into formal verification
-- The Secret Pipe Saving Europe's Most Fairytale Lake
-- Portugal's largest bank shuts website and app after cyberattack
-- American workers' share of domestic income has fallen to 49.6%
-- Free the Firmware
-- Brain adapts to robotic 'Third Thumb' almost instantly, study finds
-- Computing matmul with exponent 9/4
+- A protein-folding expert would like a word with mathematicians
+- I am not afraid for the future of mathematics
+- 如何 speed up the Rust compiler in December 2026
+- Formal Methods Theater
+- The Profound Unlikability of Tech Leaders
+- Show HN: Smartest Chess Country – Fast no-login chess ranked by country
+- I recorded 28 seconds in 138,583 bytes
+- HMRC gambled on delaying 6-year-old patch – and lost 8.5M customer records
+- Starship Flight 16
+- Linux 7.4 發布
+- OpenAI Voyager
+- Japan favoured by AI models when tested on open-ended cultural questions
 - EY study finds AI value is lost where work hasn’t been redesigned
+- Free the Firmware
+- Bike Around NYC
+- Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known
+- The unreasonable effectiveness of affine transformations
+- An Unneccessary Number of Alphas
+- A shallow dive into formal verification
+- Show HN: Hyvector – a modern SVG editor, 發布 at the worst possible time
+- Brain adapts to robotic 'Third Thumb' almost instantly, study finds
+- GPT‑Ada helps physicists make progress on decades-old problems
+- Quanta: Interactive platform for exploring quantum physics, math and science
 - ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
-- There's currently no reason to use Fable 5.2 or Opus 5.5
-- Zhenwu M890 – AI chip launched by Alibaba based on T-Head
-- Libgit2 v2.0.0 發布
+- Show HN: I built an HTML tool that decodes HN comment history
+- Detecting the Geminids Meteor Shower with RTL-SDR
+- How the carrier snail carefully dresses itself
+- Old Intel Datasheets Are a Mess
+- Yubikey-代理, Now with Post-Quantum SSH Keys
+- The Secret Pipe Saving Europe's Most Fairytale Lake
+- How it works: time-based garbage collection triggering
+- Working on Servo and improving the 網頁 platform for everyone
+- Darktable 5.8
 - Good Rag: Typography details and meticulous typesetting
 - Meta Spies on Muse Conversations
-- Yubikey-代理, Now with Post-Quantum SSH Keys
+- Scientists found the missing nutrients bees need
+- Portugal's largest bank shuts website and app after cyberattack
+- There's currently no reason to use Fable 5.2 or Opus 5.5
+- Computing matmul with exponent 9/4
+- The Legal Risks Posed by AI Agents Accessing Bank Accounts
+- Is the AMOC weakening faster than expected?
 - The Anti-Singularity
-- Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open
-- An 更新 from the GameMaker Team
-- The <Datasette-Lite> 網頁 Component (Datasette Advent Day 20)
-- Real AI Pushback Might Begin
-- Tell HN: Google Search syndication hearing is on live now
-- 6.3-Astra can play vinyl records with an iPhone camera
-- 為什麼 Did the Cop Search the Flock ALPR Data? "Because."
-- Not a great way for paying back what you learned from others
-- GPT-6.2 Cyber
 - Ask HN: What are your predictions for 2027?
-- JavaScript Engine and Runtime in Rust
-- Numbers at Play
-- Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery
-- The next generation of game development
-- I hope Anthropic don’t bring an end to our luck
-- Where does one find a surviving compact X terminal?
+- Reference and emulation material about Bull GAMMA 60 second generation computer
+- "大型語言模型-unassisted development for PostgreSQL is no longer viable"
+- Libgit2 v2.0.0 發布
+- Not a great way for paying back what you learned from others
+- Scientists make recyclable plastic from carbon dioxide in double advance
 - Mistral 5 Architecture Notes
-- Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)
-- EFF's 新 browser extension strips Google and Bing down to Just the Links
-- Denmark is the second country where nobody is buying gas cars anymore
-- Japan's smartphone act at one year: app fees fall, 4% switched browser or search
-- Show HN: Assert – A 新 way to review 軟體
+- Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open
 - Rome: Rise and Fall – A 新 C64 strategy game
-- Unexpected goal drift during use of an internal 模型
-- Block Anthropic traffic from your websites
-- Iskierka – 程式設計 language for synthetic data generation
-- Updating Claude's Constitution
-- The rise and fall of hallucinated citations
-- Goodbye, Anthropic
-- The digital library of inscriptions and calligraphies
-- Rocq4All: A certified kernel for Lean and Rocq
-- The Altruists Should Have Been Called the Maltruists
-- MIT IAP 2027
-- It's already too late
-- Multiple Bangladeshi banks suspend digital services to address cyberattack risks
-- Basic Beep Theory
 
 
 ---
