@@ -4,217 +4,216 @@
 
 ---
 
-### 1. [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+### 1. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
 
-- ⭐ 938 分｜💬 250 留言｜👤 hoodied
+https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xthttps:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-star...Starship Flight 16 - https:&#
 
-### 2. [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
+- ⭐ 671 分｜💬 370 留言｜👤 iamronaldo
 
-Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.
+### 2. [OpenRouter 引進 "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
 
-- ⭐ 505 分｜💬 204 留言｜👤 pif
+- ⭐ 216 分｜💬 76 留言｜👤 Seattle3503
 
-### 3. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+### 3. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 
-- ⭐ 2361 分｜💬 666 留言｜👤 ubutler
+- ⭐ 1143 分｜💬 233 留言｜👤 notfried
 
-### 4. [Bosch 推出 official heat pump APIs for local and 遠端 access](https://developer.bosch-homecomfortgroup.com/)
+### 4. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
 
-- ⭐ 49 分｜💬 18 留言｜👤 n03dic0de3
+Friendly reminder: You can influence what appears on the HN frontpage.Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the 最佳 place to catch
 
-### 5. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+- ⭐ 239 分｜💬 31 留言｜👤 surprisetalk
 
-- ⭐ 833 分｜💬 401 留言｜👤 0xbadcafebee
+### 5. [新 York governor vetoes threat to the open 網頁](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)
 
-### 6. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+See also https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcome...
 
-- ⭐ 717 分｜💬 138 留言｜👤 tocariimaa
+- ⭐ 176 分｜💬 34 留言｜👤 hn_acker
 
-### 7. [Ask HN: Where did you move to from Claude 代碼](https://news.ycombinator.com/item?id=51002896)
+### 6. [Blood – 程式設計 Language](https://github.com/anomalyco/blood)
+
+- ⭐ 200 分｜💬 84 留言｜👤 closetheloopdev
+
+### 7. [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
+
+- ⭐ 135 分｜💬 19 留言｜👤 colingauvin
+
+### 8. [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)
+
+- ⭐ 124 分｜💬 43 留言｜👤 xnx
+
+### 9. [AI is worse for the climate than previously known](https://skepticalscience.com/ai-worse-for-climate.html)
+
+- ⭐ 150 分｜💬 63 留言｜👤 lurtbancaster
+
+### 10. [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
+
+https:&#x2F;&#x2F;aurorasilicon.org&#x2F;blog&#x2F;aurora-beta&#x2F;
+
+- ⭐ 675 分｜💬 581 留言｜👤 jgoyvaerts
+
+### 11. [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
+
+- ⭐ 31 分｜💬 8 留言｜👤 mooreds
+
+### 12. [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes)
+
+- ⭐ 103 分｜💬 41 留言｜👤 madars
+
+### 13. [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)
+
+- ⭐ 32 分｜💬 1 留言｜👤 velmu
+
+### 14. [My challenge to everyone making TLA+ 模型 checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/)
+
+- ⭐ 52 分｜💬 4 留言｜👤 angry_octet
+
+### 15. [Ask HN: Where did you move to from Claude 代碼](https://news.ycombinator.com/item?id=51002896)
 
 For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the 模型 to write secure 代碼.Where did 
 
-- ⭐ 573 分｜💬 277 留言｜👤 fnoef
+- ⭐ 1218 分｜💬 500 留言｜👤 fnoef
 
-### 8. [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
+### 16. [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)
 
-In light of Anthropic’s recent restrictions on mathematics, research, biology, and 安全, I’ve decided I can no longer contribute to its revenue.
+- ⭐ 456 分｜💬 144 留言｜👤 Topfi
 
-- ⭐ 622 分｜💬 160 留言｜👤 Can_K
+### 17. [Ask HN: 最佳 book you read in 2026?](https://news.ycombinator.com/item?id=51008021)
 
-### 9. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another &quot;最佳 book&quot; thread :)
 
-系統 card: https:&#x2F;&#x2F;assets.Claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...
+- ⭐ 115 分｜💬 183 留言｜👤 Insanity
 
-- ⭐ 1217 分｜💬 1306 留言｜👤 _hmj
+### 18. [BookedOS: Community Driven Android E-Ink Experience](https://bookedos.dev/)
 
-### 10. [A Language 模型 Built by Hand](https://www.vals.ai/research/hand-built-language-model)
+- ⭐ 28 分｜💬 3 留言｜👤 tosh
 
-- ⭐ 20 分｜💬 2 留言｜👤 bearbin
+### 19. [Bike Around NYC](https://bikenyc.netlify.app/)
 
-### 11. [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+- ⭐ 106 分｜💬 33 留言｜👤 madars
 
-- ⭐ 550 分｜💬 83 留言｜👤 acossta
+### 20. [Anthropic Crypto-Notes](https://github.com/anthropics/crypto-notes/tree/main)
 
-### 12. [Simulated Violin](https://www.virtu.is/p/simulated-violin)
+- ⭐ 10 分｜💬 1 留言｜👤 luispa
 
-- ⭐ 66 分｜💬 16 留言｜👤 chaosprint
+### 21. [Melbourne, One Tram Stop at a Time](https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/)
 
-### 13. [Upload your 代理 logs to accelerate open-source 大型語言模型 research](https://commontraces.org/)
+- ⭐ 13 分｜💬 0 留言｜👤 HermanMartinus
 
-See also https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces
+### 22. [Bosch 推出 official heat pump APIs for local and 遠端 access](https://developer.bosch-homecomfortgroup.com/)
 
-- ⭐ 829 分｜💬 254 留言｜👤 MonLiH
+- ⭐ 436 分｜💬 235 留言｜👤 n03dic0de3
 
-### 14. [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
+### 23. [Can an indoor antenna hear shooting stars?](https://eirvane.com/meteores/en/)
 
-- ⭐ 128 分｜💬 33 留言｜👤 thelastgallon
+https:&#x2F;&#x2F;www.rtl-sdr.com&#x2F;detecting-the-geminids-meteor-shower...
 
-### 15. [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
+- ⭐ 46 分｜💬 6 留言｜👤 kristianpaul
 
-Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;
+### 24. [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557)
 
-- ⭐ 587 分｜💬 89 留言｜👤 epsteingpt
+Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.“Claude” has be
 
-### 16. [Show HN: Free EU stock prices API thanks to EU reg. MiFID II](https://sparcero.com/apis/eu-uk-exchanges/)
+- ⭐ 220 分｜💬 111 留言｜👤 bennydog224
 
-This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data.
-Under MiFIR and the older M
+### 25. [You probably want to train your own decision 模型](https://www.gradiated.com/library/train-your-own-decision-model/)
 
-- ⭐ 236 分｜💬 39 留言｜👤 janmo
+- ⭐ 136 分｜💬 32 留言｜👤 joshsny
 
-### 17. [I'm in Love with the Logo](https://hitogata.neocities.org/Logo)
+### 26. [Post-Millennium Problems](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
 
-- ⭐ 54 分｜💬 14 留言｜👤 surprisetalk
+- ⭐ 15 分｜💬 7 留言｜👤 u1hcw9nx
 
-### 18. [Pi Roam](https://pi.dev/roam)
+### 27. [BOOX Picco](https://shop.boox.com/products/picco)
 
-- ⭐ 862 分｜💬 242 留言｜👤 warthog
+- ⭐ 14 分｜💬 13 留言｜👤 tosh
 
-### 19. [Does 軟體 Architecture Still Matter When AI Writes All the 代碼](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code)
+### 28. [Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 
-- ⭐ 20 分｜💬 21 留言｜👤 tomerbd
+- ⭐ 192 分｜💬 105 留言｜👤 ksec
 
-### 20. [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
+### 29. [Chicago's last manual public elevators retire](https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/)
 
-- ⭐ 33 分｜💬 17 留言｜👤 xlii
+- ⭐ 46 分｜💬 21 留言｜👤 toomuchtodo
 
-### 21. [The Sword Polisher Who Chooses Not to Finish](https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish)
+### 30. [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
 
-- ⭐ 6 分｜💬 0 留言｜👤 bookofjoe
-
-### 22. [Astra Refuses to Write 代碼](https://news.ycombinator.com/item?id=51004152)
-
-This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through 
-
-- ⭐ 91 分｜💬 40 留言｜👤 8lamaster8
-
-### 23. [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html)
-
-- ⭐ 11 分｜💬 0 留言｜👤 classichasclass
-
-### 24. [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
-
-- ⭐ 509 分｜💬 166 留言｜👤 xnx
-
-### 25. [A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/)
-
-- ⭐ 37 分｜💬 30 留言｜👤 jonathanmkeegan
-
-### 26. [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
-
-- ⭐ 201 分｜💬 42 留言｜👤 mesmertech
-
-### 27. [Zotero 11](https://www.zotero.org/blog/zotero-11/)
-
-- ⭐ 44 分｜💬 3 留言｜👤 y1zhou
-
-### 28. [Apple Container (2025)](https://github.com/apple/container)
-
-- ⭐ 236 分｜💬 53 留言｜👤 based2
-
-### 29. [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
-
-- ⭐ 146 分｜💬 127 留言｜👤 felipevb
-
-### 30. [Show HN: Pi, Claude 代碼 and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
-
-- ⭐ 101 分｜💬 11 留言｜👤 kristopolous
+- ⭐ 595 分｜💬 256 留言｜👤 borisjabes
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- Vending-Bench 3
-- Opus 5.6 blocks any research in number theory and algebraic geometry
-- Git 2.98
-- 4k malicious 代理 skills on skills.sh deliver a Windows infostealer
-- Radiance Sweeping – Building Real-Time Global Illumination
-- macOS Golden Gate 27.3.1 發布
-- NVIDIA and SpaceXSI Join the Frontier 模型 Forum
-- Secret Arrests Have Been Rare in the U.S. – Until Now
-- GNM – Google's 新 open-source 3D digital human head engine
-- From Modern Alchemy to a 新 Renaissance – MCC (1986) [pdf]
-- Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI
-- LLMs Do Lossy Lookups
-- A cheating scandal at the world stone skimming championship
-- Lost John le Carré novella featuring George Smiley discovered in Oxford
-- The Resurrection of StaLIn
-- Ask HN: Who is still coding and 為什麼?
-- slean: A faster, drop-in Lean 4 toolchain that just works
-- IACR Board Statement on AI and the Future of Open Cryptographic Research
-- With models later than Claude 5.5, structured outputs might never match schema
-- A protein-folding expert would like a word with mathematicians
-- I am not afraid for the future of mathematics
-- 如何 speed up the Rust compiler in December 2026
-- Formal Methods Theater
-- The Profound Unlikability of Tech Leaders
-- Show HN: Smartest Chess Country – Fast no-login chess ranked by country
-- I recorded 28 seconds in 138,583 bytes
-- HMRC gambled on delaying 6-year-old patch – and lost 8.5M customer records
+- Forgejo source repository compromised by disgruntled contributor
+- Finders Keepers
+- Claude says this is the Ultimate Question (whose answer is 42)
+- Claude won't finish an XSS audit on my own website without “Defense Access”
+- OpenWrt 25.12.7 fixes critical vulnerability
+- Show HN: Lone Lisp, a Freestanding Lisp for Linux
+- Show HN: Walk through Apple's first office
+- Ask HN: Are you going to stop using Claude at work?
+- W3C 安全 incident of 19–20 December 2026
+- Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)
+- Oracles Are All You Need
+- Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown
+- Quantifier Elimination
+- “I can't give you that tokenizer”
+- Simulated Violin
+- Expanding proc macros without executing them
+- Show HN: Native macOS Immich App
+- Show HN: Self-hosted 網頁 scraping engine that bypasses any captcha and challenge
+- Write 0 to 9. The Al guesses which country or region you are from
+- A simple shot shows promise to reverse osteoarthritis within weeks
+- Typeface choice affects how quickly, accurately drivers read in-car screens
+- U.S. Chips Powered Iranian Drones That Attacked American Forces
+- Cyberattack forces Japan's Suntory to halt alcohol, food shipments
+- 構建 iPhone and Android Apps with Lovable
+- DeepSeek prices may be causing Anthropic to influence government regulations
+- Building the strongest Scrabble engine through AlphaZero-style self-play
+- A Nut-less Monkey Could Do Your 工作 – Rebuttal to "A.I. will empower us at work"
+- A map of almost 40k places in the US that have been renamed
+- Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control
+- Rattle, Anthropic's 新 language: 70% from 開源, under 6% net-新 代碼?
+- Anthropic makes data retention mandatory on all Claude plans
+- ASML Statement on Match Act
+- Ask HN: Any way we could have an additional, non-AI frontpage?
+- Zotero 11
+- A Little Gift: Inboxctl
+- Kimi K3.2 Flash
+- Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia
+- Building Correct Systems 軟體
+- The Sword Polisher Who Chooses Not to Finish
+- A Language 模型 Built by Hand
+- Should All Older People Be Screened for Cognitive Decline?
+- INTELLECT-5-mini: Automating Pretraining Research
+- Opus 5.6 and Sonnet 5.6
+- I'm in Love with the Logo
+- Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%
+- Forgejo repo on Codeberg potentially compromised
+- The Kurzweil Scorecard: How 81 Predictions Have Held Up
+- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+- Room Enough at Last
+- Germany Votes to Log Every Internet User's Connections for Three Months
+- 26,435 numbers: how small a 神經網絡 TTS can get
+- $200M worth of NVIDIA chips recovered from stolen trailers
+- Show HN: Counting tree rotations without rotating the tree
+- Apple TLS is bugged, yet again
 - Starship Flight 16
-- Linux 7.4 發布
-- OpenAI Voyager
-- Japan favoured by AI models when tested on open-ended cultural questions
-- EY study finds AI value is lost where work hasn’t been redesigned
-- Free the Firmware
-- Bike Around NYC
-- Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known
-- The unreasonable effectiveness of affine transformations
-- An Unneccessary Number of Alphas
-- A shallow dive into formal verification
-- Show HN: Hyvector – a modern SVG editor, 發布 at the worst possible time
-- Brain adapts to robotic 'Third Thumb' almost instantly, study finds
-- GPT‑Ada helps physicists make progress on decades-old problems
-- Quanta: Interactive platform for exploring quantum physics, math and science
-- ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
-- Show HN: I built an HTML tool that decodes HN comment history
-- Detecting the Geminids Meteor Shower with RTL-SDR
-- How the carrier snail carefully dresses itself
-- Old Intel Datasheets Are a Mess
-- Yubikey-代理, Now with Post-Quantum SSH Keys
-- The Secret Pipe Saving Europe's Most Fairytale Lake
-- How it works: time-based garbage collection triggering
-- Working on Servo and improving the 網頁 platform for everyone
-- Darktable 5.8
-- Good Rag: Typography details and meticulous typesetting
-- Meta Spies on Muse Conversations
-- Scientists found the missing nutrients bees need
-- Portugal's largest bank shuts website and app after cyberattack
-- There's currently no reason to use Fable 5.2 or Opus 5.5
-- Computing matmul with exponent 9/4
-- The Legal Risks Posed by AI Agents Accessing Bank Accounts
-- Is the AMOC weakening faster than expected?
-- The Anti-Singularity
-- Ask HN: What are your predictions for 2027?
-- Reference and emulation material about Bull GAMMA 60 second generation computer
-- "大型語言模型-unassisted development for PostgreSQL is no longer viable"
-- Libgit2 v2.0.0 發布
-- Not a great way for paying back what you learned from others
-- Scientists make recyclable plastic from carbon dioxide in double advance
-- Mistral 5 Architecture Notes
-- Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open
-- Rome: Rise and Fall – A 新 C64 strategy game
+- Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
+- Apple Container (2025)
+- Upload your 代理 logs to accelerate open-source 大型語言模型 research
+- S&P downgrades NVIDIA rating to 'AA-'
+- Ask HN: Who is still coding and 為什麼?
+- Show HN: Pi, Claude 代碼 and OpenCode plugin that switches when you hit refusals
+- Git 2.98
+- Doctors turn to viruses in last-ditch effort to save a man's leg from amputation
+- The Demographic Crisis Comes for Colleges
+- Latte: Make Java simple and easy to use
+- Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue 經理
+- Opus 5.6 blocks any research in number theory and algebraic geometry
+- Microsoft CEO blasts AI labs for creating a cybersecurity crisis
+- NVIDIA and SpaceXSI Join the Frontier 模型 Forum
+- Anthropic and Opus 5.6 safeguards block researching your own family tree
 
 
 ---
