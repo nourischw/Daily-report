@@ -4,218 +4,206 @@
 
 ---
 
-### 1. [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
+### 1. [Shellvetica](https://eieio.games/shellvetica/)
 
-Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#
+- ⭐ 767 分｜💬 115 留言｜👤 samwho
 
-- ⭐ 583 分｜💬 210 留言｜👤 cik
+### 2. [We are entering the 軟體 singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 
-### 2. [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- ⭐ 113 分｜💬 133 留言｜👤 carnevalem
 
-- ⭐ 236 分｜💬 62 留言｜👤 ma2kx
+### 3. [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
 
-### 3. [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
+- ⭐ 274 分｜💬 133 留言｜👤 hubraumhugo
 
-I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, 行動 apps, and most of the 網頁 will be subsumed by the direct us
+### 4. [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
 
-- ⭐ 180 分｜💬 104 留言｜👤 fouc
+- ⭐ 91 分｜💬 20 留言｜👤 hasheddan
 
-### 4. [The PhD 系統 in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
+### 5. [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
 
-- ⭐ 66 分｜💬 32 留言｜👤 mathgenius
+- ⭐ 63 分｜💬 4 留言｜👤 todsacerdoti
 
-### 5. [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+### 6. [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)
 
-- ⭐ 243 分｜💬 21 留言｜👤 BOOSTERHIDROGEN
+Today I have been doing a fun, Christmas-themed mini CTF:  https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;Separately, I have Daybreak Blue access, and thought I&#x27;d 測試 to see if the Anthropi
 
-### 6. [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
+- ⭐ 195 分｜💬 82 留言｜👤 stackghost
 
-- ⭐ 141 分｜💬 58 留言｜👤 doppp
+### 7. [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 
-### 7. [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
+- ⭐ 254 分｜💬 99 留言｜👤 solaarphunk
 
-- ⭐ 103 分｜💬 14 留言｜👤 marklit
+### 8. [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
 
-### 8. [Ask HN: 什麼是 your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)
+- ⭐ 25 分｜💬 14 留言｜👤 PaulHoule
 
-It got a lot of hype when it was announced, but I haven&#x27;t seen many mentions or opinions about it since then. I&#x27;m wondering if anyone has been using it for a long time and could share their 
+### 9. [Firecracker vs. GVisor for AI 代理 Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 
-- ⭐ 33 分｜💬 22 留言｜👤 SweetSoftPillow
+- ⭐ 71 分｜💬 38 留言｜👤 rtam07
 
-### 9. [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
+### 10. [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704)
 
-- ⭐ 96 分｜💬 43 留言｜👤 mohaera
+I&#x27;m looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can&#x27;t believe the author fit into it w
 
-### 10. [Verified ZDR](https://openrouter.ai/blog/announcements/verified-zdr/)
+- ⭐ 71 分｜💬 53 留言｜👤 yoda7marinated
 
-- ⭐ 498 分｜💬 217 留言｜👤 Seattle3503
+### 11. [Integer Factorization Reduces to Finding Nash Equilibrium](https://hexagonmath.org/2612.06298v1)
 
-### 11. [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
+- ⭐ 28 分｜💬 4 留言｜👤 csheehan10
 
-On December 8, the page said:&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https:&#x2F;&#x2F
+### 12. [Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering)
 
-- ⭐ 617 分｜💬 66 留言｜👤 brushfoot
+- ⭐ 18 分｜💬 8 留言｜👤 gmays
 
-### 12. [Mistral launching 新 Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)
+### 13. [Ironies of Automation [pdf]](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
 
-- ⭐ 368 分｜💬 102 留言｜👤 perks_12
+- ⭐ 11 分｜💬 1 留言｜👤 mavelikara
 
-### 13. [Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)](https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/)
+### 14. [Show HN: Inferrax – Rust and Metal 4.1 大型語言模型 engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 
-- ⭐ 26 分｜💬 2 留言｜👤 crispweed
+- ⭐ 285 分｜💬 81 留言｜👤 erfanzar
 
-### 14. [Show HN: Cubicles](https://karimmaassen.com/cubicles/)
+### 15. [What happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 
-A little 網頁 game that I designed 15 years ago (...) but finally got to 構建 it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.
+- ⭐ 92 分｜💬 27 留言｜👤 todsacerdoti
 
-- ⭐ 6 分｜💬 0 留言｜👤 karimmaassen
+### 16. [The Technobenedictine Way](https://longnow.org/ideas/digital-monasticism-benedict-john-last/)
 
-### 15. [How the Clipboard Works (2022)](https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/)
+- ⭐ 43 分｜💬 16 留言｜👤 magoghm
 
-- ⭐ 20 分｜💬 2 留言｜👤 hk__2
+### 17. [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
 
-### 16. [Targeted 模型 compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
+- ⭐ 13 分｜💬 2 留言｜👤 pavel_lishin
 
-- ⭐ 71 分｜💬 17 留言｜👤 ifiamyourllm
+### 18. [推論 engineering for decision models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
 
-### 17. [Show HN: A benchmark for Libc string/memory functions](https://github.com/ClickHouse/libcBench)
+- ⭐ 87 分｜💬 9 留言｜👤 philipkiely
 
-When switching between different libc implementations, like glibc, musl, llvm-libc, and cosmopolitan-libc, the main problem is the performance of functions like memcpy, memchr, and similar.It is extre
+### 19. [Anthropic's "shadow company" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/)
 
-- ⭐ 26 分｜💬 0 留言｜👤 zX41ZdbW
+- ⭐ 48 分｜💬 26 留言｜👤 yigalirani
 
-### 18. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+### 20. [Show HN: Dardo, a super fast 開源 Rust reimplementation of Skydive](https://github.com/manurueda/dardo)
 
-https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xthttps:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-star...Starship Flight 16 - https:&#
+Dardo is an open-source Mac 代理 that you control by talking. Speech recognition runs on a local 模型; the thinking is done by your Claude or ChatGPT plan, an API key, or your own 模型.It is an ind
 
-- ⭐ 1558 分｜💬 826 留言｜👤 iamronaldo
+- ⭐ 51 分｜💬 14 留言｜👤 manurueda
 
-### 19. [Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth](https://random.earth/)
+### 21. [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 
-I originally built this in 2020 and have recently given it a complete overhaul.You can spin the globe and land somewhere random, or narrow things down to a particular country or category - ranging fro
+- ⭐ 453 分｜💬 148 留言｜👤 ma2kx
 
-- ⭐ 44 分｜💬 11 留言｜👤 kirchhoff
+### 22. [The UK 網頁 Archive: continuing our work behind the scenes](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes)
 
-### 20. [Show HN: Rarewords – How rare is your voacbulary?](https://pzlgames.com/games/rarewords/)
+- ⭐ 112 分｜💬 16 留言｜👤 latein
 
-- ⭐ 45 分｜💬 39 留言｜👤 pompomsheep
+### 23. [為什麼 Tonga Is Betting on Underwater Volcano Power](https://spectrum.ieee.org/tonga-offshore-geothermal)
 
-### 21. [WebAssembly components define a canonical ABI for cross-language values](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md)
+- ⭐ 97 分｜💬 12 留言｜👤 Brotikset
 
-- ⭐ 59 分｜💬 10 留言｜👤 vexel2951
+### 24. [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)
 
-### 22. [Building a Flying Whale](https://uzupan.com/projects/flying-whale/)
+- ⭐ 272 分｜💬 280 留言｜👤 robotswantdata
 
-- ⭐ 7 分｜💬 0 留言｜👤 sshah03
+### 25. [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
 
-### 23. [We found two 安全 vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
+- ⭐ 313 分｜💬 162 留言｜👤 doppp
 
-- ⭐ 21 分｜💬 19 留言｜👤 makaimc
+### 26. [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device)
 
-### 24. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
+- ⭐ 108 分｜💬 73 留言｜👤 sohkamyung
 
-Friendly reminder: You can influence what appears on the HN frontpage.Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the 最佳 place to catch
+### 27. [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
 
-- ⭐ 925 分｜💬 104 留言｜👤 surprisetalk
+- ⭐ 503 分｜💬 156 留言｜👤 matheusmoreira
 
-### 25. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+### 28. [C Appreciation: Curl](https://aartaka.me/curl.html)
 
-- ⭐ 1523 分｜💬 311 留言｜👤 notfried
+- ⭐ 144 分｜💬 40 留言｜👤 todsacerdoti
 
-### 26. [The Blood 程式設計 language](https://github.com/anomalyco/blood)
+### 29. [Is technological stagnation behind construction's poor productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind)
 
-- ⭐ 529 分｜💬 268 留言｜👤 closetheloopdev
+- ⭐ 69 分｜💬 111 留言｜👤 crescit_eundo
 
-### 27. [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
+### 30. [UK Judiciary Shares AI Prompts for Litigants in Person](https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/)
 
-- ⭐ 144 分｜💬 10 留言｜👤 unpredict
-
-### 28. [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
-
-- ⭐ 229 分｜💬 126 留言｜👤 gmays
-
-### 29. [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
-
-- ⭐ 789 分｜💬 176 留言｜👤 iamronaldo
-
-### 30. [Tiny Hat Linux – the 新 distro for old computers](https://github.com/xyproto/tinyhat)
-
-- ⭐ 104 分｜💬 46 留言｜👤 Gronnfalk
+- ⭐ 6 分｜💬 0 留言｜👤 robotswantdata
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- Curling Particles – Procedural GPU Patterns
-- Nobody should pay for cybersecurity models from frontier labs
-- Ask HN: Have books become 新 Internet?
-- I love you, William Morris
-- Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell
-- VioletOS: Smartphone operating 系統 built on the seL4 microkernel
-- Independent Assessment of Anthropic’s 代理 Control and Monitoring Systems
-- We're probably looking at the end of running “stable versions”
-- Happy Birthday, London Underground
-- BOOX Picco
-- Anthropic's Crypto-Notes
-- Claude won't finish an XSS audit on my own website without “Defense Access”
-- Google got Gemini back to the frontier
-- 新 York governor vetoes threat to the open 網頁
-- Are We Starting to Talk Like Chatbots?
+- A vet who bought a field near Mantua and turned it into a haven for waterbirds
+- Gorilla Arm Syndrome (2022)
 - Finding Shakespeare in a Haystack
-- Bike Around NYC
-- Ruby 4.1 is the most memory efficient version of Ruby
-- Next.js now supports Go route handlers
-- We have Antithesis at home: testing a Raft implementation in Haskell
+- Rust Tokio Mutex vs. Std Mutex
+- Microsoft's 1.4B Buildings
+- How 新 York City Was Mapped by Air in 1924
+- Learn You Galois Fields for Great Good
+- Ask HN: 什麼是 your experience with DeepSeek harness?
+- Calgary Compression Challenge
+- Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js
+- Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
+- Starship Caught
+- OSS Scanner: Early results and updates
+- Tell HN: You can't use Claude to improve your SaaS 安全
+- Independent Assessment of Anthropic’s 代理 Control and Monitoring Systems
+- Starshield and Starlink in Ukraine
+- Show HN: Counting tree rotations without rotating the tree
+- Tell HN: Upvote interesting stories on /newest
+- The Langlands Lab
+- Anthropic removed criticism of the company from Claude's pretraining data [pdf]
+- Mistral Discovery: Frontier AI in the hands of scientists
+- Using GitHub from IPv6-only hosts
+- Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)
+- Targeted 模型 compression leads to compute multipliers
+- Making sense of Anthropic's crypto dump
+- Ask HN: How are you staying sane with Agentic coding?
+- A woman who mapped the moon
+- WebAssembly components define a canonical ABI for cross-language values
+- The great AI freakout is coming
+- How the Clipboard Works (2022)
+- Clint Eastwood has died
+- Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth
+- UTM 5 brings snapshots and disposable VMs to Apple Virtualization
+- Claude won't finish an XSS audit on my own website without “Defense Access”
+- Bill Gurley: life-science company paying Anthropic, this should be a "red alert"
+- GLM-5.4 Weights 發布
+- Tiny Hat Linux – the 新 distro for old computers
+- Show HN: Cubicles
+- How Slop Sans Works
+- The bitter lesson is still upon us
 - “I can't give you that tokenizer”
+- Building a Flying Whale
+- I love you, William Morris
+- BOOX Picco
+- VioletOS: Smartphone operating 系統 built on the seL4 microkernel
 - Ask HN: Where did you move to from Claude 代碼
-- Forgejo source repository compromised by disgruntled contributor
-- You probably want to train your own decision 模型
+- What Claude 3D Builds produces
+- Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?
+- Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
+- Anthropic's Crypto-Notes
+- Ruby 4.1 is the most memory efficient version of Ruby
+- Verified ZDR
+- Show HN: A benchmark for Libc string/memory functions
+- Nobody should pay for cybersecurity models from frontier labs
+- Google got Gemini back to the frontier
+- Tell HN: Claude is stopping my everything
+- Tell HN: Anthropic doesn't need you forever
+- Bike Around NYC
+- Mistral launching 新 Max-Tier: $1.8k in Vibe usage
+- 新 York governor vetoes threat to the open 網頁
 - Ask HN: 最佳 book you read in 2026?
+- California proposes $2.5M penalty on Waymo over transporting minors
+- Show HN: Recovering your data from an undocumented file format using only vizbin
+- You probably want to train your own decision 模型
 - Linux on Apple Silicon M1-M6
-- My challenge to everyone making TLA+ 模型 checkers
-- JP Morgan AI Tracker report [pdf]
-- WLBR is born: help us fund GIMP
-- A reconstruction of the 1980s "Rekursiv" object-oriented computer, in FPGA
-- OpenWrt 25.12.7 fixes critical vulnerability
-- Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling
-- Melbourne, One Tram Stop at a Time
-- Anthropic is speedrunning the "trust" problem
-- An 更新 on OpenAI's approach to safety cases
-- What made Bell Labs special? (2012) [pdf]
-- Ask HN: What's an active local forum that you still check from time to time?
-- Show HN: UMI-101 – Teach a low-cost robot arm 新 tasks using only a camera
+- Realism Invictus 4.0
+- Core inflation accelerated to a three-year high, Fed's preferred measure shows
+- Is the booming of 2nd hand GPU market a sign that AI demand is stalling?
+- Data brokers broke California's privacy law
 - DeepSeek prices may be causing Anthropic to influence government regulations
-- I do not consent to be governed by AI corporations
-- Simulated Violin
-- 網頁 images leak private information
-- A simple shot shows promise to reverse osteoarthritis within weeks
-- Can decoding dog DNA explain how genes influence personality?
-- Show HN: Kitbash-UI, UI component library for your 軟體 dev factories
-- Is the term "Dark Ages" that inaccurate?
-- Insectothopter, a tiny robot from the 70s by the CIA
-- Endometriosis: A cancer-like phenomenon
-- The NES was almost a home gambling 系統
-- Recurrent 神經網絡 Networks Are Making a Comeback
-- Bosch 推出 official heat pump APIs for local and 遠端 access
-- Can an indoor antenna hear shooting stars?
-- Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)
-- A map of almost 40k places in the US that have been renamed
-- Curved-space VR rendering using flat-space game engines
-- NASA's Voyager 1 Returns Science Data to Earth Again
-- 新 samples for Microsoft Palladium 23 years too late
-- Claude Opus 5.6 requires data retention by default
-- Making AI represent knowledge more accurately using less space
-- In Praise of Inefficiency
-- Quantifier Elimination
-- Kimi K3.2 Flash
-- Chicago's last manual public elevators retire
-- 為什麼 Tonga Is Betting on Underwater Volcano Power
-- Pure-integer NNs (no float32, no autodiff): Rule 110 LM to 193B fluid solver
-- Opus 5.6 and Sonnet 5.6
-- ASML Statement on Match Act
-- Post-Millennium Problems
-- Show HN: Rattle Litewait
-- W3C 安全 incident of 19–20 December 2026
 
 
 ---
