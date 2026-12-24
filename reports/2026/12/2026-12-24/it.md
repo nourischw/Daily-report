@@ -4,202 +4,220 @@
 
 ---
 
-### 1. [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
+### 1. [OpenAI Codex now refuses to compose original music via MIDI, notation, and 代碼](https://github.com/openai/codex/issues/70477)
 
-- ⭐ 214 分｜💬 56 留言｜👤 Vinnl
+- ⭐ 311 分｜💬 106 留言｜👤 zacalot
 
-### 2. [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)
+### 2. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
 
-- ⭐ 151 分｜💬 19 留言｜👤 dkams
+- ⭐ 687 分｜💬 265 留言｜👤 jorispeeters
 
-### 3. [Jensen Huang says NVIDIA will now be a frontier AI 模型 company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+### 3. [入門 with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 
-- ⭐ 204 分｜💬 142 留言｜👤 theanonymousone
+Author here. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354I apologise for the appearance of self-promotion. I chose a Gi
 
-### 4. [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+- ⭐ 389 分｜💬 47 留言｜👤 abalashov
 
-- ⭐ 453 分｜💬 208 留言｜👤 thrtythreeforty
+### 4. [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 
-### 5. [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
+- ⭐ 358 分｜💬 167 留言｜👤 trollied
 
-- ⭐ 43 分｜💬 27 留言｜👤 mektrik
+### 5. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 
-### 6. [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
+- ⭐ 101 分｜💬 8 留言｜👤 amlweems
 
-- ⭐ 110 分｜💬 33 留言｜👤 mnkypete
+### 6. [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 
-### 7. [新 technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
+- ⭐ 48 分｜💬 10 留言｜👤 arjunbajaj
 
-- ⭐ 54 分｜💬 33 留言｜👤 giuliomagnifico
+### 7. [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
 
-### 8. [Shellvetica](https://eieio.games/shellvetica/)
+- ⭐ 148 分｜💬 59 留言｜👤 Jimmc414
 
-- ⭐ 1184 分｜💬 156 留言｜👤 samwho
+### 8. [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
 
-### 9. [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)
+https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...
 
-- ⭐ 106 分｜💬 61 留言｜👤 jacquesm
+- ⭐ 578 分｜💬 963 留言｜👤 jacquesm
 
-### 10. [We are entering the 軟體 singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
+### 9. [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/)
 
-- ⭐ 769 分｜💬 1111 留言｜👤 carnevalem
+- ⭐ 122 分｜💬 66 留言｜👤 adammiribyan
 
-### 11. [The PalmPilot was a 軟體 wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
+### 10. [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness)
 
-- ⭐ 192 分｜💬 135 留言｜👤 rbanffy
+- ⭐ 112 分｜💬 172 留言｜👤 paulpauper
 
-### 12. [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
+### 11. [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923)
 
-- ⭐ 401 分｜💬 141 留言｜👤 gmays
+If you&#x27;re in some parts of the world like me, Christmas is here! If there was ever a time to &quot;touch grass&quot; (or perhaps even a real Christmas tree), now is it.What a crazy year it has be
 
-### 13. [新 Inkling Interaction 模型](https://thinkingmachines.ai/news/inkling-interaction/)
+- ⭐ 48 分｜💬 3 留言｜👤 Thorentis
 
-- ⭐ 115 分｜💬 20 留言｜👤 maxall4
+### 12. [For decades, he unclogged Mexico City's sewers. No one wants to replace him](https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html)
 
-### 14. [Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)
+https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH
 
-- ⭐ 76 分｜💬 18 留言｜👤 goshtasb
+- ⭐ 93 分｜💬 49 留言｜👤 toomuchtodo
 
-### 15. [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+### 13. [Cutting files is a broken abstraction](https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/)
 
-- ⭐ 66 分｜💬 15 留言｜👤 400thecat
+- ⭐ 30 分｜💬 4 留言｜👤 ankitg12
 
-### 16. [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
+### 14. [The IBM mainframe: How it runs and 為什麼 it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/)
 
-- ⭐ 455 分｜💬 212 留言｜👤 hubraumhugo
+- ⭐ 82 分｜💬 22 留言｜👤 abixb
 
-### 17. [Opus 5.6 passes Opus 5.5 as most condescending 模型](https://micjm.com/blog/opus-5.6-most-condescending/)
+### 15. [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/)
 
-- ⭐ 533 分｜💬 257 留言｜👤 seizethecheese
+- ⭐ 61 分｜💬 12 留言｜👤 Brajeshwar
 
-### 18. [OneText (YC W23) Is 招聘 an Engineering Leader (遠端 or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+### 16. [Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit](https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit)
 
-- ⭐ 1 分｜💬 0 留言｜👤 bluepnume
+- ⭐ 14 分｜💬 0 留言｜👤 usdogu
 
-### 19. [A Former Student Tricked Me for a NYT Story About AI. He Missed the Point](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/)
+### 17. [Shellvetica](https://eieio.games/shellvetica/)
 
-- ⭐ 61 分｜💬 37 留言｜👤 ColinWright
+- ⭐ 1319 分｜💬 163 留言｜👤 samwho
 
-### 20. [Sale of Meta glasses banned in the Netherlands](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden)
+### 18. [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
 
-- ⭐ 14 分｜💬 6 留言｜👤 jeroenhd
+- ⭐ 39 分｜💬 20 留言｜👤 ksec
 
-### 21. [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/)
+### 19. [Jensen Huang says NVIDIA will now be a frontier AI 模型 company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 
-- ⭐ 80 分｜💬 7 留言｜👤 paulirish
+- ⭐ 1010 分｜💬 621 留言｜👤 theanonymousone
 
-### 22. [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+### 20. [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
 
-- ⭐ 381 分｜💬 144 留言｜👤 solaarphunk
+- ⭐ 78 分｜💬 55 留言｜👤 faresahmed
 
-### 23. [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
+### 21. [A surgery could help prosthetics feel like a natural extension of the body](https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/)
 
-- ⭐ 232 分｜💬 125 留言｜👤 pavel_lishin
+https:&#x2F;&#x2F;archive.ph&#x2F;O9Qpwhttps:&#x2F;&#x2F;網頁.archive.org&#x2F;網頁&#x2F;20261223205211&#x2F;https:&#x2F;&#x2F;www.statn...
 
-### 24. [Warn HN: Vultr 伺服器 down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
+- ⭐ 37 分｜💬 1 留言｜👤 Jimmc414
 
-Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We&#x27;ve opened numerous support tickets and received zero response or explanation
+### 22. [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
 
-- ⭐ 186 分｜💬 85 留言｜👤 nojs
+Virtual UM66T -- melody ROM dump (reconstruction)
+  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;
+  Word = 6 bits: 4-bit pitch 代碼 + 2-bit duratio
 
-### 25. [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
+- ⭐ 670 分｜💬 203 留言｜👤 Bluestein
 
-- ⭐ 265 分｜💬 27 留言｜👤 todsacerdoti
+### 23. [新 technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
 
-### 26. [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- ⭐ 202 分｜💬 91 留言｜👤 giuliomagnifico
 
-- ⭐ 405 分｜💬 399 留言｜👤 frabjoused
+### 24. [How Paul Dirac Discovered His Famous Equation](https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous)
 
-### 27. [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
+- ⭐ 43 分｜💬 4 留言｜👤 thunderbong
 
-- ⭐ 199 分｜💬 49 留言｜👤 hasheddan
+### 25. [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
 
-### 28. [Beyond the camera bump – An interview with MetaOptics](https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics)
+- ⭐ 187 分｜💬 78 留言｜👤 mektrik
 
-- ⭐ 14 分｜💬 0 留言｜👤 ksec
+### 26. [Show HN: Wikimile: Pokémon Go for Wikipedia](https://wikimile.com/)
 
-### 29. [Exercise does not cause atrial fibrillation in men, 新 research suggests](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
+Hey HN! I&#x27;ve been working for the past 2 months on Wikimile. It takes  Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk 
 
-- ⭐ 143 分｜💬 51 留言｜👤 PaulHoule
+- ⭐ 37 分｜💬 16 留言｜👤 eric_khun
 
-### 30. [Phantom of Heilbronn](https://en.wikipedia.org/wiki/Phantom_of_Heilbronn)
+### 27. [Ask HN: Anyone here run A/B tests in physical stores?](https://news.ycombinator.com/item?id=51018893)
 
-- ⭐ 33 分｜💬 7 留言｜👤 gradus_ad
+I worked a lot on A&#x2F;B tests for websites at my last 工作, where you mostly just split the visitors into two groups and compare them.I&#x27;m trying to understand how people do this in physical sto
+
+- ⭐ 30 分｜💬 31 留言｜👤 veer5
+
+### 28. [Einstein and Gödel, Reversed](https://mikecaulfield.substack.com/p/einstein-and-godel-reversed)
+
+- ⭐ 36 分｜💬 5 留言｜👤 cjlm
+
+### 29. [How A Solar Storm Early Warning 系統 Will Alert Earth](https://spectrum.ieee.org/guarding-from-solar-storms)
+
+- ⭐ 17 分｜💬 5 留言｜👤 Jimmc414
+
+### 30. [Anatomy of a Shakespeare Discovery](https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/)
+
+https:&#x2F;&#x2F;resobscura.substack.com&#x2F;p&#x2F;finding-shakespeare-in-a-h...
+
+- ⭐ 35 分｜💬 9 留言｜👤 benbreen
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- Firecracker vs. GVisor for AI 代理 Sandboxes
-- Projecting on Blankness about Death
-- The rules of the internet are made by people who show up. You should show up
-- The Tragedy of WebRTC
-- Coloring Call Stacks
-- Integer Factorization Reduces to Finding Nash Equilibrium
-- Moonshot Kimi 3.2 Flash
-- Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes
-- What happened to SkyMall's IP addresses?
-- OpenAI has banned composing music in Codex
-- Did OpenAI just ban Codex from composing music through 代碼?
-- Baldur's Gate II
-- McKinsey curbs 'mindless' AI spending by consultants as costs soar
-- Valve's Handbook for 新 Employees (2012) [pdf]
-- Finding Shakespeare in a Haystack
-- Perplexity for Engineering
-- Ono-Sendai 模型 7
-- Deterministic GPU 訓練 and 推論 with integers instead of floats
-- Ask HN: Books where one page holds what took you years to learn?
-- C Appreciation: Curl
-- Show HN: Inferrax – Rust and Metal 4.1 大型語言模型 engine running 95B MoE in 23 GiB
-- Unflattening a singleton array to one with (2^63-1)^2 elements
+- The Langlands Lab
+- White-tailed deer glow under UV light, generating photoluminescence
+- Neon vs. Opus: we measured what benchmarks can't tell you
+- 新 Inkling Interaction 模型
+- Neutrino-2: Frontier 26B Reasoning in 4.8 GB
+- OneText (YC W23) Is 招聘 an Engineering Leader (遠端 or SF Bay Area)
+- Community Sans: an average of crowdsourced handwriting
 - The Technobenedictine Way
-- The UK 網頁 Archive: continuing our work behind the scenes
-- Is technological stagnation behind construction's poor productivity?
+- He Waited Nine Years in Prison for His Lawyer to File a Single Brief
+- US ambassador to Belgium threatens country
+- Oracle's 雲端 division faces 100-hour weeks,pay complaints and departures
+- Show HN: BUSE – Block Devices in Userspace
+- Gorilla Arm Syndrome (2022)
+- MGBA 0.11.0
+- P-Zombie
+- Opus 5.6 passes Opus 5.5 as most condescending 模型
+- Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation
+- Show HN: Rarewords – How rare is your voacbulary?
+- Ugly (but fast) dot product
+- He's the Voice of 'Dungeon Crawler Carl.' All 200 of Them
+- Rust 1.101
+- Samsung moves SmartThings API access behind paywall
+- Show HN: Elaris – A UX focused browser powered by Ladybird
+- Silicon Valley Is Debating Whether AI Should Rule Us
+- We are entering the 軟體 singularity
+- ChromaType: Syntax Highlighting Baked into the Font
+- The App Store and the end of 軟體 scarcity
+- Paged Out Issue #10 [pdf]
+- DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
+- Microsoft to bring native NVMe driver to Windows 11, improving SSD performance
+- Meta Has Created a Circular Dead Internet of AI Advertising Hell
+- Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)
+- A 新 A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear 測試
+- Exercise does not cause atrial fibrillation in men, 新 research suggests
+- A Clinical Trial Nightmare
+- Firecracker vs. GVisor for AI 代理 Sandboxes
+- Warn HN: Vultr 伺服器 down for 3 days, support unreachable
+- The PalmPilot was a 軟體 wonderland–no app store required
+- Using GitHub from IPv6-only hosts
+- Loyal Puli 1.5
+- Ask HN: Books where one page holds what took you years to learn?
+- The Tragedy of WebRTC
+- A sonnet for another machine
+- Elixir workflows that survive 應用 crashes
+- Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the 最佳 AI subscription?
+- Jensen Huang Was Pounding "Large Glasses" of Whiskey Onstage Just Before Scandal
+- Finding Shakespeare in a Haystack
+- Integer Factorization Reduces to Finding Nash Equilibrium
+- What happened to SkyMall's IP addresses?
+- Show HN: Tracking HN sentiment on AI labs and their models
+- A Former Student Tricked Me for a NYT Story About AI. He Missed the Point
+- nfps: A first-person shooter engine for the NES, in 6502 assembly for the MMC5
+- Show HN: A 1.15 MB prompt injection 模型 in TypeScript that runs in 0.15ms
 - Mistral Discovery: Frontier AI in the hands of scientists
 - Tell HN: Upvote interesting stories on /newest
-- DOSember 2026: Super VGA and the Edge of Yesterday
-- 為什麼 Tonga Is Betting on Underwater Volcano Power
+- C Appreciation: Curl
+- Beyond the camera bump – An interview with MetaOptics
+- Coloring Call Stacks
+- Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes
+- Show HN: Inferrax – Rust and Metal 4.1 大型語言模型 engine running 95B MoE in 23 GiB
+- Deterministic GPU 訓練 and 推論 with integers instead of floats
 - Starship Caught
-- I Stand with ASML
-- Learn You Galois Fields for Great Good
-- Microsoft's 1.4B Buildings
-- Air Force shoots down probable drone suspected of violating Finnish airspace
-- Undocumented Hacker News Features
-- Anthropic removed criticism of the company from Claude's pretraining data [pdf]
-- 推論 engineering for decision models
-- Ironies of Automation [pdf] (1983)
-- A vet who bought a field near Mantua and turned it into a haven for waterbirds
-- Companies Race to Make Their Cochlear Implants Invisible
+- Phantom of Heilbronn
+- The AI-pilled are freaking out about RSI, but you shouldn't
 - Claude won't finish an XSS audit on my own website without “Defense Access”
-- Rust Tokio Mutex vs. Std Mutex
-- Show HN: Dardo, a super fast 開源 Rust reimplementation of Skydive
-- Independent Assessment of Anthropic’s 代理 Control and Monitoring Systems
+- Ono-Sendai 模型 7
+- The UK 網頁 Archive: continuing our work behind the scenes
 - “I can't give you that tokenizer”
-- Ask HN: 什麼是 your experience with DeepSeek harness?
-- Anthropic filed patent applications for 8 of Claude's 270 biological conjectures
 - Court blocks website tracking anti-Christian and Islamist crime
-- OLED ink jet printing: introduction and market status (2025)
-- A woman who mapped the moon
-- Ask HN: Where did you move to from Claude 代碼
-- My Emacs-based 代理 harness, Guildhall
-- The Langlands Lab
-- Targeted 模型 compression leads to compute multipliers
-- Clint Eastwood has died
-- Ruby 4.1 is the most memory efficient version of Ruby
-- Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js
-- Tiny Hat Linux – the 新 distro for old computers
-- Using GitHub from IPv6-only hosts
-- Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)
-- Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
-- How 新 York City Was Mapped by Air in 1924
-- BOOX Picco
-- WebAssembly components define a canonical ABI for cross-language values
-- DeepSeek prices may be causing Anthropic to influence government regulations
-- UTM 5 brings snapshots and disposable VMs to Apple Virtualization
-- Anthropic's Crypto-Notes
-- Verified ZDR
-- Google got Gemini back to the frontier
-- I love you, William Morris
+- Beating optimized CUDA with ordinary Rust
 
 
 ---
