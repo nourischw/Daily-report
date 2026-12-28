@@ -4,206 +4,206 @@
 
 ---
 
-### 1. [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
+### 1. [OpenSSH 10.7 發布](https://www.openssh.org/releasenotes.html)
 
-- ⭐ 230 分｜💬 105 留言｜👤 cwaffles
+- ⭐ 161 分｜💬 18 留言｜👤 hellcow
 
-### 2. [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+### 2. [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
 
-- ⭐ 1191 分｜💬 541 留言｜👤 joshstrange
+- ⭐ 162 分｜💬 86 留言｜👤 djbonka
 
-### 3. [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
+### 3. [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
 
-- ⭐ 89 分｜💬 27 留言｜👤 geerlingguy
+I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in 軟體 for 15 years, and so
 
-### 4. [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+- ⭐ 1538 分｜💬 612 留言｜👤 eayurt
 
-- ⭐ 501 分｜💬 92 留言｜👤 matthewmatthew
+### 4. [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 
-### 5. [Anthropic 工程師 confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+- ⭐ 60 分｜💬 7 留言｜👤 ersinesen
 
-- ⭐ 276 分｜💬 84 留言｜👤 stefan_
+### 5. [Anthropic is stealing researchers' work worldwide–and banning their accounts](https://twitter.com/centendwiz/status/2137249654743941211)
 
-### 6. [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
+- ⭐ 276 分｜💬 71 留言｜👤 helsinkiandrew
 
-- ⭐ 53 分｜💬 26 留言｜👤 andsoitis
+### 6. [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
 
-### 7. [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md)
+- ⭐ 607 分｜💬 141 留言｜👤 pavel_lishin
 
-- ⭐ 8 分｜💬 1 留言｜👤 mikekaeding
+### 7. [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)
 
-### 8. [Running 神經網絡 nets in Super Mario Bros. via arbitrary 代碼 execution](https://echo.ls/smb1-ace/)
+- ⭐ 60 分｜💬 17 留言｜👤 tiangolo
 
-- ⭐ 45 分｜💬 13 留言｜👤 maplet
+### 8. [A 新 A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear 測試](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 
-### 9. [為什麼 people don't use RSS readers](https://dynomight.net/feed-readers/)
+- ⭐ 17 分｜💬 7 留言｜👤 droidjj
 
-- ⭐ 37 分｜💬 21 留言｜👤 Curiositry
+### 9. [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
 
-### 10. [新 Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
+- ⭐ 646 分｜💬 325 留言｜👤 cwaffles
 
-- ⭐ 570 分｜💬 175 留言｜👤 quantumauditlab
+### 10. [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 
-### 11. [Writing Leads to Thinking (and Not the Other Way Around)](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+- ⭐ 121 分｜💬 47 留言｜👤 gwgundersen
 
-- ⭐ 8 分｜💬 0 留言｜👤 pavel_lishin
+### 11. [Ask HN: What's your optimistic take on 軟體 Engineering going forward?](https://news.ycombinator.com/item?id=51088098)
 
-### 12. [Ove-the-Air Computation Uses Interference to Crunch Data](https://spectrum.ieee.org/wireless-network-over-air-computation)
+There&#x27;s no shortage of doomerismm about 軟體 engineering as a profession and given recent advances in AI, it&#x27;s easy to imagine the most negative scenario of the 工作 being automated away.
 
-- ⭐ 14 分｜💬 0 留言｜👤 yubblegum
+- ⭐ 14 分｜💬 29 留言｜👤 entropicboot
 
-### 13. [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
+### 12. [NetHack 5.0.1](https://www.nethack.org/common/index.html)
 
-- ⭐ 142 分｜💬 38 留言｜👤 u1hcw9nx
+- ⭐ 112 分｜💬 28 留言｜👤 paraiuspau
 
-### 14. [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
+### 13. [Fsend – Computer-to-computer file transfer](https://github.com/polius/fsend)
 
-- ⭐ 24 分｜💬 9 留言｜👤 kakedadaba
+- ⭐ 35 分｜💬 20 留言｜👤 rickcarlino
 
-### 15. [Tinyapps.org: catalog of <1.44MB 軟體 for Windows and Mac](https://tinyapps.org/)
+### 14. [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
 
-- ⭐ 348 分｜💬 74 留言｜👤 _mpn_
+- ⭐ 171 分｜💬 54 留言｜👤 agos
 
-### 16. [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
+### 15. [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
 
-- ⭐ 235 分｜💬 110 留言｜👤 sebastian_z
+- ⭐ 171 分｜💬 14 留言｜👤 ircompute
 
-### 17. [NVIDIA's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+### 16. [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)
 
-- ⭐ 372 分｜💬 297 留言｜👤 acossta
+- ⭐ 9 分｜💬 0 留言｜👤 wondersky
 
-### 18. [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
+### 17. [Anthropic 工程師 confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
 
-I recently built Chord [https:&#x2F;&#x2F;chord.xerus.AI&#x2F;], its a multiplayer ADE for teams to get first aligned before 代理 builds. I built this as a hobby project to help my team collaborate i
+- ⭐ 2030 分｜💬 573 留言｜👤 stefan_
 
-- ⭐ 3 分｜💬 0 留言｜👤 raghav0610
+### 18. [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games)
 
-### 19. [My Little 軟體 Factory](https://obryant.dev/p/little-software-factory/)
+- ⭐ 308 分｜💬 274 留言｜👤 Fraterkes
 
-- ⭐ 4 分｜💬 0 留言｜👤 jacobobryant
+### 19. [Using Codex for echolocation on a Pixel 8](https://corlin.io/echo-orbit)
 
-### 20. [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+- ⭐ 52 分｜💬 11 留言｜👤 keithgroves
 
-- ⭐ 476 分｜💬 191 留言｜👤 hjun1052
+### 20. [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 
-### 21. [Ask HN: 為什麼 don't tech workers have a strong union?](https://news.ycombinator.com/item?id=51081228)
+- ⭐ 124 分｜💬 8 留言｜👤 hannob
 
-It&#x27;s always something I&#x27;ve been super curious about. How has the industry been so successful at preventing one?
+### 21. [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
 
-- ⭐ 9 分｜💬 5 留言｜👤 0x0000F8
+- ⭐ 35 分｜💬 7 留言｜👤 dalvrosa
 
-### 22. [新 stool 測試 detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
+### 22. [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
 
-- ⭐ 324 分｜💬 126 留言｜👤 brandonb
+- ⭐ 195 分｜💬 82 留言｜👤 geerlingguy
 
-### 23. [Optimizing DeepSeek-v4.1-Flash-1214 推論 on a single GB10](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/)
+### 23. [Simulating audio effects with SPICE (2013)](https://hforsten.com/simulating-audio-effects-with-spice.html)
 
-- ⭐ 32 分｜💬 0 留言｜👤 runtimenotes
+- ⭐ 11 分｜💬 0 留言｜👤 _Microft
 
-### 24. [The Art and Architecture of the Temporary Barricade (2016)](https://placesjournal.org/article/architecture-of-barricades/)
+### 24. [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
 
-- ⭐ 4 分｜💬 0 留言｜👤 NaOH
+I&#x27;ve started working on my Commander Keen FPS puzzle quake like platformer remake, and it&#x27;s tons of fun to work on!Still early stage, lots of bugs included, but that&#x27;s what we&#x27;re b
 
-### 25. [I built a camera lens that works like the human eye [video]](https://www.youtube.com/watch?v=C0heNYbhG3s)
+- ⭐ 181 分｜💬 474 留言｜👤 cookiengineer
 
-- ⭐ 153 分｜💬 15 留言｜👤 NordStreamYacht
+### 25. [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
 
-### 26. [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
+- ⭐ 616 分｜💬 106 留言｜👤 matthewmatthew
 
-- ⭐ 65 分｜💬 15 留言｜👤 todsacerdoti
+### 26. [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 
-### 27. [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
+- ⭐ 1577 分｜💬 656 留言｜👤 joshstrange
 
-- ⭐ 607 分｜💬 48 留言｜👤 ndr
+### 27. [A 3.7B-year-old continental core in Botswana is rewriting plate tectonics](https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics)
 
-### 28. [Frequency Modulation Synthesis](https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/)
+- ⭐ 59 分｜💬 5 留言｜👤 jethronethro
 
-- ⭐ 49 分｜💬 1 留言｜👤 DesaiAshu
+### 28. [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)
 
-### 29. [Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay](https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/)
+- ⭐ 164 分｜💬 117 留言｜👤 andsoitis
 
-- ⭐ 50 分｜💬 4 留言｜👤 gslin
+### 29. [Tinyapps.org: catalog of <1.44MB 軟體 for Windows and Mac](https://tinyapps.org/)
 
-### 30. [He was one of the world’s most wanted men, so he bought a west African country](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country)
+- ⭐ 410 分｜💬 86 留言｜👤 _mpn_
 
-https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocain...
+### 30. [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
 
-- ⭐ 321 分｜💬 170 留言｜👤 bryanrasmussen
+- ⭐ 143 分｜💬 61 留言｜👤 kakedadaba
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
+- FM Radio Cartridge for Game Boy
+- My Little 軟體 Factory
+- Model_Citizens: 40th Chaos Communication Congress
+- NVIDIA's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+- Asahi Linux Progress Linux 7.4
+- Everything I know about arithmetic tensor geometry
+- My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle
+- Running 神經網絡 nets in Super Mario Bros. via arbitrary 代碼 execution
+- Anthropic 工程師: "Claude should be allowed to kill in some circumstances"
+- Playing Chess with Astra and Fable
+- The Fate of Classics
+- U.S. Has Launched Military Strike on Cuba
+- Got a 新 Phone? Here's 如何 Melt Your Old One with Thermite
+- DotMatrix: A coding font struck dot by dot
+- He was one of the world’s most wanted men, so he bought a west African country
+- 為什麼 people don't use RSS readers
+- 新 Collision Attacks on SHA-512
 - I spent 4 days trying to fake a human mouse
+- Backdoor in Debian Linux
+- AI will go down as the worst invention by humankind
+- Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual
 - Jucheware: The Everyday 軟體 of North Korean IT Workers [video]
-- Tailremote, a WebRTC desktop streaming that fits on a floppy
-- AI debt insurance cost surges to record level
-- Predictive store forwarding on Zen 3
+- LA speed camera fines now in effect–over 400k violations logged
+- 新 stool 測試 detects 90% of colorectal cancer cases
+- Did the Greeks believe in their robots? (2013) [pdf]
 - Dav1d 1.6.0 Concorde
-- Ask HN: Anyone applying to YC Spring 2027 needing a co-founder?
-- Solaris gets closer to sunset as Oracle ends support for all but 1 version
-- Ask HN: 什麼是 your favorite deep, elegant, or beautiful explanation?
-- Windows 3.1 Source 代碼 Leaks – Including Comments from the 1990s
-- Meta-review identifies what works and what doesn't, to reduce crime and violence
-- My 2 year attempt at a "perfect" shell
-- You Can't Force People to Fix Things: An Interview with Colin Percival
-- Japan's word of the year is 'gyurareru', a term for losing your 工作 to AI
-- Dither is a 程式設計 language for creative coding
+- Optimizing DeepSeek-v4.1-Flash-1214 推論 on a single GB10
+- Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)
+- US Strikes Cuba
+- Tailremote, a WebRTC desktop streaming that fits on a floppy
+- Ove-the-Air Computation Uses Interference to Crunch Data
 - Frontier AI arrives in laptop-sized open models approximately 11 months later
-- Windows 3.1 source 代碼 leaked
+- 如何 make atomically precise materials
+- Women are becoming grandmothers 14 years later than in 1960
+- Meta-review identifies what works and what doesn't, to reduce crime and violence
+- Predictive store forwarding on Zen 3
+- Sinclair's Mysterious Japanese Laptop
+- You Can't Force People to Fix Things: An Interview with Colin Percival
+- Frequency Modulation Synthesis
+- Ask HN: 什麼是 your favorite deep, elegant, or beautiful explanation?
+- Japan's word of the year is 'gyurareru', a term for losing your 工作 to AI
 - Intel GPU D270: 軟體 Ready for Evolving AI Models
-- Meredith Whittaker explains risks of Agentic AI [video]
-- Anthropic 工程師 argues Claude should have conditional lethal authority
-- Full Birch and Swinnerton-Dyer Conjecture
-- ArcaOS Arca Noae's OS/2-based operating 系統
-- How Does the P-85 EPiano2 Bark?
-- The Vindication of Ernst Mach?
+- Show HN: Multiplayer ADE for Teams Alignment
+- China's lab-grown diamond boom, fading demand squeeze global industry
+- AI debt insurance cost surges to record level
+- Filling arbitrary shapes with non-overlapping procedural floral patterns
+- I built a camera lens that works like the human eye [video]
 - State of Obsidian 2026
-- Revisiting Windows NT circa April 1991
-- The anime girl blocking bots from websites
-- Is buffer overflow detection already clean in Qwen3-32B?
-- Unraveling the Iridescence of Bird Feathers
-- Dedicated Cryptanalysis Safeguards for Gemini
-- 9 Mothers (YC P26) Is 招聘 in Austin, TX
+- Shellvetica
 - Proxmox VE flaw lets container console users run commands as root on the host
-- Microsoft CEO admits he's not convinced AI is improving people's lives
-- WorldFlow – Large-scale Text-to-Video Generation in Representation Space
+- Is buffer overflow detection already clean in Qwen3-32B?
+- Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay
+- Revisiting Windows NT circa April 1991
+- Optimize Zram Setup for High RAM Systems (>8GB RAM)
+- Full Birch and Swinnerton-Dyer Conjecture
 - We Built the Saturn V
-- C/C++: Faster Than Light Compiler
-- Verified optimization for Doppio, a Lean proof checker
 - Tell HN: Everyone is building something and no one is using anything
-- 神經網絡 nets, fluids and splats on a 1988 console [video]
-- Untitled Parquet Joke
-- MASS: Music 助手 Shelf Selector
-- ARMing Java: digging into an obscure 硬體 JVM
+- After 26 years, Freenet 1.0 發布
+- 9 Mothers (YC P26) Is 招聘 in Austin, TX
+- C/C++: Faster Than Light Compiler
+- Windows 3.1 source 代碼 leaked
+- Phonon Nano
 - London's facial recognition cameras blur the lines between 安全 and privacy
 - Project Skymetal: Incrementally Porting Bazel from Java to Rust
-- Chinese Puzzle Ball
-- 開源 Is Broken
-- Kioxia develops firmware-based SSD recovery for radiation errors in orbit
-- Shellvetica
-- Ask HN: What does your local 大型語言模型 setup look like?
-- Pill designed to remove radioactive metals well tolerated in first human trial
 - Freenet 1.0
-- Pushing to main from an unmerged PR in oh-my-pi's review bot
-- The Art of the Holzhausen
-- ClassicTraffic – traffic camera timelapses from across the United States
-- 什麼是 mutation testing?
-- How BART (Balanced Routing Tables) works
-- Offline 2026 IRS Schedule C bank CSV categorizer
-- CosyAI: Cooperative Self-Hosting
-- Hitler's Edifice Complex
-- US AI Compute to More Than Quintuple by 2028
+- WorldFlow – Large-scale Text-to-Video Generation in Representation Space
 - Opus had silently removed full protein sequences from our mutation SFT data
-- Serbia elected a professor with PhD in Chemistry for president
-- Rethinking the Linux desktop as a terminal multiplexer
-- The bitter lesson of biology: Compute doesn’t always win
-- UK Pirate Radio – Archive of British pirate radio stations
 - Open-source AI backers are organizing for a Washington fight
-- OSMates, Parallels Alternative for macOS
-- Ask HN: How are you hoping to 構建 a business in the AI era?
-- End of an Era
-- 為什麼 milk comes in bags in parts of Canada (2020)
+- Unraveling the Iridescence of Bird Feathers
+- Virtua Fighter: Unused Graphics and Models, and More
 
 
 ---
