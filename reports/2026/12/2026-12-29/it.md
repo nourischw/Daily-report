@@ -4,200 +4,210 @@
 
 ---
 
-### 1. [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+### 1. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
 
-- ⭐ 295 分｜💬 170 留言｜👤 g0xA52A2A
+- ⭐ 453 分｜💬 135 留言｜👤 MrFinch
 
-### 2. [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)
+### 2. [Ask HN: 最佳 short but information dense books?](https://news.ycombinator.com/item?id=51109767)
 
-- ⭐ 29 分｜💬 5 留言｜👤 hedgehog0
+For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 
 
-### 3. [Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)
+- ⭐ 140 分｜💬 96 留言｜👤 ex-aws-dude
 
-- ⭐ 125 分｜💬 35 留言｜👤 vincengomes
+### 3. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 
-### 4. [Removing a fraud prevention 測試 from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;Google-sa...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;Google-attacke...
 
-- ⭐ 887 分｜💬 637 留言｜👤 matthieu_bl
+- ⭐ 1418 分｜💬 730 留言｜👤 acossta
 
-### 5. [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
+### 4. [Europe's Electricity, Live](https://380kv.eu/)
 
-- ⭐ 55 分｜💬 5 留言｜👤 tosh
+- ⭐ 499 分｜💬 208 留言｜👤 plurby
 
-### 6. [Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)
+### 5. [ConfusedTCP: Linux 遠端 kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 
-- ⭐ 45 分｜💬 10 留言｜👤 eab-
+- ⭐ 105 分｜💬 15 留言｜👤 agusnicco
 
-### 7. [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+### 6. [Japan 工程師 behind QR 代碼 drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
 
-- ⭐ 235 分｜💬 85 留言｜👤 frabjoused
+- ⭐ 72 分｜💬 3 留言｜👤 giuliomagnifico
 
-### 8. [OpenRouter for Uncensored Models](https://openuncensored.com)
+### 7. [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)
 
-- ⭐ 505 分｜💬 173 留言｜👤 mmh0000
+- ⭐ 109 分｜💬 40 留言｜👤 layer8
 
-### 9. [ReBIOS: Get legacy BIOS back on UEFI-only systems](https://github.com/ReBIOS-Project/ReBIOS)
+### 8. [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)
 
-- ⭐ 48 分｜💬 7 留言｜👤 userbinator
+- ⭐ 23 分｜💬 3 留言｜👤 titusblair
 
-### 10. [The Mind of a DeepSeek 工程師](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+### 9. [I have been working on P vs. NP for 35 years](https://twitter.com/LH/status/2137695738570449094)
 
-- ⭐ 760 分｜💬 349 留言｜👤 airhangerf15
+- ⭐ 71 分｜💬 39 留言｜👤 espeed
 
-### 11. [Claymation with Three.js](https://github.com/fournarin/claymation)
+### 10. [EWM – Emacs Wayland 經理](https://codeberg.org/ezemtsov/ewm)
 
-- ⭐ 908 分｜💬 153 留言｜👤 _doctor_love
+- ⭐ 74 分｜💬 4 留言｜👤 long____cat
 
-### 12. [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+### 11. [為什麼 is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 
-- ⭐ 527 分｜💬 193 留言｜👤 ChrisArchitect
+- ⭐ 28 分｜💬 3 留言｜👤 chungusman
 
-### 13. [The recovery of the Morris Worm's original source 代碼, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
+### 12. [Marlin-4B, 2.6 GB 模型 beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
 
-- ⭐ 296 分｜💬 59 留言｜👤 WaluigiBSOD
+- ⭐ 405 分｜💬 108 留言｜👤 CostasSarantino
 
-### 14. [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
+### 13. [String operations are evil, pick a better data structure instead](https://boppreh.com/strings)
 
-- ⭐ 622 分｜💬 176 留言｜👤 geerlingguy
+- ⭐ 18 分｜💬 4 留言｜👤 BoppreH
 
-### 15. [Humane](https://www.yanirnulman.com/humane)
+### 14. [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
 
-- ⭐ 281 分｜💬 105 留言｜👤 jxmorris12
+- ⭐ 54 分｜💬 15 留言｜👤 marklit
 
-### 16. [Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work](https://iamtechartist.com/medical-imaging/)
+### 15. [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)
 
-- ⭐ 67 分｜💬 32 留言｜👤 Diraan
+- ⭐ 288 分｜💬 96 留言｜👤 cainxinth
 
-### 17. [Time to DeClaude](https://de-claude.net/)
+### 16. [Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 
-- ⭐ 1882 分｜💬 466 留言｜👤 hdjY28
+- ⭐ 220 分｜💬 24 留言｜👤 freelaptops
 
-### 18. [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
+### 17. [Troomi: "Military-grade 安全" for kids, zero-grade 安全 in practice](https://pentester.ca/blog/troomi)
 
-- ⭐ 126 分｜💬 54 留言｜👤 zdw
+- ⭐ 45 分｜💬 9 留言｜👤 usdogu
 
-### 19. [Orbit verticality and size as predictors of vertical pupils in nocturnal mammals](https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of)
+### 18. [Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)
 
-- ⭐ 4 分｜💬 0 留言｜👤 zdw
+https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...
 
-### 20. [NetBSD: The operating 系統 that refuses to retire](https://yespress.io/netbsd)
+- ⭐ 273 分｜💬 192 留言｜👤 eab-
 
-- ⭐ 128 分｜💬 74 留言｜👤 jaypatelani
+### 19. [REMspace founder Michael Raduga's experiments with lucid dreaming](https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/)
 
-### 21. [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)
+- ⭐ 15 分｜💬 2 留言｜👤 appropriateask
 
-- ⭐ 1043 分｜💬 348 留言｜👤 prototo3
+### 20. [The next wave of 軟體 innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 
-### 22. [ESPC386: An ESP32-Powered PC Emulator](https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/)
+- ⭐ 21 分｜💬 9 留言｜👤 theanonymousone
 
-- ⭐ 52 分｜💬 15 留言｜👤 shuss
+### 21. [Using Merkle trees as a final line of defense and a challenge](https://blog.magnolia-ca.eu/signer/)
 
-### 23. [Sinclair's Mysterious Japanese Laptop](https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop)
+- ⭐ 27 分｜💬 0 留言｜👤 todsacerdoti
 
-- ⭐ 45 分｜💬 12 留言｜👤 rbanffy
+### 22. [TexFont: A font that typesets LaTeX](https://theblazehen.github.io/texfont/)
 
-### 24. [Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)
+- ⭐ 19 分｜💬 2 留言｜👤 behnamoh
 
-- ⭐ 90 分｜💬 46 留言｜👤 kklemon
+### 23. [Show HN: Melbourne in 3D, with its real trams, trains and buses moving live](https://melb.now/)
 
-### 25. [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+- ⭐ 42 分｜💬 25 留言｜👤 imshuhao
 
-- ⭐ 913 分｜💬 409 留言｜👤 LawnGnome
+### 24. [How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/)
 
-### 26. [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+- ⭐ 12 分｜💬 0 留言｜👤 craigkerstiens
 
-- ⭐ 127 分｜💬 59 留言｜👤 frostbyte64
+### 25. [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 
-### 27. [Milk and Cookies: An Abstract Algebra](https://xorvoid.com/milk_and_cookies.html)
+So I looked at ARTEX and was shocked. I was thinking, what if I can 構建 an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens
 
-- ⭐ 56 分｜💬 4 留言｜👤 oersted
+- ⭐ 15 分｜💬 3 留言｜👤 champike
 
-### 28. [Mosquito biting preferences at a large music festival](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
+### 26. [Building a Statically Typed Shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 
-- ⭐ 225 分｜💬 124 留言｜👤 bookofjoe
+- ⭐ 10 分｜💬 0 留言｜👤 crowdhailer
 
-### 29. [Lockfree 程式設計: A Mental 模型](https://xorvoid.com/lockfree_programming_a_mental_model.html)
+### 27. [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
 
-- ⭐ 185 分｜💬 53 留言｜👤 ibobev
+- ⭐ 119 分｜💬 12 留言｜👤 kpdyer
 
-### 30. [32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta](https://github.com/JacksonDam/32Silicon)
+### 28. [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
 
-- ⭐ 52 分｜💬 16 留言｜👤 Diraan
+This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, seria
+
+- ⭐ 21 分｜💬 5 留言｜👤 JohnLeitch
+
+### 29. [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
+
+- ⭐ 10 分｜💬 0 留言｜👤 ibobev
+
+### 30. [NTP Pool: Overserved and underserved countries](https://news.ntppool.org/2026/12/country-capacity/)
+
+- ⭐ 22 分｜💬 3 留言｜👤 geerlingguy
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- 推論 Cooperative
-- DeFormer: Latent-Based Music Source Separation Beyond Four Stems
-- QBasically
-- Anthropic has lost the plot
-- Ask HN: 為什麼 構建 a 軟體 Factory?
-- DOS64SMP – x86-64 DOS Extender
-- Weight-loss drugs could slow ageing process, say scientists
-- Show HN: Stem Fission, a 新 music source separation 模型
-- Progress in the slow removal of high memory
-- Old cRPGs on a Cheap Plastic Handheld
+- The UK Hoover free flights promotion of 1992
+- Discovery of auroral radio emission from the exoplanet β Pictoris b
+- A rare look inside the shuttered San Francisco Centre mall
+- Show HN: A word folding puzzle featuring a daily fox cartoon
+- 為什麼 you can't have more than 2,322,868 similarly‐named files in a Windows dir
 - Terry A. Davis
-- FastAPI now supports MCP (powered by FastMCP)
-- OpenSSH 10.7
-- Playing chess with Astra and Fable
-- NetHack 5.0.1
-- Beyond the Git bottleneck: scaling Git on any 伺服器
-- Swipterm: Boot unmodified ARM64 Linux kernels on iOS
-- Every "rogue AI" incident was prompted to go rogue
-- JSON Huang: an algorithm for parsing JSON on GPUs
-- Fraude – Anthropic Wall of Shame
-- Writing Leads to Thinking
-- The future of electronics is European: A sovereign factory in Hamburg [video]
-- Springer Nature websites offline for days after cyberattack
-- Pulling up the ladder, locking down the future
-- Anthropic under fire for hoovering up metadata on Claude users
-- Gitea 29.0.0
-- US 推出 airstrikes on Cuba
-- Joining Thinking Machines
-- Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises
-- Building a joyful and extensive font-testing machine
-- A 新 A.I. find in a 1968 photo from space: The flash of a nuclear 測試
-- Biology won't fall to AI the way math did
-- Anthropic is stealing researchers' work and banning their accounts?
-- Show HN: Outfit – Portable Ruby for Computers and Smartphones
-- DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark
-- AI-Generated Writing Is Infiltrating the Op-Ed Pages of 6 Major Publications
-- Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]
-- File descriptors with strings attached
-- M4 Max on Linux: up to 2.8× the battery life
-- A SpaceX Odyssey: Hacking the Starlink User Terminal
-- Ask HN: Help Me Switch from Claude
-- Scientists found the missing nutrients bees need, boosting colonies up to 15x
-- American companies must protect 'open-weight' AI from regulatory capture
-- Fsend – Computer-to-computer file transfer
-- Using Merkle trees as a final line of defense (and a challenge)
-- Geoffrey Hinton wants open weights banned
-- Tell HN: Read more "noob" stories and comments
-- Everything I know about arithmetic tensor geometry
-- HTML5 Cheat Sheet
-- Anthropic 工程師 confirms putting a trojan in Claude Desktop
-- AI is making everything sound the same
-- Fingerprinting the Encoder – Part II
-- Has Humanity's Homeland Been Found?
-- He was one of the world’s most wanted men, so he bought a west African country
-- Mistral AI discloses breach, asks users to rotate credentials
-- Show HN: Melbourne in 3D, with its real trams, trains and buses moving live
-- Researchers use RH lean formalization to leap frog Qwens's math abilities
-- What We Do for a Living
-- LinkedIn is increasingly being used as a dating site
-- Regulators blamed brain injuries related to Six Flags' roller coaster on riders
-- Ask HN: What's your optimistic take on 軟體 engineering going forward?
-- SomebodyGPT – Humans Replace AI
-- A 3.7B-year-old continental core in Botswana is rewriting plate tectonics
-- I spent 4 days trying to fake a human mouse
-- 新 Collision Attacks on SHA-512
-- FM Radio Cartridge for Game Boy
-- Running 神經網絡 nets in Super Mario Bros. via arbitrary 代碼 execution
-- Anthropic 工程師: "Claude should be allowed to kill in some circumstances"
-- Our Father as Lorem Ipsum? Lord's Prayer Translations in the Nineteenth Century [pdf]
-- Frontier AI arrives in laptop-sized open models approximately 11 months later
+- Google pranksters trick tourists into visiting 'puddle' in Manchester
+- 為什麼 Anthropic is a bad company
+- Anansi: Infinitely extensible 網頁 browser, keyboard+mouse-driven, hackable Lisp
+- Times the US military tried to shoot down the planet Venus
+- Building a C++ 構建 系統 with C++ modules support
+- Portland, OR: 為什麼 "the city that works" stopped working
+- The only way that math will survive is by becoming an experimental science
+- I'm starting to feel like I need a lawyer present when talking to Claude
+- Show HN: Night Photography Planner
+- Show HN: gpucc – An experimental fully GPU-based C compiler
+- ReBIOS: Get legacy BIOS back on UEFI-only systems
+- Unbricking a Fiio Echo Mini
+- Counting large numbers of events in small floating point registers
+- Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work
+- 什麼是 "Glistening Summit"? Evidence of more fingerprinting inside Claude?
+- Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser
+- Human Clock
+- SBCL 2.7
+- Show HN: Kanti TTS – 254KB CPU-Only, Open-Source 神經網絡 TTS 模型
+- Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?
+- Taming Reward Seeking in Inkling 2 Small and Mini
+- Sony updates PlayStation privacy policy with AI rules users can't opt out of
+- F/OSS Comics #18: The Birth of 386BSD
+- Gene change in cannibals reveals evolution in action (2009)
+- Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong
+- The great de-skilling of tech workers
+- PocketNT: Run Windows on ARM64 programs natively on Android
+- Anthropic removes Claude feature that silently scanned your devices
+- Ask HN: 什麼是 the end game of AI?
+- Ask HN: 為什麼 構建 a 軟體 Factory?
+- How Claude 代碼's compaction changed and what it means for your context
+- Niri window 經理 v26.12 發布
+- Trust in Claude Is Eroding
+- Removing a fraud prevention 測試 from Claude
+- Gratitude in the Time of Private Equity
+- 3D globe showing where 12,000 movies were filmed
+- OpenRouter for Uncensored Models
+- Two 新 Anthropic Fingerprinting 軟體 Found – Sift and Glistening Summit
+- Cybersecurity's Holiday from Hell
+- Be careful, you cannot trust vibe coded projects even if they are 開源
+- ESPC386: An ESP32-Powered PC Emulator
+- Anthropic Uses Scientists' Research While Blocking Their Work
+- NVIDIA open weight 模型 Nemotron 4 reported to beat Claude Fable 5.2
+- Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag
+- NetBSD: The operating 系統 that refuses to retire
+- Caladan: Multimodal 3D World Generation
+- Lockfree 程式設計: A Mental 模型
+- The Mind of a DeepSeek 工程師
+- 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
+- France's property registry hacked, 81M records stolen
+- Cavity-fighting kisses inspire a toothpaste made with dead bacteria
+- Claymation with Three.js
+- Google Is Banning Gmail API Scripts with Claude 代碼 and Codex
+- BamboUI: C++20 UI Framework
+- Math's 'grand unified theory' may be partly solved thanks to AI
+- What will enter the public domain in 2027?
+- Milk and Cookies: An Abstract Algebra
+- Sinclair's Mysterious Japanese Laptop
+- Anthropic ignores 訓練 opt-out if your account is flagged for safety review
+- Mosquito biting preferences at a large music festival
+- Show HN: 3D Ocean Atlas
+- The recovery of the Morris Worm's original source 代碼, after 38 years
+- 推論 Cooperative
+- Major breach of Ansible's official registry
 
 
 ---
