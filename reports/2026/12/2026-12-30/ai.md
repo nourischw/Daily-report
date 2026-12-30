@@ -196,10 +196,10 @@ Linux系統手冊專案man-pages維護者Alejandro Colomar於12月25日宣布，
 
 ### 更多 AI 新聞 (70則)
 
-- Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ (**Wired**)
 - 最佳 Vacuum for Pet Hair (2026): Cordless, Handheld, Robot (**Wired**)
-- AI Agents Are Destroying Online Privacy in Entirely 新 Ways (**Wired**)
+- Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ (**Wired**)
 - Focal Diva Mezza Utopia Review: A Class of One (**Wired**)
+- AI Agents Are Destroying Online Privacy in Entirely 新 Ways (**Wired**)
 - The Year That MAHA Crashed and Burned (**Wired**)
 - This Google Earth Alternative for the Mac Is Totally Free to Use (**Wired**)
 - A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying (**Wired**)
@@ -234,8 +234,8 @@ Linux系統手冊專案man-pages維護者Alejandro Colomar於12月25日宣布，
 - Uuna Tek iAuto Real-Pen Handwriting Machine Review (**Wired**)
 - Social Media Is Experiencing Its Big Tobacco Moment (**Wired**)
 - Prediction Markets Are Ruining Reality TV (**Wired**)
-- She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change (**Wired**)
 - Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use (**Wired**)
+- She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change (**Wired**)
 - You’ll Need to 更新 Your Phone More Often Now (**Wired**)
 - AT&amp;T vs. T-行動: Unlimited Plans Compared (**Wired**)
 - 4 Tips to Get the Most Out of Your 新 OLED Touchscreen MacBook Pro (**Wired**)
