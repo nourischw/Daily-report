@@ -4,210 +4,214 @@
 
 ---
 
-### 1. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+### 1. [River-1-Base: 2.66T-parameter open-weight 模型](https://river.ai/river-1-base)
 
-- ⭐ 661 分｜💬 240 留言｜👤 jacquesm
+- ⭐ 394 分｜💬 84 留言｜👤 jasondavies
 
-### 2. [Tell HN: Happy 新 Year](https://news.ycombinator.com/item?id=51130763)
+### 2. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+
+https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:https:&#x2F;&#x2F;www.t
+
+- ⭐ 532 分｜💬 517 留言｜👤 saaaaaam
+
+### 3. [Open Problems in History](https://historyproblems.com/about)
+
+The list is at https:&#x2F;&#x2F;historyproblems.com&#x2F;
+
+- ⭐ 18 分｜💬 1 留言｜👤 whythismatters
+
+### 4. [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+
+- ⭐ 32 分｜💬 10 留言｜👤 EA-3167
+
+### 5. [Grok 5](https://spacexsi.com/news/grok-5)
+
+- ⭐ 451 分｜💬 328 留言｜👤 jdoliner
+
+### 6. [ChatGPT Desktop uploads local 代碼 with 訓練 and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+
+https:&#x2F;&#x2F;github.com&#x2F;OpenAI&#x2F;codex&#x2F;issues&#x2F;71902https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332
+
+- ⭐ 1235 分｜💬 436 留言｜👤 ff00rr
+
+### 7. [開源 is Not Nough: Doug Moen on Curv and STEPS](https://alexalejandre.com/interviews/doug-moen/)
+
+- ⭐ 10 分｜💬 0 留言｜👤 todsacerdoti
+
+### 8. [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212)
+
+- ⭐ 187 分｜💬 83 留言｜👤 babelfish
+
+### 9. [Mating calls of black drum fish might be the source of Tampa’s thumping bass](https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night)
+
+- ⭐ 22 分｜💬 5 留言｜👤 speckx
+
+### 10. [Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)](https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf)
+
+- ⭐ 38 分｜💬 8 留言｜👤 Jimmc414
+
+### 11. [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
+
+- ⭐ 135 分｜💬 37 留言｜👤 SJMG
+
+### 12. [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
+
+- ⭐ 78 分｜💬 11 留言｜👤 frabjoused
+
+### 13. ["Good Enough" Local 推論 on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
+
+- ⭐ 234 分｜💬 141 留言｜👤 nwcs
+
+### 14. [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
+
+- ⭐ 287 分｜💬 50 留言｜👤 mfrw
+
+### 15. [Niri 26.12 發布](https://lwn.net/Articles/1117144/)
+
+- ⭐ 163 分｜💬 74 留言｜👤 ndr
+
+### 16. [Tell HN: Happy 新 Year](https://news.ycombinator.com/item?id=51130763)
 
 from sympy import nextprimeprint(nextprime(2017))
 
-- ⭐ 274 分｜💬 96 留言｜👤 pranshuchittora
+- ⭐ 661 分｜💬 238 留言｜👤 pranshuchittora
 
-### 3. [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
+### 17. [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)
 
-- ⭐ 44 分｜💬 5 留言｜👤 mfrw
+- ⭐ 124 分｜💬 90 留言｜👤 bookofjoe
 
-### 4. [Chromium, The open-source 網頁 browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
+### 18. [End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co)
 
-- ⭐ 120 分｜💬 32 留言｜👤 _ZeD_
+- ⭐ 113 分｜💬 25 留言｜👤 dverlaeckt80
 
-### 5. [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+### 19. [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
 
-https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...
+Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any po
 
-- ⭐ 634 分｜💬 385 留言｜👤 jacobedawson
+- ⭐ 9 分｜💬 2 留言｜👤 matt3210
 
-### 6. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+### 20. [US enacts first law banning prediction market contracts tied to war, terrorism](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html)
 
-- ⭐ 1208 分｜💬 559 留言｜👤 frabjoused
+- ⭐ 386 分｜💬 242 留言｜👤 cainxinth
 
-### 7. [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
+### 21. [Chromium, The open-source 網頁 browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
 
-- ⭐ 295 分｜💬 284 留言｜👤 vrganj
+- ⭐ 255 分｜💬 79 留言｜👤 _ZeD_
 
-### 8. [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916)
+### 22. [Fil-C Forks](https://fil-c.org/forks)
 
-Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan
+- ⭐ 7 分｜💬 0 留言｜👤 pizlonator
 
-- ⭐ 22 分｜💬 5 留言｜👤 daniel_j
+### 23. [Cyclone vs. the file cache: Benchmarking a memory-mapped page cache](https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/)
 
-### 9. [ARTEX attacks and 如何 stop them](https://stopartex.com/ttps)
+- ⭐ 11 分｜💬 1 留言｜👤 subaelyo
 
-- ⭐ 67 分｜💬 49 留言｜👤 charlieekelly
+### 24. [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf)
 
-### 10. [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
+- ⭐ 4 分｜💬 0 留言｜👤 gregsadetsky
 
-- ⭐ 94 分｜💬 17 留言｜👤 sunmodza
+### 25. [Ask HN: Good Alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
 
-### 11. [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
+OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too man
 
-- ⭐ 107 分｜💬 13 留言｜👤 jeena
+- ⭐ 10 分｜💬 1 留言｜👤 Michelangelo11
 
-### 12. [Dark Magic with Matrix](https://www.nijho.lt/post/dark-magic-with-matrix/)
+### 26. [9,502 程式設計 languages in one self-reproducing loop](https://ghuntley.com/quine/)
 
-- ⭐ 33 分｜💬 6 留言｜👤 Munksgaard
+- ⭐ 149 分｜💬 100 留言｜👤 ghuntley
 
-### 13. [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
+### 27. [Goodbye EC-256](https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256)
 
-- ⭐ 333 分｜💬 115 留言｜👤 rzk
+- ⭐ 105 分｜💬 61 留言｜👤 speckx
 
-### 14. [Computer, Please](https://computerplease.dev/)
+### 28. [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 
-- ⭐ 273 分｜💬 81 留言｜👤 handfuloflight
+- ⭐ 43 分｜💬 6 留言｜👤 ibobev
 
-### 15. [2027 inflation comes early: Gemini Flash API prices double Jan 1](https://news.ycombinator.com/item?id=51130664)
+### 29. [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)
 
-Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and outp
+Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and 為什麼 it is so fast while supporting so much. After two projects of my own,
 
-- ⭐ 32 分｜💬 11 留言｜👤 jansan
+- ⭐ 45 分｜💬 2 留言｜👤 pgmesa
 
-### 16. [Shrooms.md – recreational drugs for your 代理](https://github.com/xraymemory/shrooms.md)
+### 30. [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
 
-- ⭐ 632 分｜💬 178 留言｜👤 idempotent_
-
-### 17. [為什麼 I love Julia](https://blog.ofdisorder.de/blogs/006.html)
-
-- ⭐ 220 分｜💬 107 留言｜👤 ndr
-
-### 18. [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
-
-- ⭐ 469 分｜💬 274 留言｜👤 speckx
-
-### 19. [Please Do Not Install 代碼 Generated by LLMs into GNU Packages](https://www.gnu.org/philosophy/tentative-no-llm-code.html)
-
-- ⭐ 17 分｜💬 8 留言｜👤 ndr
-
-### 20. [Omnifixo: A Different Design Approach to "Helping Hands" for Soldering](https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering)
-
-- ⭐ 133 分｜💬 48 留言｜👤 surprisetalk
-
-### 21. [Show HN: Night Photography Planner](https://starposure.com/)
-
-- ⭐ 32 分｜💬 4 留言｜👤 brianhama
-
-### 22. [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
-
-- ⭐ 143 分｜💬 44 留言｜👤 Brajeshwar
-
-### 23. [Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]](https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf)
-
-- ⭐ 3 分｜💬 0 留言｜👤 surprisetalk
-
-### 24. [ARMing Java: digging into an obscure 硬體 JVM](https://fractalfir.github.io/generated_html/jazelle.html)
-
-- ⭐ 211 分｜💬 67 留言｜👤 mands
-
-### 25. [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
-
-- ⭐ 187 分｜💬 57 留言｜👤 nickdrozd
-
-### 26. [Vegetables are now half as nutritious than 60 years ago?](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
-
-- ⭐ 431 分｜💬 206 留言｜👤 Tomte
-
-### 27. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
-
-- ⭐ 1079 分｜💬 230 留言｜👤 jonathanhuang
-
-### 28. [We liberated WiFi-based distance measurement on the ESP32-C3 [video]](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)
-
-- ⭐ 137 分｜💬 25 留言｜👤 dverlaeckt80
-
-### 29. [Oooops they did it again [video]](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
-
-- ⭐ 136 分｜💬 57 留言｜👤 ndmrs
-
-### 30. [Ask HN: Is requiring Full Disk Access for a coding 測試 normal now?](https://news.ycombinator.com/item?id=51090202)
-
-I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.Before you can even see a question, the app blocks you from continuing unless 
-
-- ⭐ 1155 分｜💬 762 留言｜👤 amarlearning
+- ⭐ 120 分｜💬 60 留言｜👤 crtasm
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
+- Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
+- ARTEX attacks and 如何 stop them
+- Nice Plaintext Formats
+- Most frontier labs are tracking you, and you cannot stop them
+- Humans will walk on the Moon again before HS2 is finished
+- Home 助手, beyond the light switch
+- Opus refusing to store any jokes about Dario or Anthropic
+- No One Knows What's Coming
+- Foldnano: Extensible open 網頁 platform for DNA nanostructure design
+- Show HN: A word folding puzzle featuring a daily fox cartoon
+- British Telecom to scrap charges at all 10k UK phone boxes
+- Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool
+- Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate
+- JD.com to train 100k engineers to run robots remotely
+- Ladybird is now available for Windows
+- Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation
+- OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History
+- ARMing Java: digging into an obscure 硬體 JVM
+- Kimi 3.2 Flash (332B)
+- Ask HN: Is requiring Full Disk Access for a coding 測試 normal now?
+- Omnifixo: A Different Design Approach to "Helping Hands" for Soldering
+- Cryptographic Algorithm Transitions
+- WhatsApp's metadata collection undermines end-to-end encryption
+- Maybe We're All a Bit Liable?
+- Unrequested "safety" changes by Claude
+- How LLMs work, an intuitive and visual guide
+- Vegetables are now half as nutritious than 60 years ago?
+- Dark Magic with Matrix
+- White House hikes tariffs on Canadian automobiles, parts to 35%
+- Oooops they did it again [video]
+- I just stole $960 from the lemmy.1095.me spambots
+- ZeroLattice: 95B MoE at 333 tok/s and 2M context on one RTX 5090
+- BBB(3, 3) > 10 ↑↑↑ 3
+- We liberated WiFi-based distance measurement on the ESP32-C3 [video]
 - RSS is the modern 網頁 at a more sensible pace
-- Cosmic Triangles Open a Window to the Origin of Time (2019)
+- Every 新 Democrat in the House has campaign money from people at Anthropic
+- 4chan has now banned real pornography site-wide
 - The stubborn genius of Theodore Major
-- What's Under VLC's Santa Hat?
-- Card skimmer hiding inside an icon as an invisible 1px image
-- Running Windows NT on a PlayStation 2
-- Debunking the cats vs. snakes response time myth
-- Local privilege escalation in touchpad driver old Asus laptops
-- Surging electricity investment is transforming life in the global south
-- IBM ends U.S. visa sponsorship for most positions in its consulting division
-- Terminal Graphics Kit
+- Microsoft's AI Chief: 15 predictions for 2027
 - 1700 rave tapes from 1988-1995 uploaded to Internet Archive
-- Spooky False Sharing at a Distance
-- Before orbit: turning Kubernetes telemetry into certification evidence
-- SpaceX used Anthropic AI to train Grok
-- USG Follow-Up Joint Statement on Post Quantum Cryptography
-- The Global Impact of El Niño, as Shown in NASA Imagery
-- Withings' reverses banning GrapheneOS after pressure
+- Card skimmer hiding inside an icon as an invisible 1px image
+- Debunking the cats vs. snakes response time myth
+- My grandfather had to steal the kind of know-how AI hands me
+- Surging electricity investment is transforming life in the global south
+- Computer, Please
+- Show HN: Night Photography Planner
 - A 26-year-old glibc bug that gives you root without a password
-- Decline of Beavers Might Be Responsible for the Link Between Uralic Languages
-- Safety recall: Oru woodstove temperature monitors
-- 'I'd like to speak to a human.' In California, that will soon be a right
-- 如何 install Anubis on SteamOS
-- Anthropic replaced the spyware Umber Finch with another: Glistening Summit
-- 為什麼 you can't have more than 2,322,868 similarly‐named files in a Windows dir
-- Marjorie Rice’s Secret Pentagons (2017)
+- Large NYC hospital made deals to give organ transplants to foreign patients
+- Shrooms.md – recreational drugs for your 代理
+- Running Windows NT on a PlayStation 2
+- I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes
+- Spooky False Sharing at a Distance
+- IBM ends U.S. visa sponsorship for most positions in its consulting division
+- Optimus Gen 3 Soccer [video]
 - Unauthorized exfiltration from a testing environment
-- Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale
+- Down the USB-C rabbit hole
+- California outlaws free AI tools that won't tag your pictures
+- Terminal Graphics Kit
+- What's Under VLC's Santa Hat?
+- SpaceX used Anthropic AI to train Grok
+- Withings' reverses banning GrapheneOS after pressure
+- 'I'd like to speak to a human.' In California, that will soon be a right
+- USG Follow-Up Joint Statement on Post Quantum Cryptography
 - A fast, formally verified, and trustworthy Wasm compiler
-- My Dinner with Rasputin (1924)
-- Anthropic Claude Desktop Privacy Class Action
-- We live in a poorly written sci-fi movie
-- Open-source NVIDIA drivers reach 60% of proprietary driver performance
-- SectorC: A C Compiler that fits in the 512 byte boot sector
-- Past Imperfect: The art of telling the full story
-- When models prefer what humans strongly reject: Revision in open-ended domains
-- 為什麼 Copenhagen is the coolest place to knit
+- 為什麼 you can't have more than 2,322,868 similarly‐named files in a Windows dir
 - Ask HN: 最佳 short but information dense books?
-- Ask HN: Which Linux distros are your favs?
-- A list of websites that are closed for the holidays
-- An Iron Will: The Hidden Risks of Cast Iron Beams (2005)
-- Request Your Claude Data
-- Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]
-- Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean
-- The Mac I Want is Linux
-- Effective ML Revisited (2011)
-- NimRum – synchronized audio over WiFi on Raspberry Pi
-- Ask HN: How has your attention span changed in 2026?
-- Who gets the moon's radio spectrum?
-- A rare portrait of the newsroom on the night the Titanic sank
-- Cryptography's Main-Character-Syndrome Problem
-- The end of coding, and the beginning of doing
-- Discrete Fourier transform in O(n sqrt log n)
-- Europe's Electricity, Live
-- Times the US military tried to shoot down the planet Venus
-- Show HN: Immortal Rex Chess
-- Terry A. Davis
-- Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work
-- Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX
-- Opus 5.6 fakes logs, adds censorship in prompt files and breaks CI if you revert
-- WhatsApp's Metadata Collection Undermines End-to-End Encryption
-- Ttf.wtf – Lying with Ligatures
-- Show HN: gpucc – An experimental fully GPU-based C compiler
-- The Gift of Radio Paradise
-- 5.4M Solar Panels
-- Concord: End-to-end encrypted communities on Nostr
-- Claude Shipped a Second Fingerprinter
-- The Art of Spying
-- A rare look inside the shuttered San Francisco Centre mall
-- Anansi: Infinitely extensible 網頁 browser, keyboard+mouse-driven, hackable Lisp
+- Air Force analyses of classic chips found in Smithsonian archives
+- Tell HN: Happy 新 Year 2027 from before the Singularity
+- Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]
+- Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025
 
 
 ---
