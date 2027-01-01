@@ -4,216 +4,221 @@
 
 ---
 
-### 1. [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+### 1. [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
 
-- ⭐ 111 分｜💬 30 留言｜👤 michalc
+- ⭐ 576 分｜💬 187 留言｜👤 lasajar
 
-### 2. [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+### 2. [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/)
 
-- ⭐ 685 分｜💬 153 留言｜👤 aiunpacks
+A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it bef
 
-### 3. [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
+- ⭐ 103 分｜💬 87 留言｜👤 mattgodbolt
 
-- ⭐ 760 分｜💬 168 留言｜👤 rzk
+### 3. [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
 
-### 4. [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835)
+If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. Wit
 
-I am sure this &quot;isn&#x27;t news&quot; to many of you, but until my partner&#x27;s mail provider locked her out of her account this morning I didn&#x27;t realise that you cannot ever change your e
+- ⭐ 49 分｜💬 65 留言｜👤 newswangerd
 
-- ⭐ 124 分｜💬 70 留言｜👤 azalemeth
+### 4. [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
 
-### 5. [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+- ⭐ 92 分｜💬 22 留言｜👤 ChrisArchitect
 
-- ⭐ 166 分｜💬 47 留言｜👤 felineflock
+### 5. [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
 
-### 6. [How not to release historic source 代碼 (2024)](https://www.os2museum.com/wp/how-not-to-release-historic-source-code/)
+- ⭐ 66 分｜💬 16 留言｜👤 freelaptops
 
-- ⭐ 34 分｜💬 11 留言｜👤 michalpleban
+### 6. [What if the bottleneck is 軟體 demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)
 
-### 7. [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+- ⭐ 388 分｜💬 408 留言｜👤 lokicik
 
-- ⭐ 311 分｜💬 96 留言｜👤 Jimmc414
+### 7. [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
 
-### 8. [River-1-Base: 2.66T-parameter open-weight 模型](https://river.ai/river-1-base)
+- ⭐ 817 分｜💬 183 留言｜👤 michalc
 
-https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254
+### 8. [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
 
-- ⭐ 938 分｜💬 239 留言｜👤 jasondavies
+- ⭐ 14 分｜💬 6 留言｜👤 bcaulfield
 
-### 9. [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
+### 9. [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
 
-Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any po
+I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportu
 
-- ⭐ 759 分｜💬 556 留言｜👤 matt3210
+- ⭐ 263 分｜💬 71 留言｜👤 smsm42
 
-### 10. [Lisp Interpreter in SQL (2025)](https://explainextended.com/2025/12/31/happy-new-year-17/)
+### 10. [Helios (YC F26) Is 招聘 a Founding 工程師 in Boston](https://www.heliosinc.ai/engineer)
 
-- ⭐ 24 分｜💬 0 留言｜👤 turtleyacht
+- ⭐ 1 分｜💬 0 留言｜👤 oabudayyeh
 
-### 11. [40C3: The (Esperanto) ET-SoC-1 talk [video]](https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk)
+### 11. [Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh)
 
-- ⭐ 9 分｜💬 1 留言｜👤 sxzygz
+https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;安全&#x2F;vim-flaw-lets...
 
-### 12. [Another jaguar spotted in Arizona, raising hope for species in US](https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91)
+- ⭐ 24 分｜💬 5 留言｜👤 wondersky
 
-- ⭐ 113 分｜💬 37 留言｜👤 1659447091
+### 12. [Italian Radio 1983: A technical discussion](https://nihilarity.com/reconstructing-rock-time/)
 
-### 13. [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom)
+- ⭐ 24 分｜💬 2 留言｜👤 nihilarity
 
-- ⭐ 188 分｜💬 37 留言｜👤 saikatsg
+### 13. [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
 
-### 14. [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)
+- ⭐ 17 分｜💬 4 留言｜👤 bananaboy
 
-- ⭐ 137 分｜💬 21 留言｜👤 momentmaker
+### 14. [We got a copy of a scammer's computer drive](https://techxplore.com/news/2026-12-scammer-revealed.html)
 
-### 15. [Optimus Gen 3 plays soccer [video]](https://www.youtube.com/watch?v=QdqXwaX1sqg)
+- ⭐ 18 分｜💬 1 留言｜👤 the-mitr
 
-https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309
+### 15. [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21)
 
-- ⭐ 200 分｜💬 275 留言｜👤 holler
+- ⭐ 243 分｜💬 163 留言｜👤 tjansen
 
-### 16. [Beating Posits at Their Own Game: Takum Arithmetic](https://arxiv.org/abs/2404.18603)
+### 16. [BigTime – Characterizing Large Time Service Providers](https://dl.acm.org/doi/abs/10.1145/3856960)
 
-- ⭐ 20 分｜💬 2 留言｜👤 g0xA52A2A
+Related: Microsoft Windows woefully behind the times at keeping time - https:&#x2F;&#x2F;www.theregister.com&#x2F;offbeat&#x2F;2026&#x2F;12&#x2F;31&#x2F;Microsoft-win...
 
-### 17. [Espix: A small Unix-like operating 系統 for the ESP32](https://github.com/RoanBrand/espix)
+- ⭐ 13 分｜💬 0 留言｜👤 Bender
 
-- ⭐ 106 分｜💬 23 留言｜👤 sohkamyung
+### 17. [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)
 
-### 18. [Open Problems in History](https://historyproblems.com/about)
+- ⭐ 225 分｜💬 77 留言｜👤 ModelForge
 
-The list is at https:&#x2F;&#x2F;historyproblems.com&#x2F;
+### 18. [Ask HN: Print magazines worth supporting?](https://news.ycombinator.com/item?id=51149801)
 
-- ⭐ 194 分｜💬 52 留言｜👤 whythismatters
+In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly s
 
-### 19. [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+- ⭐ 49 分｜💬 74 留言｜👤 hentrep
 
-- ⭐ 167 分｜💬 73 留言｜👤 taubek
+### 19. [Ask HN: What hidden gems did you ship in 2026?](https://news.ycombinator.com/item?id=51144935)
 
-### 20. ["Read Kierkegaard. And Flush."](https://oldster.substack.com/p/read-kierkegaard-and-flush)
+Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.That&#x27;s unsurprising given the circumstances and totally fine, o
 
-- ⭐ 55 分｜💬 21 留言｜👤 NaOH
+- ⭐ 25 分｜💬 53 留言｜👤 philbo
 
-### 21. [Grok 5](https://spacexsi.com/news/grok-5)
+### 20. [如何 squeeze a ballet into 64KiB](https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/)
 
-- ⭐ 1094 分｜💬 755 留言｜👤 jdoliner
+- ⭐ 20 分｜💬 0 留言｜👤 zoenolan
 
-### 22. [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)
+### 21. [Show HN: Big Dill – Pickleball in the browser](https://playbigdill.com/)
 
-- ⭐ 28 分｜💬 12 留言｜👤 anchit555
+Hey HN! I&#x27;m an avid pickleball fan and wanted a way to play with friends when we were away.I spent the last couple of months building Big Dill, a 3D multiplayer pickleball game that runs entirely
 
-### 23. [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+- ⭐ 16 分｜💬 4 留言｜👤 zhengmingw
 
-- ⭐ 93 分｜💬 25 留言｜👤 Curiositry
+### 22. [6K Monitors](https://etbe.coker.com.au/2027/01/01/6k-monitors/)
 
-### 24. [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
+- ⭐ 24 分｜💬 29 留言｜👤 edward
 
-OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too man
+### 23. [Ask HN: What 職業 will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328)
 
-- ⭐ 442 分｜💬 271 留言｜👤 Michelangelo11
+Last time I posted this, 11
+months ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779
 
-### 25. [Humans will walk on the Moon again before HS2 is finished](https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished)
+- ⭐ 348 分｜💬 749 留言｜👤 DGAP
 
-- ⭐ 129 分｜💬 181 留言｜👤 speckx
+### 24. [Fil-C's Legacy Capability Models](https://fil-c.org/legacy_capability_models)
 
-### 26. [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
+- ⭐ 48 分｜💬 2 留言｜👤 pizlonator
 
-- ⭐ 154 分｜💬 77 留言｜👤 zdw
+### 25. [2026 Letter](https://danwang.co/2026-letter/)
 
-### 27. [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/)
+- ⭐ 26 分｜💬 2 留言｜👤 tangled
 
-- ⭐ 54 分｜💬 8 留言｜👤 davecheney
+### 26. [They got hooked on farming in videogames. Now they're trying to do it for real](https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474)
 
-### 28. [Show HN: I built a local-first typesetting studio, Manicule](https://vnymay.github.io/Manicule/)
+https:&#x2F;&#x2F;unwall.app&#x2F;www.wsj.com&#x2F;business&#x2F;they-got-hooked-on-f...https:&#x2F;&#x2F;archive.is&#x2F;msGf6
 
-Hello HN,FREE &amp; OPEN-SOURCE DOCUMENT EDITORI am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore com
+- ⭐ 16 分｜💬 4 留言｜👤 vunderba
 
-- ⭐ 28 分｜💬 7 留言｜👤 VNyMay
+### 27. [The Kernel is Optional: Running wi-fi drivers in userspace [video]](https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace)
 
-### 29. [When Dennis Hopper learned his father faked his death to spy in WWII](https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/)
+- ⭐ 9 分｜💬 0 留言｜👤 titusblair
 
-- ⭐ 67 分｜💬 7 留言｜👤 thunderbong
+### 28. [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
 
-### 30. [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)
+- ⭐ 185 分｜💬 48 留言｜👤 zdw
 
-I trained a 29M parameter 模型 to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small 模型, it works pretty well. On the Mona Lisa and the Girl with
+### 29. [I, Robot – part 10: The Avoidable Conflict (2012)](http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html)
 
-- ⭐ 32 分｜💬 4 留言｜👤 omalled
+- ⭐ 8 分｜💬 0 留言｜👤 themgt
+
+### 30. [The Bell: A Muon Detecting Christmas Ornament](https://github.com/idlehandsdev/the-bell)
+
+- ⭐ 116 分｜💬 15 留言｜👤 mottiden
 
 ---
 
 ### 更多 IT 新聞 (70則)
 
-- A 新 generation of futexes
-- Claude Sift Beacon Evidence
-- 1950s television – 6 channels, live streaming
-- FreeBSD Is Ready for 2038
-- First year of Paseo, and what's next
-- The $25B Eigenvector (2006) [pdf]
-- ChatGPT Desktop uploads local 代碼 with 訓練 and analytics off
-- Fil-C Forks
-- I no longer recommend Julia
-- Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube
-- Performance Prompts
-- Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]
-- Honest errors or fraud? AI audits of scientific papers raise host of questions
-- Cavity-fighting kisses inspire a toothpaste made with dead bacteria
-- End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]
-- 9,502 程式設計 languages in one self-reproducing loop
-- "Good Enough" Local 推論 on Mac
-- HasardOS Minimal embedded Linux base with a static Rust PID 1 and A/B updates
-- Changing one word flips AI detector Pangram's verdict from 100% AI to human
-- The Rest Is Noise
-- 開源 is Not Nough: Doug Moen on Curv and STEPS
-- Many Copies: Distributed Anna's Archive
-- Nimony 6.0.0 – The final evolution of Nim
-- 1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
-- Niri 26.12 發布
-- Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions
-- BeanDeck: A Z80 Cyberdeck
-- Dumping ATSC 3.0 keys and watching encrypted NextGen TV with a HackRF (almost)
-- What do people do all day?
-- We made a singular 更新 to our math repo
-- Apodex Flash – AI Foundation 模型 for Scientific Discovery
-- 為什麼 you can't get into big marathons anymore
-- The Art of Spying
-- Decline of beavers might be responsible for the link between Uralic languages
-- Home 助手, beyond the light switch
-- Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
-- Brain scans show children with ADHD fall into 2 opposite neurological profiles
-- Ask HN: What hidden gems did you ship in 2026?
-- Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record
-- Plaud – Cybersecurity Incident
-- Chromium is in F-Droid
-- Anchorsort: Simple Stable In-Place O(n log n) Sorting
-- Open Game Master – Self Hosted D&D 伺服器 with AI DM
-- US enacts first law banning prediction market contracts tied to war, terrorism
-- Firecracker for macOS
-- ARTEX attacks and 如何 stop them
-- Satoshi's miner, the PS3, and a 17-year-old memory leak
-- How much do megapixels matter when making pictures?
-- Tell HN: Today I have some hope about 程式設計
-- Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)
-- Mating calls of black drum fish might be the source of Tampa’s thumping bass
-- Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025
-- ARMing Java: digging into an obscure 硬體 JVM
-- Ladybird is now available for Windows
-- MIT Propagator 網絡 Prototype Updated for MIT/GNU Scheme 12.1
-- Wriston, Havelock, and the Return of Orality
-- Grok 5 Scores 60 on Artificial Analysis
-- HarnessTax: How Much Does the Harness Matter for Coding Agents?
-- Ask HN: Is requiring Full Disk Access for a coding 測試 normal now?
-- "Decompiling" a defunct browser game through cracks in Math.random[video]
-- Prime Curious 2027
-- The Bomb-Maker next door
-- Goodbye EC-256
+- A deep dive into clock comparisons using telecommunication fibers [video]
+- Happy Super Prime 2027 新 Year to All
+- Public Domain Day 2027 in Literature
+- Show HN: Yonder – Fast, real-time 代碼 sync over SSH for 遠端 dev boxes
+- Show HN: Big Wide – A social 網絡 built on RSS
+- Show HN: Creating lean proofs for more minor theories with public agents
+- River-1-Base: 2.66T-parameter open-weight 模型
+- Benford's Law
+- Show HN: I typeset 27,000 books to make a 新 literature archive
+- Show HN: Math Skill Trees
+- Rambling about solar flux cycles
+- Show HN: Explore 新 York City in Lego
+- Crusader Kings III and AI Use
+- Functor, Applicative, Monad
+- Ophanim; or, How many angels can dance on a circuit board? (2025)
+- Show HN: mi1gba – Run Monkey Island 1 on a GBA
+- A toy phone sold on Amazon had a hidden program in it to check in and send texts
+- Welp, my thesis problem is probably solved now
+- Tell HN: Cloudflare took our platform offline over one customer's phishing
+- Silicon Valley's obsession with AI looks a lot like religion (2024)
 - Street names and numbers are coming to rural Canadian communities
-- Bing AI is saying I am a convicted pedo but I am not, what can I do about it?
-- Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit
-- Anthropic Says It Sent 2 Years of User Data to Outside Firm
-- Tell HN: Happy 新 Year
-- Eliminating Dead 代碼: Strategies and Risks
-- Interesting Research from 1926
+- Analysing 2048 on a 3×3 board
+- DINO.mp4: A tiny vision 模型 compiled to H.264
+- Open Game Master – Self hosted D&D 伺服器 with AI dungeon master
+- SpaceX takes ownership of all inputs to Grok
+- Claude fraud modules use prompt injection to deter agents from doing writeups
+- How not to release historic source 代碼 (2024)
+- FreeBSD Is Ready for 2038
+- The Last Shelf – A Project to Decentralize Anna's Archive
+- Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor
+- As AI closed in on 'unique games' proof, researchers raced to beat the machines
+- Another jaguar spotted in Arizona, raising hope for species in US
+- A list of disposable email domains
+- 為什麼 copy-protected Apple II floppies look corrupt to a disk checker
+- Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+- Alternative Firmware for Oasis Mini Sand Tables
+- Economics Will Pace the Frontier
+- Grok 5 has more horrendous terms than Anthropic
+- Bliss lies on the other side of boredom
+- Squid reveal a different evolutionary route to complex nervous systems
+- Tell HN: Opus 5.5 is aggressively checking licenses
+- Optimus Gen 3 plays soccer [video]
+- Lisp Interpreter in SQL (2025)
+- Tell HN: You can't ever change your Anthropic email
+- Open Problems in History
+- Keeping SSH keys off my laptop
+- All watched over by algorithms of loving grace
+- Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+- A 新 "Grammar of Ornament"
+- The Bomb-Maker next door
+- Espix: A small Unix-like operating 系統 for the ESP32
+- 40C3: The (Esperanto) ET-SoC-1 talk [video]
+- Humans will walk on the Moon again before HS2 is finished
+- We exposed customer account details on December 30
+- Claude Sift Beacon Evidence
+- Anthropic says it 'unintentionally' sent chat and location data to a third party
+- The Joy of Kintsugi
+- Play Integrity API bypass for GrapheneOS
+- "Read Kierkegaard. And Flush."
+- ChatGPT Desktop uploads local 代碼 with 訓練 and analytics off
+- FCDO advises against all travel to Iran; diplomats withdrawn
+- Performance Prompts
+- A 新 generation of futexes
+- When Dennis Hopper learned his father faked his death to spy in WWII
+- End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]
+- John Romero on 職業, Game Development, Business, and Life
+- "Good Enough" Local 推論 on Mac
+- The $25B Eigenvector (2006) [pdf]
+- 9,502 程式設計 languages in one self-reproducing loop
+- Fil-C Forks
 
 
 ---
